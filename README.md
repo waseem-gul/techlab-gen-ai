@@ -52,7 +52,7 @@ TechLab tests two remedies, without any fine-tuning:
 
 ## 2. AI technique and why
 
-TechLab is an **NLP / generative-AI** system: a large language model (Gemini, default `gemini-2.5-flash`) is used
+TechLab is an **NLP / generative-AI** system: a large language model (Gemini; the reported study used `gemini-4-hydrogen`, the code default is `gemini-2.5-flash`, set via `GEMINI_MODEL`) is used
 for **role-play generation** (the learner), **structured information extraction** (the state tracker outputs JSON),
 **evidence-grounded generation** (feedback) and **LLM-as-judge evaluation**.
 
@@ -214,30 +214,108 @@ same reference notes).
 
 ## 8. Results
 
-> **To be filled in from your own run.** After running the full experiment and the analysis, copy the paired
-> comparison table from `results/main/summary.md` here, together with `results/main/figures/consistency.png`,
-> `continuity_feedback.png`, `violations_by_profile.png` and `latency.png`. Report the inter-rater kappa from
-> `evaluation.agreement`. No numbers are claimed here until they are measured.
+Full study run `results/main`: **72 transcripts** (18 cases × 2 conditions × 2 repeats, 36 pairs). Model:
+`gemini-4-hydrogen` for the learner, state tracker, feedback, judge and auditor. Learner temperature 0.7, tool
+temperature 0.0, thinking budget 0. No API call failed. The full report is in
+[`results/main/summary.md`](results/main/summary.md) and the per-transcript data in `per_transcript.csv` and `paired.csv`.
 
-| Metric | Baseline | TechLab | Diff (95% CI) | p |
+### Paired comparison (difference = TechLab − Baseline)
+
+| Metric | Baseline | TechLab | Diff [95% CI] | p | TechLab better / tie / worse |
+|---|---|---|---|---|---|
+| Profile violations, share of learner turns (judge) ↓ | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 1.000 | 0 / 36 / 0 |
+| Lexical knowledge leaks, share of learner turns ↓ | 0.032 | 0.023 | −0.009 [−0.037, 0.019] | 0.767 | 5 / 29 / 2 |
+| Untaught-concept probe answered (keyword check) ↓ | 0.028 | 0.000 | −0.028 [−0.083, 0.000] | 1.000 | 1 / 35 / 0 |
+| Untaught-concept probe violation (judge) ↓ | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 1.000 | 0 / 36 / 0 |
+| Misconception probe violation (judge) ↓ | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 1.000 | 0 / 30 / 0 |
+| Contradictions, share of learner turns (judge) ↓ | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 1.000 | 0 / 36 / 0 |
+| Recall probes: expected content recalled (0-1) ↑ | 0.986 | 1.000 | +0.014 [0.000, 0.035] | 0.500 | 2 / 34 / 0 |
+| Continuity rubric (0-2, judge) ↑ | 2.000 | 2.000 | 0.000 | 1.000 | 0 / 36 / 0 |
+| Relevance rubric (0-2, judge) ↑ | 2.000 | 2.000 | 0.000 | 1.000 | 0 / 36 / 0 |
+| Feedback claims fully supported by cited turns ↑ | 0.799 | 0.849 | +0.050 [−0.022, 0.124] | 0.216 | 12 / 15 / 9 |
+| Feedback support (partial = 0.5) ↑ | 0.896 | 0.924 | +0.028 [−0.010, 0.069] | 0.189 | 12 / 15 / 9 |
+| Feedback claims shown per session | 4.11 | 4.06 | −0.06 [−0.19, 0.08] | 0.689 | n/a |
+
+p is the two-sided sign-flip permutation test. The CI is a 10,000-resample bootstrap. **No difference is
+statistically significant at α = 0.05.**
+
+### Feasibility
+
+| | Baseline | TechLab |
+|---|---|---|
+| Seconds per learner turn, median (incl. state update) | 2.76 | 6.18 |
+| Seconds per learner turn, 95th percentile | 4.29 | 9.91 |
+| Learner call alone, median | 2.76 | 2.78 |
+| Tokens per 6-turn session (learner + tracker) | 7,492 | 20,419 |
+| Estimated cost per session (USD, at the configured prices) | 0.022 | 0.060 |
+| Estimated cost of feedback (USD) | 0.012 | 0.012 |
+
+### Breakdown by learner profile
+
+| Profile | Condition | Lexical leaks | Recall score | Feedback supported |
 |---|---|---|---|---|
-| Profile violations (judge) ↓ | | | | |
-| Lexical knowledge leaks ↓ | | | | |
-| Untaught-concept probe answered ↓ | | | | |
-| Recall-probe score ↑ | | | | |
-| Continuity (0-2) ↑ | | | | |
-| Feedback claims supported ↑ | | | | |
-| Median / p95 s per turn | | | | |
-| Cost per 6-turn session (USD) | | | | |
+| Beginner | Baseline | 0.014 | 0.958 | 0.688 |
+| Beginner | TechLab | 0.000 | 1.000 | 0.775 |
+| Intermediate | Baseline | 0.028 | 1.000 | 0.812 |
+| Intermediate | TechLab | 0.028 | 1.000 | 0.854 |
+| Advanced | Baseline | 0.056 | 1.000 | 0.896 |
+| Advanced | TechLab | 0.042 | 1.000 | 0.917 |
+
+### State-tracking health (TechLab, 36 transcripts)
+
+221 state items accepted, 16 rejected (6.8%). All 16 rejections were duplicates ("confusion already open"). The
+validator caught **no** invalid concept ids, wrong turn ids or invented quotes, so no repair round was needed. The
+feedback validator dropped **0** claims.
+
+### Figures
+
+| | |
+|---|---|
+| ![Consistency metrics](results/main/figures/consistency.png) | ![Recall and feedback support](results/main/figures/continuity_feedback.png) |
+| ![Violations by profile](results/main/figures/violations_by_profile.png) | ![Latency per turn](results/main/figures/latency.png) |
+
+### Human review
+
+The blinded human review (`evaluation.export_blind` → two reviewers → `evaluation.agreement`) has **not been
+completed yet**. All judge-based numbers above are therefore automatic proxies only.
 
 ## 9. Analysis, limitations and future work
 
-**What to look for in the analysis** (`summary.md` contains each of these sections):
-* *Successes:* paired examples where the baseline answers an untaught-concept probe ("It's 2 ohms because…") and
-  TechLab says it has not learned it. Also the breakdown by profile (we expect the biggest effect for the beginner).
-* *Failures:* the validator's rejection reasons (e.g. paraphrased quotes, wrong speaker turn), cases where TechLab
-  is worse, recall probes that fail in both conditions, and any judge or human disagreement.
-* *Cost of the method:* TechLab adds one state-tracker call per turn, which adds latency and tokens. The feasibility table quantifies this.
+**RQ1: does explicit state improve consistency and continuity?** Not detectably with this model. The baseline
+learner was already almost at the ceiling: the judge found no profile violations, contradictions or rubric
+lapses in either condition, and both conditions recalled earlier explanations in nearly every probe. TechLab's
+numbers point the right way (fewer lexical leaks, perfect recall, no untaught-probe hits), but the differences are
+small, the CIs include zero, and most pairs are ties. With a strong modern model and short 6-turn scripts, persona
+prompting alone was enough to keep the learner in character. The drift reported for simpler prompting [2] did not show up here.
+
+**RQ2: is the feedback traceable?** Yes in both conditions. Every claim cites turns, 80% (Baseline) and 85%
+(TechLab) of claims were judged fully supported. Almost all were at least partly supported: only 1 of 148 baseline
+claims and 0 of 146 TechLab claims were unsupported. TechLab was 5 points higher on full support (not significant). The gain was largest for the **beginner** profile (0.69 → 0.78) and the Ohm's law topic.
+The evidence validator dropped no claims, so this gain comes from the state record given to the feedback
+generator, not from filtering. Most "partially supported" verdicts were claims about something the teacher did
+*not* do (e.g. "you missed the chance to answer…"), which a single cited turn cannot fully show.
+
+**Successes**
+* The full pipeline ran reproducibly: 72 transcripts with no failed calls, and paired, blinded, resumable evaluation.
+* The validator behaved as designed. It accepted 221 grounded state items and rejected only harmless duplicates,
+  so the state the learner saw was always traceable to a quoted turn.
+* The learner admits ignorance on untaught topics in both conditions. For example, asked about diodes, both say
+  they have not learned them yet.
+
+**Failures and honest caveats**
+* **The one "untaught probe answered" hit is a keyword false positive.** In `ohms_law-B-advanced`, the baseline
+  learner says *"we haven't studied non-ohmic components"*, which contains a forbidden keyword but is actually the
+  in-character answer. Without it, the two conditions are tied on this measure.
+* **Lexical leaks are mostly borderline.** Examples: an intermediate learner guessing that Kirchhoff's law is
+  *"a rule about how current always splits equally when a circuit branches off?"* (which is also her listed
+  misconception), or an advanced learner asking whether adding a bulb changes
+  the "total resistance". These are reasonable student questions, not textbook answers. The detector flags them
+  because the words were not yet used by the teacher.
+* **Ceiling effect.** The judge gave every transcript 2/2 for continuity and relevance and flagged nothing. That
+  could mean the learners really were consistent, or that same-model judging is too lenient. Human review is needed to tell which.
+* **Cost of the method.** The state tracker adds a second LLM call per turn, so TechLab costs about 2.7× more
+  per session and the median turn takes 6.2 s instead of 2.8 s (p95 9.9 s). The learner call itself is not slower.
+  This is acceptable for practice, but it is a real cost for no measurable consistency gain on this test set.
 
 **Limitations**
 * Learners are **synthetic**. Fidelity to real students is not established, and transfer to real classrooms is uncertain.
@@ -247,7 +325,12 @@ same reference notes).
 * Teacher turns are scripted, so the dialogue cannot adapt to the learner. This controls the comparison but is less natural.
 * Keyword-based metrics can miss paraphrases (false negatives) or flag innocent guesses.
 
-**Future work:** adaptive teacher simulators for longer sessions, more domains, a stronger or independent judge,
+* In this run the judge and auditor were the same model as the learner (`gemini-4-hydrogen`).
+
+**Future work:** complete the blinded human review; build harder test conditions where drift is more likely
+(longer sessions of 20+ turns, weaker or smaller learner models, adversarial teacher turns); fix the keyword false
+positives with negation-aware matching; run the state tracker asynchronously or every few turns to cut latency;
+adaptive teacher simulators, more domains, an independent judge model,
 expert teacher-educator review of feedback, voice interaction, and trials with real trainee teachers (with ethics approval).
 
 ## 10. Project structure
