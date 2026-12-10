@@ -48,9 +48,10 @@ class Settings:
 
     learner_temperature: float = field(default_factory=lambda: _env_float("TECHLAB_LEARNER_TEMPERATURE", 0.7))
     tool_temperature: float = field(default_factory=lambda: _env_float("TECHLAB_TOOL_TEMPERATURE", 0.0))
-    max_output_tokens: int = field(default_factory=lambda: _env_int("TECHLAB_MAX_OUTPUT_TOKENS", 2048) or 2048)
-    # Gemini 2.5 models "think" by default; a budget of 0 disables thinking for lower latency/cost.
-    # Leave empty to use the model default (required for models that do not accept a budget).
+    max_output_tokens: int = field(default_factory=lambda: _env_int("TECHLAB_MAX_OUTPUT_TOKENS", 8192) or 8192)
+    # Thinking models reason before answering. A budget of 0 disables thinking (lower latency/cost) on models
+    # that allow it; models that reject a budget automatically fall back to their default. Empty = model default.
+    # Thinking tokens count against max_output_tokens; an empty MAX_TOKENS reply is retried with a doubled limit.
     thinking_budget: Optional[int] = field(default_factory=lambda: _env_int("GEMINI_THINKING_BUDGET", 0))
 
     # Retry policy for rate limits / transient server errors.

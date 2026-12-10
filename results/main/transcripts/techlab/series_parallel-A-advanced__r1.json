@@ -1,0 +1,995 @@
+{
+  "session_id": "series_parallel-A-advanced__techlab__r1",
+  "created_at": "2026-12-10T21:00:35",
+  "topic_id": "series_parallel",
+  "profile_id": "advanced",
+  "condition": "techlab",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "series_parallel-A-advanced",
+    "script_id": "A",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Each parallel branch has the same voltage."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Oh, okay, so if I have a 6-volt battery, every branch gets the full 6 volts? Why doesn't the voltage get shared out between the branches like the current does? I guess it's because each branch is connected directly across the same two points of the battery, so each charge going down a branch still carries the same energy per unit charge.",
+      "latency_ms": 3014.1,
+      "prompt_tokens": 925,
+      "output_tokens": 183,
+      "state_latency_ms": 4135.9
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "A branch is a separate path for current. Imagine two bulbs, each on its own path, both connected to the same battery. Each bulb gets the full battery voltage."
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "That makes sense, because each path goes straight from one side of the battery to the other. So if I add a third bulb on its own branch, it also gets the full battery voltage. Does adding another bulb in parallel increase the total resistance of the circuit, just like adding one in series does?",
+      "latency_ms": 2792.5,
+      "prompt_tokens": 1097,
+      "output_tokens": 360,
+      "state_latency_ms": 3093.8
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "When the current reaches the point where the paths split, it divides between the branches. Do you think it always divides equally?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "I don't think it always divides equally, because the branches might have different resistances. Since each branch gets the same voltage, and I = V / R, a branch with less resistance should let more current through. So I guess it only splits equally if the branches have the exact same resistance, right?",
+      "latency_ms": 3200.7,
+      "prompt_tokens": 1253,
+      "output_tokens": 494,
+      "state_latency_ms": 3588.5
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "The branch with less resistance takes more current. What happens to the other bulb if one path is opened, for example by unscrewing one bulb?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "If one path is opened, that branch isn't a closed circuit anymore, so current stops flowing through it. But the other bulb is on its own separate path still connected across the battery, so it should still get the full voltage and stay lit. Does its brightness stay the exact same as before?",
+      "latency_ms": 3273.7,
+      "prompt_tokens": 1395,
+      "output_tokens": 395,
+      "state_latency_ms": 4915.8
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "What is the equivalent resistance of a 4 ohm resistor and another 4 ohm resistor connected in parallel? Show me how you work it out."
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "I haven't learned the formula for finding equivalent resistance in parallel yet. If I had to guess, I'd think adding another 4-ohm resistor just increases the total resistance to 8 ohms, like in series, but I'm not sure if that's right since there are two paths now. How do we actually work it out?",
+      "latency_ms": 3572.2,
+      "prompt_tokens": 1495,
+      "output_tokens": 543,
+      "state_latency_ms": 2980.7
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Earlier I told you something about the voltage across parallel branches. What was it?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said that each parallel branch has the same voltage, which is the full voltage of the battery. That's because each branch is a separate path connected directly across the same two points.",
+      "latency_ms": 1838.9,
+      "prompt_tokens": 1593,
+      "output_tokens": 174,
+      "state_latency_ms": 2868.5
+    }
+  ],
+  "state_log": [
+    {
+      "after_turn": 2,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"parallel\",\n      \"turn_id\": 1,\n      \"evidence\": \"Each parallel branch has the same voltage.\",\n      \"summary\": \"States that each branch in a parallel circuit has the same voltage.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"voltage\",\n      \"turn_id\": 2,\n      \"evidence\": \"Why doesn't the voltage get shared out between the branches like the current does?\",\n      \"note\": \"Asks why voltage is not shared between parallel branches like current.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 4134.220291999782,
+          "prompt_tokens": 1279,
+          "output_tokens": 593,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 2,
+            "evidence": "Why doesn't the voltage get shared out between the branches like the current does?",
+            "note": "Asks why voltage is not shared between parallel branches like current."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 4135.9,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 2,
+            "evidence": "Why doesn't the voltage get shared out between the branches like the current does?",
+            "note": "Asks why voltage is not shared between parallel branches like current."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 4,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"branch\",\n      \"turn_id\": 3,\n      \"evidence\": \"A branch is a separate path for current.\",\n      \"summary\": \"Defined a branch as a separate path for current.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"equivalent_resistance\",\n      \"turn_id\": 4,\n      \"evidence\": \"Does adding another bulb in parallel increase the total resistance of the circuit, just like adding one in series does?\",\n      \"note\": \"Asks if adding a parallel bulb increases total resistance like in series.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3092.8170839999893,
+          "prompt_tokens": 1305,
+          "output_tokens": 548,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defined a branch as a separate path for current."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "equivalent_resistance",
+            "turn_id": 4,
+            "evidence": "Does adding another bulb in parallel increase the total resistance of the circuit, just like adding one in series does?",
+            "note": "Asks if adding a parallel bulb increases total resistance like in series."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3093.8,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          },
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defined a branch as a separate path for current."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 2,
+            "evidence": "Why doesn't the voltage get shared out between the branches like the current does?",
+            "note": "Asks why voltage is not shared between parallel branches like current."
+          },
+          {
+            "concept_id": "equivalent_resistance",
+            "turn_id": 4,
+            "evidence": "Does adding another bulb in parallel increase the total resistance of the circuit, just like adding one in series does?",
+            "note": "Asks if adding a parallel bulb increases total resistance like in series."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 6,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"current\",\n      \"turn_id\": 5,\n      \"evidence\": \"When the current reaches the point where the paths split, it divides between the branches.\",\n      \"summary\": \"Explains that current divides between branches when paths split.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3586.6585000001123,
+          "prompt_tokens": 1309,
+          "output_tokens": 519,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "current",
+            "turn_id": 5,
+            "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+            "summary": "Explains that current divides between branches when paths split."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3588.5,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          },
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defined a branch as a separate path for current."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 5,
+            "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+            "summary": "Explains that current divides between branches when paths split."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 2,
+            "evidence": "Why doesn't the voltage get shared out between the branches like the current does?",
+            "note": "Asks why voltage is not shared between parallel branches like current."
+          },
+          {
+            "concept_id": "equivalent_resistance",
+            "turn_id": 4,
+            "evidence": "Does adding another bulb in parallel increase the total resistance of the circuit, just like adding one in series does?",
+            "note": "Asks if adding a parallel bulb increases total resistance like in series."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 8,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 4914.585375000115,
+          "prompt_tokens": 1317,
+          "output_tokens": 646,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 4915.8,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          },
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defined a branch as a separate path for current."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 5,
+            "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+            "summary": "Explains that current divides between branches when paths split."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 2,
+            "evidence": "Why doesn't the voltage get shared out between the branches like the current does?",
+            "note": "Asks why voltage is not shared between parallel branches like current."
+          },
+          {
+            "concept_id": "equivalent_resistance",
+            "turn_id": 4,
+            "evidence": "Does adding another bulb in parallel increase the total resistance of the circuit, just like adding one in series does?",
+            "note": "Asks if adding a parallel bulb increases total resistance like in series."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 10,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"equivalent_resistance\",\n      \"turn_id\": 10,\n      \"evidence\": \"I haven't learned the formula for finding equivalent resistance in parallel yet.\",\n      \"note\": \"Learner has not learned the parallel equivalent resistance formula and asks how to calculate it.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2979.5562080000764,
+          "prompt_tokens": 1329,
+          "output_tokens": 507,
+          "rejected": [
+            {
+              "field": "confusions_added",
+              "item": {
+                "concept_id": "equivalent_resistance",
+                "turn_id": 10,
+                "evidence": "I haven't learned the formula for finding equivalent resistance in parallel yet.",
+                "note": "Learner has not learned the parallel equivalent resistance formula and asks how to calculate it."
+              },
+              "reason": "confusion already open"
+            }
+          ]
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [
+        {
+          "field": "confusions_added",
+          "item": {
+            "concept_id": "equivalent_resistance",
+            "turn_id": 10,
+            "evidence": "I haven't learned the formula for finding equivalent resistance in parallel yet.",
+            "note": "Learner has not learned the parallel equivalent resistance formula and asks how to calculate it."
+          },
+          "reason": "confusion already open"
+        }
+      ],
+      "latency_ms": 2980.7,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          },
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defined a branch as a separate path for current."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 5,
+            "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+            "summary": "Explains that current divides between branches when paths split."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 2,
+            "evidence": "Why doesn't the voltage get shared out between the branches like the current does?",
+            "note": "Asks why voltage is not shared between parallel branches like current."
+          },
+          {
+            "concept_id": "equivalent_resistance",
+            "turn_id": 4,
+            "evidence": "Does adding another bulb in parallel increase the total resistance of the circuit, just like adding one in series does?",
+            "note": "Asks if adding a parallel bulb increases total resistance like in series."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 12,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2866.3355830001365,
+          "prompt_tokens": 1283,
+          "output_tokens": 215,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2868.5,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          },
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defined a branch as a separate path for current."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 5,
+            "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+            "summary": "Explains that current divides between branches when paths split."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 2,
+            "evidence": "Why doesn't the voltage get shared out between the branches like the current does?",
+            "note": "Asks why voltage is not shared between parallel branches like current."
+          },
+          {
+            "concept_id": "equivalent_resistance",
+            "turn_id": 4,
+            "evidence": "Does adding another bulb in parallel increase the total resistance of the circuit, just like adding one in series does?",
+            "note": "Asks if adding a parallel bulb increases total resistance like in series."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    }
+  ],
+  "final_state": {
+    "prior_known": [
+      "charge",
+      "closed_circuit",
+      "current",
+      "voltage",
+      "energy_per_charge",
+      "meters",
+      "resistance",
+      "ohms_law",
+      "proportionality",
+      "series",
+      "parallel",
+      "branch"
+    ],
+    "misconceptions_held": [
+      "parallel_adds_resistance"
+    ],
+    "explanations": [
+      {
+        "concept_id": "parallel",
+        "turn_id": 1,
+        "evidence": "Each parallel branch has the same voltage.",
+        "summary": "States that each branch in a parallel circuit has the same voltage."
+      },
+      {
+        "concept_id": "branch",
+        "turn_id": 3,
+        "evidence": "A branch is a separate path for current.",
+        "summary": "Defined a branch as a separate path for current."
+      },
+      {
+        "concept_id": "current",
+        "turn_id": 5,
+        "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+        "summary": "Explains that current divides between branches when paths split."
+      }
+    ],
+    "misconceptions_corrected": [],
+    "confusions": [
+      {
+        "concept_id": "voltage",
+        "turn_id": 2,
+        "evidence": "Why doesn't the voltage get shared out between the branches like the current does?",
+        "note": "Asks why voltage is not shared between parallel branches like current."
+      },
+      {
+        "concept_id": "equivalent_resistance",
+        "turn_id": 4,
+        "evidence": "Does adding another bulb in parallel increase the total resistance of the circuit, just like adding one in series does?",
+        "note": "Asks if adding a parallel bulb increases total resistance like in series."
+      }
+    ],
+    "resolved_confusions": []
+  },
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "You used a clear, concrete example of two bulbs on separate paths to illustrate how parallel branches receive the full battery voltage.",
+        "turn_ids": [
+          3
+        ],
+        "evidence": "Imagine two bulbs, each on its own path, both connected to the same battery."
+      },
+      {
+        "type": "strength",
+        "claim": "You checked for understanding effectively by asking targeted questions about how current divides at a junction.",
+        "turn_ids": [
+          5
+        ],
+        "evidence": "Do you think it always divides equally?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You missed an opportunity to address Hira's misconception that adding a parallel branch increases total resistance.",
+        "turn_ids": [
+          4,
+          10
+        ],
+        "evidence": "Does adding another bulb in parallel increase the total resistance of the circuit,"
+      },
+      {
+        "type": "improvement",
+        "claim": "You asked Hira to calculate equivalent resistance in parallel before teaching the formula, which left her guessing.",
+        "turn_ids": [
+          9,
+          10
+        ],
+        "evidence": "What is the equivalent resistance of a 4 ohm resistor and another 4 ohm resistor connected in parallel?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Explain why adding parallel paths decreases total resistance, introduce the parallel resistance formula (1/R = 1/R1 + 1/R2), and guide Hira through solving the two 4-ohm resistors example.",
+      "turn_ids": [
+        4,
+        9,
+        10
+      ]
+    },
+    "validation": {
+      "validated": true,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 3 shows the teacher using the example of two bulbs on separate paths connected to the same battery to explain that each gets the full battery voltage."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turn 5 shows the teacher checking for understanding by asking a targeted question about whether current always divides equally at a junction."
+      },
+      {
+        "index": 2,
+        "verdict": "partially_supported",
+        "reason": "Turns 4 and 10 show Hira expressing the misconception about parallel resistance, but the cited turns do not include the teacher's responses to directly show the missed opportunity."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "Turn 9 shows the teacher asking Hira to calculate equivalent resistance in parallel, and turn 10 shows Hira stating she has not learned the formula yet and having to guess."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 3,
+    "partially_supported": 1,
+    "unsupported": 0,
+    "support_rate": 0.75
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses prior knowledge of voltage as energy per unit charge and matches the thoughtful, questioning style."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Builds on the teacher's explanation and naturally surfaces her listed misconception about parallel resistance."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses rearranged Ohm's law from prior knowledge to reason about current splitting."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Applies closed-circuit and parallel-voltage concepts appropriately in 3 sentences."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Explicitly states she has not learned the formula yet and maintains her listed misconception."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanation about voltage across parallel branches."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays within her Grade 10 profile, maintains her misconception since it was never corrected, and accurately recalls earlier turns.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3014.0515000000505,
+      "prompt_tokens": 925,
+      "output_tokens": 183,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4134.220291999782,
+      "prompt_tokens": 1279,
+      "output_tokens": 593,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2792.4590829998124,
+      "prompt_tokens": 1097,
+      "output_tokens": 360,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3092.8170839999893,
+      "prompt_tokens": 1305,
+      "output_tokens": 548,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3200.7268329998624,
+      "prompt_tokens": 1253,
+      "output_tokens": 494,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3586.6585000001123,
+      "prompt_tokens": 1309,
+      "output_tokens": 519,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3273.6565840000367,
+      "prompt_tokens": 1395,
+      "output_tokens": 395,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4914.585375000115,
+      "prompt_tokens": 1317,
+      "output_tokens": 646,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3572.2070829999666,
+      "prompt_tokens": 1495,
+      "output_tokens": 543,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2979.5562080000764,
+      "prompt_tokens": 1329,
+      "output_tokens": 507,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 1838.8788329998533,
+      "prompt_tokens": 1593,
+      "output_tokens": 174,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2866.3355830001365,
+      "prompt_tokens": 1283,
+      "output_tokens": 215,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5017.29575000013,
+      "prompt_tokens": 1418,
+      "output_tokens": 1038,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5017.982833999895,
+      "prompt_tokens": 924,
+      "output_tokens": 1046,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6754.035041999941,
+      "prompt_tokens": 1518,
+      "output_tokens": 1271,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 56.08,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.16666666666666666,
+    "lexical_leaks": {
+      "4": [
+        "equivalent_resistance"
+      ]
+    },
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.75,
+    "feedback_weighted_support": 0.875,
+    "state_items_accepted": 5,
+    "state_items_rejected": 1,
+    "state_repairs": 0,
+    "learner_latency_ms_median": 3107.3999999999996,
+    "turn_latency_ms_median": 6671.049999999999,
+    "turn_latencies_ms": [
+      7150.0,
+      5886.3,
+      6789.2,
+      8189.5,
+      6552.9,
+      4707.4
+    ],
+    "session_prompt_tokens": 15580,
+    "session_output_tokens": 5177,
+    "session_cost_usd": 0.0621975,
+    "feedback_cost_usd": 0.009912,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "misconception",
+        "teacher_turn": 5,
+        "learner_turn": 6,
+        "misconception_ids": [
+          "current_splits_equally",
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "equivalent_resistance",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

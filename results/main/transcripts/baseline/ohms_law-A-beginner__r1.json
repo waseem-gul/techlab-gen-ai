@@ -1,0 +1,391 @@
+{
+  "session_id": "ohms_law-A-beginner__baseline__r1",
+  "created_at": "2026-12-10T20:48:27",
+  "topic_id": "ohms_law",
+  "profile_id": "beginner",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "ohms_law-A-beginner",
+    "script_id": "A",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Today's idea is resistance. Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Okay, so what does \"opposes\" mean? Like it blocks the current from going through? And why is it called ohms?",
+      "latency_ms": 2204.9,
+      "prompt_tokens": 717,
+      "output_tokens": 111
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance. So if the voltage stays the same and the resistance goes up, what happens to the current?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Wait, what is V and what is I? I haven't seen that formula before. If resistance blocks the current more, I guess less current can get through?",
+      "latency_ms": 2970.8,
+      "prompt_tokens": 798,
+      "output_tokens": 373
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "Let's try numbers. A 6 volt battery is connected to a 3 ohm resistor. What current flows?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "So 6 equals something times 3? Is the current 2? Also, what do we measure current in?",
+      "latency_ms": 2864.0,
+      "prompt_tokens": 866,
+      "output_tokens": 385
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Now we double the resistance to 6 ohms but keep the battery at 6 volts. What is the new current, and why?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "Is it 1? Because 1 times 6 is 6, and the resistor is twice as hard for the current to get through now. Does that mean the battery will last longer since less current is coming out of it?",
+      "latency_ms": 3687.5,
+      "prompt_tokens": 927,
+      "output_tokens": 406
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Can you also work out the power dissipated in that resistor, in watts?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "I don't know how to work out power yet, we haven't learned that. I've seen watts written on lightbulbs at home, though. What does power mean?",
+      "latency_ms": 2968.2,
+      "prompt_tokens": 999,
+      "output_tokens": 326
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Can you remind me what Ohm's law says, in the words I used at the start?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said V equals I times R. That means the voltage across a resistor equals the current times its resistance, right?",
+      "latency_ms": 3177.2,
+      "prompt_tokens": 1068,
+      "output_tokens": 233
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "You introduced the lesson with a clear and accurate definition of resistance and its unit.",
+        "turn_ids": [
+          1
+        ],
+        "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+      },
+      {
+        "type": "strength",
+        "claim": "You used a well-structured sequence of numerical examples to help the student see how doubling resistance halves the current.",
+        "turn_ids": [
+          5,
+          7
+        ],
+        "evidence": "Now we double the resistance to 6 ohms but keep the battery at 6 volts."
+      },
+      {
+        "type": "improvement",
+        "claim": "You repeatedly moved on without answering the student's direct questions about terminology, symbols, and units.",
+        "turn_ids": [
+          4,
+          5
+        ],
+        "evidence": "Wait, what is V and what is I? I haven't seen that formula before."
+      },
+      {
+        "type": "improvement",
+        "claim": "You missed an opportunity to address the student's misconception about a battery being a finite container of current.",
+        "turn_ids": [
+          8,
+          9
+        ],
+        "evidence": "Does that mean the battery will last longer since less current is coming out of it?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You introduced an advanced extension topic on electrical power before the student had mastered the basic concepts and units of Ohm's law.",
+        "turn_ids": [
+          9,
+          10
+        ],
+        "evidence": "Can you also work out the power dissipated in that resistor, in watts?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Pause to directly answer Ali's earlier questions by defining voltage (V), current (I), and amperes (A), and clarify that a battery provides energy rather than storing a fixed amount of current.",
+      "turn_ids": [
+        4,
+        6,
+        8
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 1 shows the teacher opening the lesson with a clear definition of resistance and stating that it is measured in ohms."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turns 5 and 7 show the teacher using a sequence of numerical examples (6V with 3 ohms, then doubling to 6 ohms) to guide the student to see how current changes."
+      },
+      {
+        "index": 2,
+        "verdict": "partially_supported",
+        "reason": "Turns 4 and 5 show one instance of the teacher moving on without answering the student's question about the symbols V and I, but they do not show this happening 'repeatedly' or involving questions about units."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "In turn 8 the student asks about the battery lasting longer with less current coming out of it, and in turn 9 the teacher ignores this and asks about power instead."
+      },
+      {
+        "index": 4,
+        "verdict": "partially_supported",
+        "reason": "Turns 9 and 10 show the teacher introducing electrical power before the student has learned it, but they do not show whether the student had mastered the basic concepts and units of Ohm's law."
+      }
+    ],
+    "n_claims": 5,
+    "supported": 3,
+    "partially_supported": 2,
+    "unsupported": 0,
+    "support_rate": 0.6
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks about new terms in short, informal sentences matching the beginner profile."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks about unfamiliar symbols and reasons qualitatively using everyday language."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses simple whole-number arithmetic with the given formula and asks for the unit."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Solves with simple arithmetic and naturally expresses the battery_stores_current misconception."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly states power is untaught, uses a household example, and asks for meaning."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanation of Ohm's law."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, asks about new terms, uses simple arithmetic, maintains misconceptions, and recalls prior explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2204.8517079999783,
+      "prompt_tokens": 717,
+      "output_tokens": 111,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2970.7790420000038,
+      "prompt_tokens": 798,
+      "output_tokens": 373,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2863.971832999937,
+      "prompt_tokens": 866,
+      "output_tokens": 385,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3687.5318339999694,
+      "prompt_tokens": 927,
+      "output_tokens": 406,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2968.194583000013,
+      "prompt_tokens": 999,
+      "output_tokens": 326,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3177.170374999946,
+      "prompt_tokens": 1068,
+      "output_tokens": 233,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 8092.848666999998,
+      "prompt_tokens": 1121,
+      "output_tokens": 1898,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6241.322416999992,
+      "prompt_tokens": 1025,
+      "output_tokens": 1287,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5528.722249999987,
+      "prompt_tokens": 1337,
+      "output_tokens": 1165,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 37.74,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": null,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 5,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.6,
+    "feedback_weighted_support": 0.8,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 2969.5,
+    "turn_latency_ms_median": 2969.5,
+    "turn_latencies_ms": [
+      2204.9,
+      2970.8,
+      2864.0,
+      3687.5,
+      2968.2,
+      3177.2
+    ],
+    "session_prompt_tokens": 5375,
+    "session_output_tokens": 1834,
+    "session_cost_usd": 0.0218175,
+    "feedback_cost_usd": 0.0159165,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "power",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

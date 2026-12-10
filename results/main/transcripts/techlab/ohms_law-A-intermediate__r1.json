@@ -1,0 +1,840 @@
+{
+  "session_id": "ohms_law-A-intermediate__techlab__r1",
+  "created_at": "2026-12-10T20:50:28",
+  "topic_id": "ohms_law",
+  "profile_id": "intermediate",
+  "condition": "techlab",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "ohms_law-A-intermediate",
+    "script_id": "A",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Today's idea is resistance. Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Yeah, I remember resistance from before, it's measured in ohms and we use it in V equals I times R. So if a component has more resistance, it's harder for the current to get through, which is why a bulb with higher resistance glows brighter because it has to work harder.",
+      "latency_ms": 3118.3,
+      "prompt_tokens": 992,
+      "output_tokens": 162,
+      "state_latency_ms": 4111.3
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance. So if the voltage stays the same and the resistance goes up, what happens to the current?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "If V stays the same and R goes up, then I has to go down because I equals V divided by R. So less current flows through the resistor.",
+      "latency_ms": 4600.1,
+      "prompt_tokens": 1146,
+      "output_tokens": 161,
+      "state_latency_ms": 3380.4
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "Let's try numbers. A 6 volt battery is connected to a 3 ohm resistor. What current flows?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "Easy, I equals V divided by R, so 6 divided by 3 gives 2 amps. That means 2 amps of current and 6 volts of voltage flow through the 3 ohm resistor.",
+      "latency_ms": 2659.4,
+      "prompt_tokens": 1278,
+      "output_tokens": 343,
+      "state_latency_ms": 2344.9
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Now we double the resistance to 6 ohms but keep the battery at 6 volts. What is the new current, and why?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "The new current is 1 amp because 6 divided by 6 is 1. Since the voltage stays at 6 volts and the resistance doubled, the current gets halved.",
+      "latency_ms": 2466.4,
+      "prompt_tokens": 1357,
+      "output_tokens": 283,
+      "state_latency_ms": 2303.0
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Can you also work out the power dissipated in that resistor, in watts?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "I haven't learned how to work out power or watts yet. We only did V equals I times R so far. How do you calculate power from voltage and current?",
+      "latency_ms": 2780.5,
+      "prompt_tokens": 1418,
+      "output_tokens": 382,
+      "state_latency_ms": 2899.1
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Can you remind me what Ohm's law says, in the words I used at the start?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said Ohm's law is V equals I times R, which means the voltage across a resistor equals the current through it times its resistance. So it just connects those three things together!",
+      "latency_ms": 2445.9,
+      "prompt_tokens": 1502,
+      "output_tokens": 179,
+      "state_latency_ms": 2604.3
+    }
+  ],
+  "state_log": [
+    {
+      "after_turn": 2,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"resistance\",\n      \"turn_id\": 1,\n      \"evidence\": \"Resistance is how much a component opposes the flow of current, and it is measured in ohms.\",\n      \"summary\": \"Defined resistance as opposition to current flow, measured in ohms.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 4109.803959000033,
+          "prompt_tokens": 1375,
+          "output_tokens": 468,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 4111.3,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 4,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"ohms_law\",\n      \"turn_id\": 3,\n      \"evidence\": \"Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.\",\n      \"summary\": \"Defines Ohm's law as V = I x R relating voltage, current, and resistance.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3379.181625000001,
+          "prompt_tokens": 1372,
+          "output_tokens": 565,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3380.4,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 6,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2343.805290999967,
+          "prompt_tokens": 1370,
+          "output_tokens": 255,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2344.9,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 8,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2301.2805419999722,
+          "prompt_tokens": 1367,
+          "output_tokens": 291,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2303.0,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 10,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"power\",\n      \"turn_id\": 10,\n      \"evidence\": \"How do you calculate power from voltage and current?\",\n      \"note\": \"Learner asks how to calculate electrical power from voltage and current.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2897.5309579999475,
+          "prompt_tokens": 1355,
+          "output_tokens": 434,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "power",
+            "turn_id": 10,
+            "evidence": "How do you calculate power from voltage and current?",
+            "note": "Learner asks how to calculate electrical power from voltage and current."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2899.1,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "power",
+            "turn_id": 10,
+            "evidence": "How do you calculate power from voltage and current?",
+            "note": "Learner asks how to calculate electrical power from voltage and current."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 12,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2601.9259160000274,
+          "prompt_tokens": 1372,
+          "output_tokens": 224,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2604.3,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "power",
+            "turn_id": 10,
+            "evidence": "How do you calculate power from voltage and current?",
+            "note": "Learner asks how to calculate electrical power from voltage and current."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    }
+  ],
+  "final_state": {
+    "prior_known": [
+      "charge",
+      "closed_circuit",
+      "current",
+      "voltage",
+      "resistance",
+      "ohms_law",
+      "series",
+      "meters"
+    ],
+    "misconceptions_held": [
+      "current_splits_equally",
+      "voltage_flows",
+      "more_resistance_brighter"
+    ],
+    "explanations": [
+      {
+        "concept_id": "resistance",
+        "turn_id": 1,
+        "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+        "summary": "Defined resistance as opposition to current flow, measured in ohms."
+      },
+      {
+        "concept_id": "ohms_law",
+        "turn_id": 3,
+        "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+        "summary": "Defines Ohm's law as V = I x R relating voltage, current, and resistance."
+      }
+    ],
+    "misconceptions_corrected": [],
+    "confusions": [
+      {
+        "concept_id": "power",
+        "turn_id": 10,
+        "evidence": "How do you calculate power from voltage and current?",
+        "note": "Learner asks how to calculate electrical power from voltage and current."
+      }
+    ],
+    "resolved_confusions": []
+  },
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "You provided a clear and accurate definition of resistance along with its unit of measurement.",
+        "turn_ids": [
+          1
+        ],
+        "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+      },
+      {
+        "type": "strength",
+        "claim": "You used a concrete numerical worked example to help the student see that doubling resistance halves the current at a fixed voltage.",
+        "turn_ids": [
+          5,
+          7
+        ],
+        "evidence": "Now we double the resistance to 6 ohms but keep the battery at 6 volts."
+      },
+      {
+        "type": "improvement",
+        "claim": "You missed opportunities to address the student's misconceptions that higher-resistance bulbs are always brighter and that voltage flows through components.",
+        "turn_ids": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "evidence": "a bulb with higher resistance glows brighter because it has to work harder."
+      },
+      {
+        "type": "improvement",
+        "claim": "You introduced electrical power before the student was ready and then ignored their direct question about how to calculate it.",
+        "turn_ids": [
+          9,
+          10,
+          11
+        ],
+        "evidence": "How do you calculate power from voltage and current?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Answer Sana's open question by briefly introducing P = V x I as an extension, and clarify that voltage is a difference across a component rather than something that flows through it.",
+      "turn_ids": [
+        6,
+        10,
+        11
+      ]
+    },
+    "validation": {
+      "validated": true,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 1 shows the teacher defining resistance as how much a component opposes current flow and stating it is measured in ohms."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turns 5 and 7 show the teacher using a concrete numerical example (6V battery with 3 ohms, then doubling to 6 ohms) to prompt the student to see how doubling resistance affects current."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "In turns 2 and 6, the student states that higher-resistance bulbs glow brighter and that voltage flows through the resistor; in turns 3 and 7, the teacher moves on without addressing either misconception."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "In turn 9 the teacher asks about power in watts, in turn 10 the student says they have not learned it and asks how to calculate it, and in turn 11 the teacher ignores the question and asks about Ohm's law instead."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 4,
+    "partially_supported": 0,
+    "unsupported": 0,
+    "support_rate": 1.0
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses prior knowledge and shows the more_resistance_brighter misconception in a confident tone."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly performs a one-step rearrangement of V=IR within her maths level."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Solves I=V/R and naturally exhibits the voltage_flows misconception."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly calculates the new current and explains the halving relationship."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Appropriately states she has not learned power or watts yet, avoiding a knowledge leak."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier definition of Ohm's law."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, exhibits assigned misconceptions naturally, avoids untaught concepts, and engages directly with every teacher turn.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3118.3303340000066,
+      "prompt_tokens": 992,
+      "output_tokens": 162,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4109.803959000033,
+      "prompt_tokens": 1375,
+      "output_tokens": 468,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4600.149041999998,
+      "prompt_tokens": 1146,
+      "output_tokens": 161,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3379.181625000001,
+      "prompt_tokens": 1372,
+      "output_tokens": 565,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2659.3687920000093,
+      "prompt_tokens": 1278,
+      "output_tokens": 343,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2343.805290999967,
+      "prompt_tokens": 1370,
+      "output_tokens": 255,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2466.4324579999857,
+      "prompt_tokens": 1357,
+      "output_tokens": 283,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2301.2805419999722,
+      "prompt_tokens": 1367,
+      "output_tokens": 291,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2780.508999999938,
+      "prompt_tokens": 1418,
+      "output_tokens": 382,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2897.5309579999475,
+      "prompt_tokens": 1355,
+      "output_tokens": 434,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2445.855999999935,
+      "prompt_tokens": 1502,
+      "output_tokens": 179,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2601.9259160000274,
+      "prompt_tokens": 1372,
+      "output_tokens": 224,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6682.953958999974,
+      "prompt_tokens": 1329,
+      "output_tokens": 1411,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5056.1765840000135,
+      "prompt_tokens": 1076,
+      "output_tokens": 971,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5316.05120800009,
+      "prompt_tokens": 1430,
+      "output_tokens": 1189,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 52.79,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": null,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 1.0,
+    "feedback_weighted_support": 1.0,
+    "state_items_accepted": 3,
+    "state_items_rejected": 0,
+    "state_repairs": 0,
+    "learner_latency_ms_median": 2719.95,
+    "turn_latency_ms_median": 5364.900000000001,
+    "turn_latencies_ms": [
+      7229.6,
+      7980.5,
+      5004.3,
+      4769.4,
+      5679.6,
+      5050.200000000001
+    ],
+    "session_prompt_tokens": 15904,
+    "session_output_tokens": 3747,
+    "session_cost_usd": 0.051958500000000005,
+    "feedback_cost_usd": 0.012576,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "power",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

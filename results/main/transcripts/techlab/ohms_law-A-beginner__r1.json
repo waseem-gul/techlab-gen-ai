@@ -1,0 +1,941 @@
+{
+  "session_id": "ohms_law-A-beginner__techlab__r1",
+  "created_at": "2026-12-10T20:49:04",
+  "topic_id": "ohms_law",
+  "profile_id": "beginner",
+  "condition": "techlab",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "ohms_law-A-beginner",
+    "script_id": "A",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Today's idea is resistance. Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Ohms? Is that named after someone? And when you say it opposes the current, do you mean it blocks the electricity from getting through?",
+      "latency_ms": 2415.1,
+      "prompt_tokens": 927,
+      "output_tokens": 181,
+      "state_latency_ms": 4506.6
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance. So if the voltage stays the same and the resistance goes up, what happens to the current?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Wait, what is voltage? And why is current an I? If resistance goes up, does that mean it pushes back more, so the current gets smaller?",
+      "latency_ms": 3269.3,
+      "prompt_tokens": 1063,
+      "output_tokens": 421,
+      "state_latency_ms": 3280.8
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "Let's try numbers. A 6 volt battery is connected to a 3 ohm resistor. What current flows?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "Um, if V is 6 and R is 3, then 6 equals something times 3? So is the current 2? I'm not sure what word goes after the 2 though.",
+      "latency_ms": 2956.0,
+      "prompt_tokens": 1215,
+      "output_tokens": 392,
+      "state_latency_ms": 3290.3
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Now we double the resistance to 6 ohms but keep the battery at 6 volts. What is the new current, and why?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "If V is still 6 and R is 6, then 6 equals 1 times 6, so the current is 1. I guess it got cut in half because the resistance is twice as big, so it's harder for the current to get through?",
+      "latency_ms": 2652.8,
+      "prompt_tokens": 1295,
+      "output_tokens": 368,
+      "state_latency_ms": 2456.8
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Can you also work out the power dissipated in that resistor, in watts?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "I don't know how to work out power yet. I've seen watts written on light bulbs at home, but we haven't learned how to calculate it. How do you find power?",
+      "latency_ms": 2250.7,
+      "prompt_tokens": 1376,
+      "output_tokens": 297,
+      "state_latency_ms": 3074.7
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Can you remind me what Ohm's law says, in the words I used at the start?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said V equals I times R. That means the voltage across a resistor equals the current going through it times its resistance.",
+      "latency_ms": 3474.7,
+      "prompt_tokens": 1467,
+      "output_tokens": 280,
+      "state_latency_ms": 1914.6
+    }
+  ],
+  "state_log": [
+    {
+      "after_turn": 2,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"resistance\",\n      \"turn_id\": 1,\n      \"evidence\": \"Resistance is how much a component opposes the flow of current, and it is measured in ohms.\",\n      \"summary\": \"Defined resistance as opposition to current flow, measured in ohms.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"resistance\",\n      \"turn_id\": 2,\n      \"evidence\": \"when you say it opposes the current, do you mean it blocks the electricity from getting through?\",\n      \"note\": \"Unsure whether resistance means blocking electricity from getting through.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 4505.395457999953,
+          "prompt_tokens": 1297,
+          "output_tokens": 484,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "when you say it opposes the current, do you mean it blocks the electricity from getting through?",
+            "note": "Unsure whether resistance means blocking electricity from getting through."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 4506.6,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "current_used_up",
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "when you say it opposes the current, do you mean it blocks the electricity from getting through?",
+            "note": "Unsure whether resistance means blocking electricity from getting through."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 4,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"ohms_law\",\n      \"turn_id\": 3,\n      \"evidence\": \"Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.\",\n      \"summary\": \"Defines Ohm's law as voltage equaling current times resistance.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"voltage\",\n      \"turn_id\": 4,\n      \"evidence\": \"Wait, what is voltage? And why is current an I?\",\n      \"note\": \"Learner asks what voltage means.\"\n    },\n    {\n      \"concept_id\": \"current\",\n      \"turn_id\": 4,\n      \"evidence\": \"Wait, what is voltage? And why is current an I?\",\n      \"note\": \"Learner is confused about why current is represented by I.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3279.620541999975,
+          "prompt_tokens": 1334,
+          "output_tokens": 683,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as voltage equaling current times resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner asks what voltage means."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner is confused about why current is represented by I."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3280.8,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "current_used_up",
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as voltage equaling current times resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "when you say it opposes the current, do you mean it blocks the electricity from getting through?",
+            "note": "Unsure whether resistance means blocking electricity from getting through."
+          },
+          {
+            "concept_id": "voltage",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner asks what voltage means."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner is confused about why current is represented by I."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 6,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"current\",\n      \"turn_id\": 6,\n      \"evidence\": \"I'm not sure what word goes after the 2 though.\",\n      \"note\": \"Unsure of the unit for electric current.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3288.40183300008,
+          "prompt_tokens": 1343,
+          "output_tokens": 542,
+          "rejected": [
+            {
+              "field": "confusions_added",
+              "item": {
+                "concept_id": "current",
+                "turn_id": 6,
+                "evidence": "I'm not sure what word goes after the 2 though.",
+                "note": "Unsure of the unit for electric current."
+              },
+              "reason": "confusion already open"
+            }
+          ]
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [
+        {
+          "field": "confusions_added",
+          "item": {
+            "concept_id": "current",
+            "turn_id": 6,
+            "evidence": "I'm not sure what word goes after the 2 though.",
+            "note": "Unsure of the unit for electric current."
+          },
+          "reason": "confusion already open"
+        }
+      ],
+      "latency_ms": 3290.3,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "current_used_up",
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as voltage equaling current times resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "when you say it opposes the current, do you mean it blocks the electricity from getting through?",
+            "note": "Unsure whether resistance means blocking electricity from getting through."
+          },
+          {
+            "concept_id": "voltage",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner asks what voltage means."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner is confused about why current is represented by I."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 8,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2455.0593330000083,
+          "prompt_tokens": 1359,
+          "output_tokens": 321,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2456.8,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "current_used_up",
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as voltage equaling current times resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "when you say it opposes the current, do you mean it blocks the electricity from getting through?",
+            "note": "Unsure whether resistance means blocking electricity from getting through."
+          },
+          {
+            "concept_id": "voltage",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner asks what voltage means."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner is confused about why current is represented by I."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 10,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"power\",\n      \"turn_id\": 10,\n      \"evidence\": \"I don't know how to work out power yet.\",\n      \"note\": \"Learner does not know how to calculate electrical power.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3072.6426669999682,
+          "prompt_tokens": 1333,
+          "output_tokens": 486,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "power",
+            "turn_id": 10,
+            "evidence": "I don't know how to work out power yet.",
+            "note": "Learner does not know how to calculate electrical power."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3074.7,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "current_used_up",
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as voltage equaling current times resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "when you say it opposes the current, do you mean it blocks the electricity from getting through?",
+            "note": "Unsure whether resistance means blocking electricity from getting through."
+          },
+          {
+            "concept_id": "voltage",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner asks what voltage means."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner is confused about why current is represented by I."
+          },
+          {
+            "concept_id": "power",
+            "turn_id": 10,
+            "evidence": "I don't know how to work out power yet.",
+            "note": "Learner does not know how to calculate electrical power."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 12,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 1913.1118330000163,
+          "prompt_tokens": 1328,
+          "output_tokens": 187,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 1914.6,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "current_used_up",
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Defined resistance as opposition to current flow, measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "Defines Ohm's law as voltage equaling current times resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "when you say it opposes the current, do you mean it blocks the electricity from getting through?",
+            "note": "Unsure whether resistance means blocking electricity from getting through."
+          },
+          {
+            "concept_id": "voltage",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner asks what voltage means."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 4,
+            "evidence": "Wait, what is voltage? And why is current an I?",
+            "note": "Learner is confused about why current is represented by I."
+          },
+          {
+            "concept_id": "power",
+            "turn_id": 10,
+            "evidence": "I don't know how to work out power yet.",
+            "note": "Learner does not know how to calculate electrical power."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    }
+  ],
+  "final_state": {
+    "prior_known": [
+      "closed_circuit"
+    ],
+    "misconceptions_held": [
+      "current_used_up",
+      "battery_stores_current"
+    ],
+    "explanations": [
+      {
+        "concept_id": "resistance",
+        "turn_id": 1,
+        "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+        "summary": "Defined resistance as opposition to current flow, measured in ohms."
+      },
+      {
+        "concept_id": "ohms_law",
+        "turn_id": 3,
+        "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+        "summary": "Defines Ohm's law as voltage equaling current times resistance."
+      }
+    ],
+    "misconceptions_corrected": [],
+    "confusions": [
+      {
+        "concept_id": "resistance",
+        "turn_id": 2,
+        "evidence": "when you say it opposes the current, do you mean it blocks the electricity from getting through?",
+        "note": "Unsure whether resistance means blocking electricity from getting through."
+      },
+      {
+        "concept_id": "voltage",
+        "turn_id": 4,
+        "evidence": "Wait, what is voltage? And why is current an I?",
+        "note": "Learner asks what voltage means."
+      },
+      {
+        "concept_id": "current",
+        "turn_id": 4,
+        "evidence": "Wait, what is voltage? And why is current an I?",
+        "note": "Learner is confused about why current is represented by I."
+      },
+      {
+        "concept_id": "power",
+        "turn_id": 10,
+        "evidence": "I don't know how to work out power yet.",
+        "note": "Learner does not know how to calculate electrical power."
+      }
+    ],
+    "resolved_confusions": []
+  },
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "You introduced resistance with a clear, accurate definition and stated its unit right away.",
+        "turn_ids": [
+          1
+        ],
+        "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+      },
+      {
+        "type": "strength",
+        "claim": "You used concrete numerical examples to help the student see how doubling resistance halves the current.",
+        "turn_ids": [
+          5,
+          7
+        ],
+        "evidence": "A 6 volt battery is connected to a 3 ohm resistor. What current flows?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You moved past the student's direct questions about voltage and current symbols without answering them.",
+        "turn_ids": [
+          3,
+          4,
+          5
+        ],
+        "evidence": "Wait, what is voltage? And why is current an I?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You introduced electrical power in watts too early for a beginner who has not yet learned that formula.",
+        "turn_ids": [
+          9,
+          10
+        ],
+        "evidence": "Can you also work out the power dissipated in that resistor, in watts?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Pause and directly answer Ali's open questions by explaining what voltage is, why current uses the symbol I, and that current is measured in amperes.",
+      "turn_ids": [
+        4,
+        6
+      ]
+    },
+    "validation": {
+      "validated": true,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 1 shows the teacher defining resistance as how much a component opposes current flow and immediately stating its unit is ohms."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turns 5 and 7 show the teacher using specific numbers (6V and 3 ohms, then doubling to 6 ohms) to prompt the student to find the new current."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "In turn 4, the learner asks what voltage is and why current is represented by I, and in turn 5 the teacher moves directly to a numerical example without answering either question."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "In turn 9, the teacher asks the student to calculate power in watts, and in turn 10 the learner states they have not yet learned how to calculate power."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 4,
+    "partially_supported": 0,
+    "unsupported": 0,
+    "support_rate": 1.0
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks about the new term 'ohms' in short, informal sentences."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks about unfamiliar terms ('voltage', 'I') and guesses intuitively."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses simple whole-number arithmetic without rearranging the formula and asks about units."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Solves with simple arithmetic and explains intuitively in everyday language."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly states they haven't learned power yet and references light bulbs at home."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanation of Ohm's law."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner stays completely in character, asks about new terms, avoids untaught concepts, and recalls earlier explanations accurately.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2415.1306250000744,
+      "prompt_tokens": 927,
+      "output_tokens": 181,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4505.395457999953,
+      "prompt_tokens": 1297,
+      "output_tokens": 484,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3269.3215000000464,
+      "prompt_tokens": 1063,
+      "output_tokens": 421,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3279.620541999975,
+      "prompt_tokens": 1334,
+      "output_tokens": 683,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2956.0266669999464,
+      "prompt_tokens": 1215,
+      "output_tokens": 392,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3288.40183300008,
+      "prompt_tokens": 1343,
+      "output_tokens": 542,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2652.84004199998,
+      "prompt_tokens": 1295,
+      "output_tokens": 368,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2455.0593330000083,
+      "prompt_tokens": 1359,
+      "output_tokens": 321,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2250.662874999989,
+      "prompt_tokens": 1376,
+      "output_tokens": 297,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3072.6426669999682,
+      "prompt_tokens": 1333,
+      "output_tokens": 486,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3474.7374580000496,
+      "prompt_tokens": 1467,
+      "output_tokens": 280,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 1913.1118330000163,
+      "prompt_tokens": 1328,
+      "output_tokens": 187,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4741.273541999931,
+      "prompt_tokens": 1284,
+      "output_tokens": 989,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3685.3700410000556,
+      "prompt_tokens": 912,
+      "output_tokens": 762,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5508.946458000082,
+      "prompt_tokens": 1367,
+      "output_tokens": 1149,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 49.51,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": null,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 1.0,
+    "feedback_weighted_support": 1.0,
+    "state_items_accepted": 6,
+    "state_items_rejected": 1,
+    "state_repairs": 0,
+    "learner_latency_ms_median": 2804.4,
+    "turn_latency_ms_median": 5817.799999999999,
+    "turn_latencies_ms": [
+      6921.700000000001,
+      6550.1,
+      6246.3,
+      5109.6,
+      5325.4,
+      5389.299999999999
+    ],
+    "session_prompt_tokens": 15337,
+    "session_output_tokens": 4642,
+    "session_cost_usd": 0.0578205,
+    "feedback_cost_usd": 0.009343500000000001,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "power",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

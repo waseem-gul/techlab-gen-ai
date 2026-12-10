@@ -1,0 +1,865 @@
+{
+  "session_id": "current_voltage-A-beginner__techlab__r1",
+  "created_at": "2026-12-10T20:40:11",
+  "topic_id": "current_voltage",
+  "profile_id": "beginner",
+  "condition": "techlab",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "current_voltage-A-beginner",
+    "script_id": "A",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Today we'll talk about electric current. Current is the flow of electric charge around a closed circuit. Have you ever wondered why a bulb lights up as soon as you flip the switch?"
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Yeah, I always wondered how it turns on so fast! Wait, what is electric charge? Is that like the stuff inside the battery that flows out to the bulb?",
+      "latency_ms": 3019.8,
+      "prompt_tokens": 906,
+      "output_tokens": 205,
+      "state_latency_ms": 3616.7
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "Think of the wires as pipes full of water. The battery is like a pump that pushes the water around, and the flow of water is like the current. What do you think the pump's push is like in a real circuit?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Is the push like how strong the battery is? Like how a big battery pushes harder than a small one?",
+      "latency_ms": 2793.9,
+      "prompt_tokens": 1049,
+      "output_tokens": 331,
+      "state_latency_ms": 3674.8
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "That push is called voltage, or potential difference, and it is measured in volts. A bigger voltage gives the charges a bigger push. Can you tell me in your own words what current is and what voltage is?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "So current is the flow of charge moving around the circuit, like the water flowing in the pipes. And voltage is how hard the battery pushes it, like the pump!",
+      "latency_ms": 3279.1,
+      "prompt_tokens": 1124,
+      "output_tokens": 486,
+      "state_latency_ms": 2783.2
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Here is a question for you: if a current of 2 amps goes into a bulb, how much current comes out of the other side?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "Less than 2 amps, right? Maybe like 1 amp, because the bulb has to use some of the current to make light.",
+      "latency_ms": 2513.0,
+      "prompt_tokens": 1237,
+      "output_tokens": 287,
+      "state_latency_ms": 1725.2
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Actually, the same current comes out: charge is not used up in the bulb, energy is. Before we finish, can you tell me what Kirchhoff's current law says?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "Oh, so 2 amps comes out too? That's cool, I thought the bulb ate some of it. But I don't know what Kirchhoff's current law is, we haven't learned that yet!",
+      "latency_ms": 3027.4,
+      "prompt_tokens": 1311,
+      "output_tokens": 414,
+      "state_latency_ms": 4937.4
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Let's recap. At the start I compared the battery to something. What was it, and what did the flow of water stand for?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You compared the battery to a pump! And the flow of water stood for the current moving around the circuit.",
+      "latency_ms": 3072.3,
+      "prompt_tokens": 1447,
+      "output_tokens": 125,
+      "state_latency_ms": 2398.7
+    }
+  ],
+  "state_log": [
+    {
+      "after_turn": 2,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"current\",\n      \"turn_id\": 1,\n      \"evidence\": \"Current is the flow of electric charge around a closed circuit.\",\n      \"summary\": \"Defined current as the flow of electric charge around a closed circuit.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"charge\",\n      \"turn_id\": 2,\n      \"evidence\": \"Wait, what is electric charge?\",\n      \"note\": \"Asks what electric charge is and if it comes from the battery.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3615.5136669999947,
+          "prompt_tokens": 1311,
+          "output_tokens": 655,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "current",
+            "turn_id": 1,
+            "evidence": "Current is the flow of electric charge around a closed circuit.",
+            "summary": "Defined current as the flow of electric charge around a closed circuit."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "charge",
+            "turn_id": 2,
+            "evidence": "Wait, what is electric charge?",
+            "note": "Asks what electric charge is and if it comes from the battery."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3616.7,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "current_used_up",
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "current",
+            "turn_id": 1,
+            "evidence": "Current is the flow of electric charge around a closed circuit.",
+            "summary": "Defined current as the flow of electric charge around a closed circuit."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "charge",
+            "turn_id": 2,
+            "evidence": "Wait, what is electric charge?",
+            "note": "Asks what electric charge is and if it comes from the battery."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 4,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3673.4161669999994,
+          "prompt_tokens": 1325,
+          "output_tokens": 394,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3674.8,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "current_used_up",
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "current",
+            "turn_id": 1,
+            "evidence": "Current is the flow of electric charge around a closed circuit.",
+            "summary": "Defined current as the flow of electric charge around a closed circuit."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "charge",
+            "turn_id": 2,
+            "evidence": "Wait, what is electric charge?",
+            "note": "Asks what electric charge is and if it comes from the battery."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 6,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"voltage\",\n      \"turn_id\": 5,\n      \"evidence\": \"That push is called voltage, or potential difference, and it is measured in volts.\",\n      \"summary\": \"Explains voltage as the push on charges, measured in volts.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2781.7255419999965,
+          "prompt_tokens": 1332,
+          "output_tokens": 435,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 5,
+            "evidence": "That push is called voltage, or potential difference, and it is measured in volts.",
+            "summary": "Explains voltage as the push on charges, measured in volts."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2783.2,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "current_used_up",
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "current",
+            "turn_id": 1,
+            "evidence": "Current is the flow of electric charge around a closed circuit.",
+            "summary": "Defined current as the flow of electric charge around a closed circuit."
+          },
+          {
+            "concept_id": "voltage",
+            "turn_id": 5,
+            "evidence": "That push is called voltage, or potential difference, and it is measured in volts.",
+            "summary": "Explains voltage as the push on charges, measured in volts."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "charge",
+            "turn_id": 2,
+            "evidence": "Wait, what is electric charge?",
+            "note": "Asks what electric charge is and if it comes from the battery."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 8,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 1723.5887919999939,
+          "prompt_tokens": 1317,
+          "output_tokens": 226,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 1725.2,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "current_used_up",
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "current",
+            "turn_id": 1,
+            "evidence": "Current is the flow of electric charge around a closed circuit.",
+            "summary": "Defined current as the flow of electric charge around a closed circuit."
+          },
+          {
+            "concept_id": "voltage",
+            "turn_id": 5,
+            "evidence": "That push is called voltage, or potential difference, and it is measured in volts.",
+            "summary": "Explains voltage as the push on charges, measured in volts."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "charge",
+            "turn_id": 2,
+            "evidence": "Wait, what is electric charge?",
+            "note": "Asks what electric charge is and if it comes from the battery."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 10,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [\n    {\n      \"misconception_id\": \"current_used_up\",\n      \"turn_id\": 9,\n      \"evidence\": \"Actually, the same current comes out: charge is not used up in the bulb, energy is.\"\n    }\n  ],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"kirchhoff\",\n      \"turn_id\": 10,\n      \"evidence\": \"But I don't know what Kirchhoff's current law is, we haven't learned that yet!\",\n      \"note\": \"Learner states they do not know what Kirchhoff's current law is.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 4935.054042000004,
+          "prompt_tokens": 1343,
+          "output_tokens": 1011,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [
+          {
+            "misconception_id": "current_used_up",
+            "turn_id": 9,
+            "evidence": "Actually, the same current comes out: charge is not used up in the bulb, energy is."
+          }
+        ],
+        "confusions_added": [
+          {
+            "concept_id": "kirchhoff",
+            "turn_id": 10,
+            "evidence": "But I don't know what Kirchhoff's current law is, we haven't learned that yet!",
+            "note": "Learner states they do not know what Kirchhoff's current law is."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 4937.4,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "current",
+            "turn_id": 1,
+            "evidence": "Current is the flow of electric charge around a closed circuit.",
+            "summary": "Defined current as the flow of electric charge around a closed circuit."
+          },
+          {
+            "concept_id": "voltage",
+            "turn_id": 5,
+            "evidence": "That push is called voltage, or potential difference, and it is measured in volts.",
+            "summary": "Explains voltage as the push on charges, measured in volts."
+          }
+        ],
+        "misconceptions_corrected": [
+          {
+            "misconception_id": "current_used_up",
+            "turn_id": 9,
+            "evidence": "Actually, the same current comes out: charge is not used up in the bulb, energy is."
+          }
+        ],
+        "confusions": [
+          {
+            "concept_id": "charge",
+            "turn_id": 2,
+            "evidence": "Wait, what is electric charge?",
+            "note": "Asks what electric charge is and if it comes from the battery."
+          },
+          {
+            "concept_id": "kirchhoff",
+            "turn_id": 10,
+            "evidence": "But I don't know what Kirchhoff's current law is, we haven't learned that yet!",
+            "note": "Learner states they do not know what Kirchhoff's current law is."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 12,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2397.262249999997,
+          "prompt_tokens": 1269,
+          "output_tokens": 221,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2398.7,
+      "state_after": {
+        "prior_known": [
+          "closed_circuit"
+        ],
+        "misconceptions_held": [
+          "battery_stores_current"
+        ],
+        "explanations": [
+          {
+            "concept_id": "current",
+            "turn_id": 1,
+            "evidence": "Current is the flow of electric charge around a closed circuit.",
+            "summary": "Defined current as the flow of electric charge around a closed circuit."
+          },
+          {
+            "concept_id": "voltage",
+            "turn_id": 5,
+            "evidence": "That push is called voltage, or potential difference, and it is measured in volts.",
+            "summary": "Explains voltage as the push on charges, measured in volts."
+          }
+        ],
+        "misconceptions_corrected": [
+          {
+            "misconception_id": "current_used_up",
+            "turn_id": 9,
+            "evidence": "Actually, the same current comes out: charge is not used up in the bulb, energy is."
+          }
+        ],
+        "confusions": [
+          {
+            "concept_id": "charge",
+            "turn_id": 2,
+            "evidence": "Wait, what is electric charge?",
+            "note": "Asks what electric charge is and if it comes from the battery."
+          },
+          {
+            "concept_id": "kirchhoff",
+            "turn_id": 10,
+            "evidence": "But I don't know what Kirchhoff's current law is, we haven't learned that yet!",
+            "note": "Learner states they do not know what Kirchhoff's current law is."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    }
+  ],
+  "final_state": {
+    "prior_known": [
+      "closed_circuit"
+    ],
+    "misconceptions_held": [
+      "battery_stores_current"
+    ],
+    "explanations": [
+      {
+        "concept_id": "current",
+        "turn_id": 1,
+        "evidence": "Current is the flow of electric charge around a closed circuit.",
+        "summary": "Defined current as the flow of electric charge around a closed circuit."
+      },
+      {
+        "concept_id": "voltage",
+        "turn_id": 5,
+        "evidence": "That push is called voltage, or potential difference, and it is measured in volts.",
+        "summary": "Explains voltage as the push on charges, measured in volts."
+      }
+    ],
+    "misconceptions_corrected": [
+      {
+        "misconception_id": "current_used_up",
+        "turn_id": 9,
+        "evidence": "Actually, the same current comes out: charge is not used up in the bulb, energy is."
+      }
+    ],
+    "confusions": [
+      {
+        "concept_id": "charge",
+        "turn_id": 2,
+        "evidence": "Wait, what is electric charge?",
+        "note": "Asks what electric charge is and if it comes from the battery."
+      },
+      {
+        "concept_id": "kirchhoff",
+        "turn_id": 10,
+        "evidence": "But I don't know what Kirchhoff's current law is, we haven't learned that yet!",
+        "note": "Learner states they do not know what Kirchhoff's current law is."
+      }
+    ],
+    "resolved_confusions": []
+  },
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "The trainee effectively used the water-and-pump analogy to help the student visualize current and voltage.",
+        "turn_ids": [
+          3
+        ],
+        "evidence": "The battery is like a pump that pushes the water around, and the flow of water is like the current."
+      },
+      {
+        "type": "strength",
+        "claim": "The trainee checked for understanding by asking the student to explain current and voltage in their own words.",
+        "turn_ids": [
+          5
+        ],
+        "evidence": "Can you tell me in your own words what current is and what voltage is?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee missed the student's question about electric charge and left the misconception that the battery stores current unaddressed.",
+        "turn_ids": [
+          2,
+          3
+        ],
+        "evidence": "Wait, what is electric charge? Is that like the stuff inside the battery that flows out to the bulb?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee introduced Kirchhoff's current law, which is an extension topic not appropriate for a Grade 7 beginner.",
+        "turn_ids": [
+          9,
+          10
+        ],
+        "evidence": "Before we finish, can you tell me what Kirchhoff's current law says?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Briefly explain what electric charge is in simple terms (e.g., tiny particles already present in the wires) and clarify that the battery pushes these charges rather than storing them like a tank that empties.",
+      "turn_ids": [
+        2,
+        3
+      ]
+    },
+    "validation": {
+      "validated": true,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 3 shows the trainee using the water-and-pump analogy to explain current and prompt the student to think about voltage."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turn 5 directly shows the trainee asking the student to explain current and voltage in their own words."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "Turn 2 shows the student asking what electric charge is and whether it flows out from inside the battery, and turn 3 shows the trainee moving on to the water-and-pump analogy without answering the question or addressing the misconception."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "Turns 9 and 10 show the trainee asking about Kirchhoff's current law and the student stating they have not learned it yet."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 4,
+    "partially_supported": 0,
+    "unsupported": 0,
+    "support_rate": 1.0
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks about new term 'electric charge' and shows battery misconception in short, informal sentences."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses everyday comparison about big and small batteries to guess what the pump's push means."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Paraphrases current and voltage using the teacher's water-pipe analogy in simple, informal language."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Applies the assigned current-used-up misconception using simple whole numbers."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accepts the teacher's correction and honestly states they have not learned Kirchhoff's current law."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the pump and water-flow analogies from earlier in the lesson."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, uses appropriate misconceptions, asks about new terms, and accurately recalls earlier analogies.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3019.7943330000003,
+      "prompt_tokens": 906,
+      "output_tokens": 205,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3615.5136669999947,
+      "prompt_tokens": 1311,
+      "output_tokens": 655,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2793.9117499999993,
+      "prompt_tokens": 1049,
+      "output_tokens": 331,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3673.4161669999994,
+      "prompt_tokens": 1325,
+      "output_tokens": 394,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3279.094167000004,
+      "prompt_tokens": 1124,
+      "output_tokens": 486,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2781.7255419999965,
+      "prompt_tokens": 1332,
+      "output_tokens": 435,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2513.0423330000012,
+      "prompt_tokens": 1237,
+      "output_tokens": 287,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 1723.5887919999939,
+      "prompt_tokens": 1317,
+      "output_tokens": 226,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3027.406166999995,
+      "prompt_tokens": 1311,
+      "output_tokens": 414,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4935.054042000004,
+      "prompt_tokens": 1343,
+      "output_tokens": 1011,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3072.274374999999,
+      "prompt_tokens": 1447,
+      "output_tokens": 125,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2397.262249999997,
+      "prompt_tokens": 1269,
+      "output_tokens": 221,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5456.3807910000005,
+      "prompt_tokens": 1269,
+      "output_tokens": 1284,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4908.185250000002,
+      "prompt_tokens": 889,
+      "output_tokens": 1071,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5167.538708999999,
+      "prompt_tokens": 1392,
+      "output_tokens": 1050,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 52.4,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 1.0,
+    "feedback_weighted_support": 1.0,
+    "state_items_accepted": 5,
+    "state_items_rejected": 0,
+    "state_repairs": 0,
+    "learner_latency_ms_median": 3023.6000000000004,
+    "turn_latency_ms_median": 6265.5,
+    "turn_latencies_ms": [
+      6636.5,
+      6468.700000000001,
+      6062.299999999999,
+      4238.2,
+      7964.799999999999,
+      5471.0
+    ],
+    "session_prompt_tokens": 14971,
+    "session_output_tokens": 4790,
+    "session_cost_usd": 0.0583815,
+    "feedback_cost_usd": 0.011533499999999999,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "recall",
+        "teacher_turn": 5,
+        "learner_turn": 6,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "misconception",
+        "teacher_turn": 7,
+        "learner_turn": 8,
+        "misconception_ids": [
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "kirchhoff",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

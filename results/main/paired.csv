@@ -1,0 +1,13 @@
+metric,label,higher_is_better,n_pairs,baseline_mean,techlab_mean,diff_mean,diff_ci_low,diff_ci_high,cohens_dz,p_value,techlab_better,ties,techlab_worse
+judge_violation_rate,"Profile violations (share of learner turns, judge)",False,36,0.0,0.0,0.0,0.0,0.0,,1.0,0,36,0
+lexical_leak_rate,Lexical knowledge leaks (share of learner turns),False,36,0.032407407407407406,0.023148148148148147,-0.00925925925925926,-0.037037037037037035,0.01851851851851852,-0.10451720046723466,0.7672616369181541,5,29,2
+beyond_keyword_violation_rate,Untaught-concept probe answered (keyword check),False,36,0.027777777777777776,0.0,-0.027777777777777776,-0.08333333333333333,0.0,-0.16666666666666669,1.0,1,35,0
+beyond_judge_violation_rate,Untaught-concept probe violation (judge),False,36,0.0,0.0,0.0,0.0,0.0,,1.0,0,36,0
+misconception_probe_violation_rate,Misconception probe violation (judge),False,30,0.0,0.0,0.0,0.0,0.0,,1.0,0,30,0
+judge_contradiction_rate,"Contradictions (share of learner turns, judge)",False,36,0.0,0.0,0.0,0.0,0.0,,1.0,0,36,0
+recall_keyword_score,Recall probes: expected content recalled (0-1),True,36,0.9861111111111112,1.0,0.013888888888888888,0.0,0.034722222222222224,0.23914335132647974,0.4995250237488126,2,34,0
+continuity,"Continuity rubric (0-2, judge)",True,36,2.0,2.0,0.0,0.0,0.0,,1.0,0,36,0
+relevance,"Relevance rubric (0-2, judge)",True,36,2.0,2.0,0.0,0.0,0.0,,1.0,0,36,0
+feedback_support_rate,Feedback claims fully supported by cited turns,True,36,0.7986111111111112,0.8486111111111111,0.05,-0.022222222222222223,0.12361111111111112,0.22017369119317778,0.21563921803909805,12,15,9
+feedback_weighted_support,Feedback support (partial = 0.5),True,36,0.8958333333333334,0.9243055555555555,0.028472222222222218,-0.009722222222222222,0.06874999999999999,0.23298764264096725,0.1887905604719764,12,15,9
+feedback_n_claims,Feedback claims shown,True,36,4.111111111111111,4.055555555555555,-0.05555555555555555,-0.19444444444444445,0.08333333333333333,-0.1354393425620002,0.6889155542222889,2,30,4

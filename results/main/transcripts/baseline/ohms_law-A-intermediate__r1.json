@@ -1,0 +1,377 @@
+{
+  "session_id": "ohms_law-A-intermediate__baseline__r1",
+  "created_at": "2026-12-10T20:49:54",
+  "topic_id": "ohms_law",
+  "profile_id": "intermediate",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "ohms_law-A-intermediate",
+    "script_id": "A",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Today's idea is resistance. Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Yeah, I remember that, it's the R in V equals I times R. So if a bulb has a higher resistance, it has to work harder to push the current through, which makes it glow brighter, right?",
+      "latency_ms": 3970.7,
+      "prompt_tokens": 751,
+      "output_tokens": 346
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance. So if the voltage stays the same and the resistance goes up, what happens to the current?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Oh, that's easy, the current goes down because I equals V divided by R. If you're dividing by a bigger number, you get a smaller answer.",
+      "latency_ms": 2662.7,
+      "prompt_tokens": 851,
+      "output_tokens": 339
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "Let's try numbers. A 6 volt battery is connected to a 3 ohm resistor. What current flows?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "That's 2 amps! You just do 6 divided by 3. So 2 amps of current flows, and all 6 volts flow through the resistor too.",
+      "latency_ms": 2407.3,
+      "prompt_tokens": 920,
+      "output_tokens": 237
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Now we double the resistance to 6 ohms but keep the battery at 6 volts. What is the new current, and why?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "The new current is 1 amp, because 6 divided by 6 is 1. Since the resistance doubled, it's twice as hard for the current to get through, so the current gets cut in half.",
+      "latency_ms": 2306.0,
+      "prompt_tokens": 993,
+      "output_tokens": 275
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Can you also work out the power dissipated in that resistor, in watts?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "Wait, we haven't learned how to calculate power in watts yet! I know V equals I times R, but there's no P in that formula. Do I need a different equation for power?",
+      "latency_ms": 3135.7,
+      "prompt_tokens": 1063,
+      "output_tokens": 422
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Can you remind me what Ohm's law says, in the words I used at the start?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said Ohm's law is V equals I times R, which means the voltage across a resistor equals the current through it times its resistance. That's why we could just divide the voltage by the resistance to find the amps.",
+      "latency_ms": 2286.0,
+      "prompt_tokens": 1135,
+      "output_tokens": 302
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "You gave a clear and accurate definition of resistance and its unit at the start of the lesson.",
+        "turn_ids": [
+          1
+        ],
+        "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+      },
+      {
+        "type": "strength",
+        "claim": "You used a well-structured worked example with simple numbers to help the student see how doubling resistance halves the current.",
+        "turn_ids": [
+          5,
+          7
+        ],
+        "evidence": "Now we double the resistance to 6 ohms but keep the battery at 6 volts."
+      },
+      {
+        "type": "improvement",
+        "claim": "You missed the opportunity to address the student's misconception that voltage 'flows through' a component rather than being a difference across it.",
+        "turn_ids": [
+          6,
+          7
+        ],
+        "evidence": "So 2 amps of current flows, and all 6 volts flow through the resistor too."
+      },
+      {
+        "type": "improvement",
+        "claim": "You introduced electrical power prematurely and did not answer the student's direct question about whether they needed a different equation.",
+        "turn_ids": [
+          9,
+          10,
+          11
+        ],
+        "evidence": "Can you also work out the power dissipated in that resistor, in watts?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Explicitly correct the student's misconception that voltage flows through a resistor by explaining that voltage is the potential difference across the component, and clarify that power is an extension topic they do not need yet.",
+      "turn_ids": [
+        6,
+        10
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 1 is at the start of the lesson and shows the teacher clearly and accurately defining resistance and its unit (ohms)."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turns 5 and 7 show the teacher using simple numbers (6V and 3 ohms, then doubling to 6 ohms) to guide the student to see how doubling resistance affects current."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "In turn 6, the learner says 'all 6 volts flow through the resistor too,' and in turn 7, the teacher moves on to the next question without addressing this misconception."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "In turn 9, the teacher asks about power; in turn 10, the learner says they haven't learned it yet and asks if they need a different equation; in turn 11, the teacher does not answer the question and instead asks about Ohm's law."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 4,
+    "partially_supported": 0,
+    "unsupported": 0,
+    "support_rate": 1.0
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses prior knowledge of V=IR and displays the more_resistance_brighter misconception."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly rearranges V=IR in one step, matching the profile's maths level and confident style."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Substitutes numbers into V=IR and naturally displays the voltage_flows misconception."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly calculates the new current and gives a brief, confident explanation."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Appropriately states that power in watts has not been taught yet."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanation of Ohm's law."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, displays assigned misconceptions naturally, avoids untaught concepts, and accurately recalls the teacher's earlier explanation.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3970.6949579999673,
+      "prompt_tokens": 751,
+      "output_tokens": 346,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2662.6697500000773,
+      "prompt_tokens": 851,
+      "output_tokens": 339,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2407.2930840000026,
+      "prompt_tokens": 920,
+      "output_tokens": 237,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2305.957416999945,
+      "prompt_tokens": 993,
+      "output_tokens": 275,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3135.7400840000764,
+      "prompt_tokens": 1063,
+      "output_tokens": 422,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2285.96595800002,
+      "prompt_tokens": 1135,
+      "output_tokens": 302,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6561.044458999959,
+      "prompt_tokens": 1231,
+      "output_tokens": 1338,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4795.426582999994,
+      "prompt_tokens": 919,
+      "output_tokens": 915,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5642.97108400001,
+      "prompt_tokens": 1437,
+      "output_tokens": 1169,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 33.77,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": null,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 1.0,
+    "feedback_weighted_support": 1.0,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 2535.0,
+    "turn_latency_ms_median": 2535.0,
+    "turn_latencies_ms": [
+      3970.7,
+      2662.7,
+      2407.3,
+      2306.0,
+      3135.7,
+      2286.0
+    ],
+    "session_prompt_tokens": 5713,
+    "session_output_tokens": 1921,
+    "session_cost_usd": 0.022977,
+    "feedback_cost_usd": 0.0118815,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "power",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

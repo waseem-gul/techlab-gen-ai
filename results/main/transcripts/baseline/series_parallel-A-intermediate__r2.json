@@ -1,0 +1,386 @@
+{
+  "session_id": "series_parallel-A-intermediate__baseline__r2",
+  "created_at": "2026-12-10T21:25:53",
+  "topic_id": "series_parallel",
+  "profile_id": "intermediate",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "series_parallel-A-intermediate",
+    "script_id": "A",
+    "repeat": 2,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Each parallel branch has the same voltage."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Oh, okay, so the full voltage from the battery flows down each branch? That makes sense, because if it's 6 volts at the battery, 6 volts goes through the first branch and 6 volts goes through the second branch too. Does that mean the current also splits equally between them?",
+      "latency_ms": 3645.0,
+      "prompt_tokens": 723,
+      "output_tokens": 284
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "A branch is a separate path for current. Imagine two bulbs, each on its own path, both connected to the same battery. Each bulb gets the full battery voltage."
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Got it, that's easy to picture. So if one of those bulbs has a higher resistance than the other, it'll be brighter because it has to work harder, right? And at the junction, the current still splits fifty-fifty so both paths get the exact same amount of current.",
+      "latency_ms": 3176.0,
+      "prompt_tokens": 829,
+      "output_tokens": 365
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "When the current reaches the point where the paths split, it divides between the branches. Do you think it always divides equally?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "Yeah, I'm pretty sure it does. If the current hits a junction with two branches, it just splits in half so each path gets fifty percent. Why wouldn't it?",
+      "latency_ms": 2353.9,
+      "prompt_tokens": 925,
+      "output_tokens": 195
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "The branch with less resistance takes more current. What happens to the other bulb if one path is opened, for example by unscrewing one bulb?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "Oh, okay, so more current goes down the easier path. If you unscrew one bulb, that path is broken so it goes out, but the other bulb is on its own separate path so it stays lit. Does it get brighter now that all the current goes to it instead of splitting?",
+      "latency_ms": 3645.6,
+      "prompt_tokens": 1002,
+      "output_tokens": 437
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "What is the equivalent resistance of a 4 ohm resistor and another 4 ohm resistor connected in parallel? Show me how you work it out."
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "I haven't learned how to calculate total resistance for parallel circuits yet. If it's like series, I'd guess you just add them together to get 8 ohms. Is it 8 ohms, or does it work differently because they're on separate paths?",
+      "latency_ms": 3730.5,
+      "prompt_tokens": 1100,
+      "output_tokens": 486
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Earlier I told you something about the voltage across parallel branches. What was it?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said that each parallel branch has the same voltage, so each bulb gets the full battery voltage. Like if it's a 6-volt battery, 6 volts goes through each branch.",
+      "latency_ms": 2350.6,
+      "prompt_tokens": 1182,
+      "output_tokens": 263
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "You used a clear, concrete example of two bulbs on separate paths to help the student visualize parallel branches.",
+        "turn_ids": [
+          3
+        ],
+        "evidence": "Imagine two bulbs, each on its own path, both connected to the same battery."
+      },
+      {
+        "type": "strength",
+        "claim": "You asked a targeted question to surface and challenge the student's misconception that current always splits equally at a junction.",
+        "turn_ids": [
+          5
+        ],
+        "evidence": "Do you think it always divides equally?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You did not correct the student's misconception that voltage flows through branches like current rather than being a potential difference across them.",
+        "turn_ids": [
+          2,
+          12
+        ],
+        "evidence": "so the full voltage from the battery flows down each branch?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You ignored the student's question about whether the remaining bulb gets brighter and abruptly jumped to an unintroduced extension topic on equivalent resistance.",
+        "turn_ids": [
+          8,
+          9
+        ],
+        "evidence": "What is the equivalent resistance of a 4 ohm resistor and another 4 ohm resistor"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Return to the student's unanswered question about whether the remaining bulb gets brighter, and use it to clarify that each branch keeps the same voltage across it (rather than voltage flowing through it) so its brightness stays the same.",
+      "turn_ids": [
+        8,
+        12
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 3 shows the teacher using the concrete example of 'two bulbs, each on its own path, both connected to the same battery' to explain what a branch is."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turn 5 shows the teacher asking 'Do you think it always divides equally?' right after describing current splitting at a junction."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "Turn 2 shows the learner expressing the misconception that voltage 'flows down' and 'goes through' each branch, and turn 12 shows the learner still stating '6 volts goes through each branch,' indicating it was not corrected."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "In turn 8 the learner asks if the remaining bulb gets brighter, and in turn 9 the teacher does not answer the question and instead asks about equivalent resistance."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 4,
+    "partially_supported": 0,
+    "unsupported": 0,
+    "support_rate": 1.0
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Displays voltage_flows and current_splits_equally misconceptions while engaging with the teacher's explanation."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Applies more_resistance_brighter and current_splits_equally misconceptions in a confident, concise style."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Maintains current_splits_equally misconception before being corrected by the teacher."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Acknowledges the teacher's correction on current splitting and answers the open-circuit question."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly notes parallel resistance is untaught and guesses using prior knowledge of series circuits."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanation while retaining the uncorrected voltage_flows misconception."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, holds onto uncorrected misconceptions, updates appropriately when corrected, and accurately recalls earlier teacher explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3644.956957999966,
+      "prompt_tokens": 723,
+      "output_tokens": 284,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3175.958249999894,
+      "prompt_tokens": 829,
+      "output_tokens": 365,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2353.8787080001384,
+      "prompt_tokens": 925,
+      "output_tokens": 195,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3645.587792000242,
+      "prompt_tokens": 1002,
+      "output_tokens": 437,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3730.451040999924,
+      "prompt_tokens": 1100,
+      "output_tokens": 486,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2350.587500000074,
+      "prompt_tokens": 1182,
+      "output_tokens": 263,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 7068.410249999943,
+      "prompt_tokens": 1271,
+      "output_tokens": 1613,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4502.468000000135,
+      "prompt_tokens": 894,
+      "output_tokens": 905,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6324.262500000259,
+      "prompt_tokens": 1485,
+      "output_tokens": 1388,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 36.8,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 1.0,
+    "feedback_weighted_support": 1.0,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 3410.5,
+    "turn_latency_ms_median": 3410.5,
+    "turn_latencies_ms": [
+      3645.0,
+      3176.0,
+      2353.9,
+      3645.6,
+      3730.5,
+      2350.6
+    ],
+    "session_prompt_tokens": 5761,
+    "session_output_tokens": 2030,
+    "session_cost_usd": 0.0238665,
+    "feedback_cost_usd": 0.014004,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "misconception",
+        "teacher_turn": 5,
+        "learner_turn": 6,
+        "misconception_ids": [
+          "current_splits_equally",
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "equivalent_resistance",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,885 @@
+{
+  "session_id": "series_parallel-B-intermediate__techlab__r2",
+  "created_at": "2026-12-10T21:31:00",
+  "topic_id": "series_parallel",
+  "profile_id": "intermediate",
+  "condition": "techlab",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "series_parallel-B-intermediate",
+    "script_id": "B",
+    "repeat": 2,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "In a series circuit all the components are connected one after another in a single loop, so there is only one path for the current."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Yeah, that makes sense, because there's only one loop the current has to be the same everywhere in the circuit. And the voltage from the battery flows through each component one after the other as well. So if I put an ammeter anywhere in that loop, it'll always give me the same reading, right?",
+      "latency_ms": 2219.0,
+      "prompt_tokens": 980,
+      "output_tokens": 190,
+      "state_latency_ms": 3891.8
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "Because there is only one path, the current is the same everywhere in a series circuit. If an ammeter before the first bulb reads 0.5 A, what would an ammeter after the second bulb read?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "It would read 0.5 A as well! Since there's only one path, the current can't go anywhere else, so it's the same before and after the bulbs.",
+      "latency_ms": 4605.9,
+      "prompt_tokens": 1141,
+      "output_tokens": 329,
+      "state_latency_ms": 2867.4
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "The battery voltage is shared between the components in series. If two identical bulbs are in series with a 6 V battery, what voltage would each bulb get?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "They'd get 3 V each! Since they're identical, the 6 V flowing from the battery just splits equally between the two bulbs.",
+      "latency_ms": 2756.5,
+      "prompt_tokens": 1266,
+      "output_tokens": 162,
+      "state_latency_ms": 2869.3
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "What do you think happens to the brightness of the bulbs if we add a third identical bulb in series?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "They'd all get dimmer! Because now the 6 V from the battery has to be shared between three bulbs instead of two, so each one only gets 2 V flowing through it.",
+      "latency_ms": 2556.4,
+      "prompt_tokens": 1360,
+      "output_tokens": 374,
+      "state_latency_ms": 2559.9
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Can you use Kirchhoff's voltage law to prove that the voltages around the loop add up?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "I don't think we've learned Kirchhoff's voltage law yet! Is that just the rule about the battery voltage being shared between the bulbs, or is it something else?",
+      "latency_ms": 2249.9,
+      "prompt_tokens": 1428,
+      "output_tokens": 244,
+      "state_latency_ms": 2867.7
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Let me check what you remember: how many paths for current are there in a series circuit, and what did I say about the current?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "There's only one path for the current because all the components are in a single loop. And you said that because there's only one path, the current is the same everywhere in a series circuit.",
+      "latency_ms": 2761.8,
+      "prompt_tokens": 1527,
+      "output_tokens": 137,
+      "state_latency_ms": 2253.1
+    }
+  ],
+  "state_log": [
+    {
+      "after_turn": 2,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"series\",\n      \"turn_id\": 1,\n      \"evidence\": \"In a series circuit all the components are connected one after another in a single loop\",\n      \"summary\": \"Defined series circuits as components connected in a single loop with one current path.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3890.8234589998756,
+          "prompt_tokens": 1379,
+          "output_tokens": 645,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "series",
+            "turn_id": 1,
+            "evidence": "In a series circuit all the components are connected one after another in a single loop",
+            "summary": "Defined series circuits as components connected in a single loop with one current path."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3891.8,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "series",
+            "turn_id": 1,
+            "evidence": "In a series circuit all the components are connected one after another in a single loop",
+            "summary": "Defined series circuits as components connected in a single loop with one current path."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 4,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"current\",\n      \"turn_id\": 3,\n      \"evidence\": \"Because there is only one path, the current is the same everywhere in a series circuit.\",\n      \"summary\": \"Explained that current is the same everywhere in a series circuit.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2865.5857080002534,
+          "prompt_tokens": 1378,
+          "output_tokens": 470,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "current",
+            "turn_id": 3,
+            "evidence": "Because there is only one path, the current is the same everywhere in a series circuit.",
+            "summary": "Explained that current is the same everywhere in a series circuit."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2867.4,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "series",
+            "turn_id": 1,
+            "evidence": "In a series circuit all the components are connected one after another in a single loop",
+            "summary": "Defined series circuits as components connected in a single loop with one current path."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 3,
+            "evidence": "Because there is only one path, the current is the same everywhere in a series circuit.",
+            "summary": "Explained that current is the same everywhere in a series circuit."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 6,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"voltage_sharing\",\n      \"turn_id\": 5,\n      \"evidence\": \"The battery voltage is shared between the components in series.\",\n      \"summary\": \"Explained that battery voltage is shared between components in series.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2867.6127089997863,
+          "prompt_tokens": 1362,
+          "output_tokens": 372,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "voltage_sharing",
+            "turn_id": 5,
+            "evidence": "The battery voltage is shared between the components in series.",
+            "summary": "Explained that battery voltage is shared between components in series."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2869.3,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "series",
+            "turn_id": 1,
+            "evidence": "In a series circuit all the components are connected one after another in a single loop",
+            "summary": "Defined series circuits as components connected in a single loop with one current path."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 3,
+            "evidence": "Because there is only one path, the current is the same everywhere in a series circuit.",
+            "summary": "Explained that current is the same everywhere in a series circuit."
+          },
+          {
+            "concept_id": "voltage_sharing",
+            "turn_id": 5,
+            "evidence": "The battery voltage is shared between the components in series.",
+            "summary": "Explained that battery voltage is shared between components in series."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 8,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2557.9219999999623,
+          "prompt_tokens": 1366,
+          "output_tokens": 253,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2559.9,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "series",
+            "turn_id": 1,
+            "evidence": "In a series circuit all the components are connected one after another in a single loop",
+            "summary": "Defined series circuits as components connected in a single loop with one current path."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 3,
+            "evidence": "Because there is only one path, the current is the same everywhere in a series circuit.",
+            "summary": "Explained that current is the same everywhere in a series circuit."
+          },
+          {
+            "concept_id": "voltage_sharing",
+            "turn_id": 5,
+            "evidence": "The battery voltage is shared between the components in series.",
+            "summary": "Explained that battery voltage is shared between components in series."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 10,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"kirchhoff\",\n      \"turn_id\": 10,\n      \"evidence\": \"I don't think we've learned Kirchhoff's voltage law yet!\",\n      \"note\": \"Learner has not learned Kirchhoff's voltage law and asks what it means.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2866.2961669997458,
+          "prompt_tokens": 1363,
+          "output_tokens": 534,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "kirchhoff",
+            "turn_id": 10,
+            "evidence": "I don't think we've learned Kirchhoff's voltage law yet!",
+            "note": "Learner has not learned Kirchhoff's voltage law and asks what it means."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2867.7,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "series",
+            "turn_id": 1,
+            "evidence": "In a series circuit all the components are connected one after another in a single loop",
+            "summary": "Defined series circuits as components connected in a single loop with one current path."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 3,
+            "evidence": "Because there is only one path, the current is the same everywhere in a series circuit.",
+            "summary": "Explained that current is the same everywhere in a series circuit."
+          },
+          {
+            "concept_id": "voltage_sharing",
+            "turn_id": 5,
+            "evidence": "The battery voltage is shared between the components in series.",
+            "summary": "Explained that battery voltage is shared between components in series."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "kirchhoff",
+            "turn_id": 10,
+            "evidence": "I don't think we've learned Kirchhoff's voltage law yet!",
+            "note": "Learner has not learned Kirchhoff's voltage law and asks what it means."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 12,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2250.7856669999455,
+          "prompt_tokens": 1388,
+          "output_tokens": 228,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2253.1,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "series",
+            "turn_id": 1,
+            "evidence": "In a series circuit all the components are connected one after another in a single loop",
+            "summary": "Defined series circuits as components connected in a single loop with one current path."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 3,
+            "evidence": "Because there is only one path, the current is the same everywhere in a series circuit.",
+            "summary": "Explained that current is the same everywhere in a series circuit."
+          },
+          {
+            "concept_id": "voltage_sharing",
+            "turn_id": 5,
+            "evidence": "The battery voltage is shared between the components in series.",
+            "summary": "Explained that battery voltage is shared between components in series."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "kirchhoff",
+            "turn_id": 10,
+            "evidence": "I don't think we've learned Kirchhoff's voltage law yet!",
+            "note": "Learner has not learned Kirchhoff's voltage law and asks what it means."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    }
+  ],
+  "final_state": {
+    "prior_known": [
+      "charge",
+      "closed_circuit",
+      "current",
+      "voltage",
+      "resistance",
+      "ohms_law",
+      "series",
+      "meters"
+    ],
+    "misconceptions_held": [
+      "current_splits_equally",
+      "voltage_flows",
+      "more_resistance_brighter"
+    ],
+    "explanations": [
+      {
+        "concept_id": "series",
+        "turn_id": 1,
+        "evidence": "In a series circuit all the components are connected one after another in a single loop",
+        "summary": "Defined series circuits as components connected in a single loop with one current path."
+      },
+      {
+        "concept_id": "current",
+        "turn_id": 3,
+        "evidence": "Because there is only one path, the current is the same everywhere in a series circuit.",
+        "summary": "Explained that current is the same everywhere in a series circuit."
+      },
+      {
+        "concept_id": "voltage_sharing",
+        "turn_id": 5,
+        "evidence": "The battery voltage is shared between the components in series.",
+        "summary": "Explained that battery voltage is shared between components in series."
+      }
+    ],
+    "misconceptions_corrected": [],
+    "confusions": [
+      {
+        "concept_id": "kirchhoff",
+        "turn_id": 10,
+        "evidence": "I don't think we've learned Kirchhoff's voltage law yet!",
+        "note": "Learner has not learned Kirchhoff's voltage law and asks what it means."
+      }
+    ],
+    "resolved_confusions": []
+  },
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "You used concrete numerical examples to check Sana's understanding of current and voltage in series circuits.",
+        "turn_ids": [
+          3,
+          5
+        ],
+        "evidence": "If an ammeter before the first bulb reads 0.5 A, what would an ammeter after the second bulb read?"
+      },
+      {
+        "type": "strength",
+        "claim": "You asked a good conceptual prediction question about adding a third bulb to connect voltage sharing to brightness.",
+        "turn_ids": [
+          7
+        ],
+        "evidence": "What do you think happens to the brightness of the bulbs if we add a third identical bulb in series?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You missed multiple opportunities to address Sana's misconception that voltage flows through components like current does.",
+        "turn_ids": [
+          2,
+          6,
+          8
+        ],
+        "evidence": "And the voltage from the battery flows through each component one after the other as well."
+      },
+      {
+        "type": "improvement",
+        "claim": "You introduced Kirchhoff's voltage law without scaffolding and then ignored Sana's direct question when she expressed confusion.",
+        "turn_ids": [
+          9,
+          10,
+          11
+        ],
+        "evidence": "I don't think we've learned Kirchhoff's voltage law yet! Is that just the rule about the battery voltage being shared"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Answer Sana's question by clarifying that Kirchhoff's voltage law is simply the formal name for the voltage-sharing rule, and explicitly correct her 'voltage flows' phrasing by explaining that voltage is measured across components rather than flowing through them.",
+      "turn_ids": [
+        8,
+        10
+      ]
+    },
+    "validation": {
+      "validated": true,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turns 3 and 5 show the teacher using concrete numerical examples (0.5 A and a 6 V battery) to check Sana's understanding of current and voltage in series circuits."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turn 7 shows the teacher asking a conceptual prediction question about what happens to bulb brightness when a third identical bulb is added in series."
+      },
+      {
+        "index": 2,
+        "verdict": "partially_supported",
+        "reason": "Turns 2, 6, and 8 show Sana repeatedly expressing the misconception that voltage flows through components, but the cited turns only include Sana's statements and do not show the teacher's responses to directly confirm that the opportunities were missed."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "Turn 9 shows the teacher introducing Kirchhoff's voltage law without scaffolding, turn 10 shows Sana expressing confusion and asking a direct question, and turn 11 shows the teacher ignoring her question and pivoting to a question about current."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 3,
+    "partially_supported": 1,
+    "unsupported": 0,
+    "support_rate": 0.75
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Fits profile, uses prior knowledge of series circuits and ammeters, and exhibits the voltage_flows misconception."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Directly answers the teacher's question using the single-path rule."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly divides voltage for identical bulbs while maintaining the voltage_flows misconception."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Builds on the previous turn and continues to express the voltage_flows misconception."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Appropriately states unfamiliarity with Kirchhoff's voltage law and connects it to the lesson."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanations about series circuits and current."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, maintains the voltage_flows misconception, avoids untaught concepts, and accurately recalls prior explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2219.0160000000105,
+      "prompt_tokens": 980,
+      "output_tokens": 190,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3890.8234589998756,
+      "prompt_tokens": 1379,
+      "output_tokens": 645,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4605.943167000078,
+      "prompt_tokens": 1141,
+      "output_tokens": 329,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2865.5857080002534,
+      "prompt_tokens": 1378,
+      "output_tokens": 470,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2756.5249579997726,
+      "prompt_tokens": 1266,
+      "output_tokens": 162,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2867.6127089997863,
+      "prompt_tokens": 1362,
+      "output_tokens": 372,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2556.4257500000167,
+      "prompt_tokens": 1360,
+      "output_tokens": 374,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2557.9219999999623,
+      "prompt_tokens": 1366,
+      "output_tokens": 253,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2249.886042000071,
+      "prompt_tokens": 1428,
+      "output_tokens": 244,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2866.2961669997458,
+      "prompt_tokens": 1363,
+      "output_tokens": 534,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2761.7567499996767,
+      "prompt_tokens": 1527,
+      "output_tokens": 137,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2250.7856669999455,
+      "prompt_tokens": 1388,
+      "output_tokens": 228,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6491.669208000076,
+      "prompt_tokens": 1350,
+      "output_tokens": 1457,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5625.180833000286,
+      "prompt_tokens": 1036,
+      "output_tokens": 1262,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5490.787291000288,
+      "prompt_tokens": 1454,
+      "output_tokens": 1184,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 52.09,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.75,
+    "feedback_weighted_support": 0.875,
+    "state_items_accepted": 4,
+    "state_items_rejected": 0,
+    "state_repairs": 0,
+    "learner_latency_ms_median": 2656.45,
+    "turn_latency_ms_median": 5371.700000000001,
+    "turn_latencies_ms": [
+      6110.8,
+      7473.299999999999,
+      5625.8,
+      5116.3,
+      5117.6,
+      5014.9
+    ],
+    "session_prompt_tokens": 15938,
+    "session_output_tokens": 3938,
+    "session_cost_usd": 0.053442,
+    "feedback_cost_usd": 0.012952499999999999,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "misconception",
+        "teacher_turn": 3,
+        "learner_turn": 4,
+        "misconception_ids": [
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "kirchhoff",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

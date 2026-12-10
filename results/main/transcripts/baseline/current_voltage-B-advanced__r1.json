@@ -1,0 +1,391 @@
+{
+  "session_id": "current_voltage-B-advanced__baseline__r1",
+  "created_at": "2026-12-10T20:46:54",
+  "topic_id": "current_voltage",
+  "profile_id": "advanced",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "current_voltage-B-advanced",
+    "script_id": "B",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Let's learn how we measure electricity. An ammeter measures current, in amperes, or amps for short."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Okay, so current is measured in amps with an ammeter. Why do we have to connect the ammeter in series with the component instead of just putting it next to it in parallel?",
+      "latency_ms": 4199.6,
+      "prompt_tokens": 721,
+      "output_tokens": 172
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it. Why do you think it has to go in the loop?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "I guess because if it's measuring how much charge is flowing, all of that charge actually has to pass through the meter to be counted. If it were in parallel, the current would split up, so it wouldn't be measuring the full current going through the component. Does that mean the ammeter has really low resistance so it doesn't slow the current down?",
+      "latency_ms": 2974.3,
+      "prompt_tokens": 805,
+      "output_tokens": 309
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "A voltmeter measures voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb. We connect a voltmeter across a component, on either side of it. If a battery is labelled 9 V, what does that number tell you?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "That means the battery gives 9 joules of energy to every coulomb of charge that passes through it. Since we connect the voltmeter across the component in parallel, does that mean it has a really high resistance so current doesn't leak through it instead of the component?",
+      "latency_ms": 2252.8,
+      "prompt_tokens": 947,
+      "output_tokens": 295
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Now, without me telling you, can you explain why the resistance of a metal wire changes when it gets hotter?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "I haven't learned about how temperature affects resistance yet. If I had to guess, maybe when the wire gets hotter, the tiny particles inside it are moving around faster and get in the way of the charges trying to flow. Is that why it's harder for the current to get through?",
+      "latency_ms": 2971.4,
+      "prompt_tokens": 1035,
+      "output_tokens": 415
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "If a battery is flat, people sometimes say it has 'run out of current'. Do you agree with that?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "No, I don't think that's quite right, because the charges are already in the wires and the battery just pushes them around. If a battery is flat, it's really run out of energy to give to the charges, so the voltage drops to zero. Without that push, the current stops flowing, right?",
+      "latency_ms": 2966.8,
+      "prompt_tokens": 1128,
+      "output_tokens": 342
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Before we stop, can you remind me which meter measures current and how it is connected in the circuit?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "An ammeter measures current, and we connect it in series right in the loop. That way, all the charge flowing through the component also passes through the meter.",
+      "latency_ms": 2457.6,
+      "prompt_tokens": 1226,
+      "output_tokens": 319
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "The teacher clearly explained how to connect ammeters and voltmeters and checked the student's understanding with targeted questions.",
+        "turn_ids": [
+          3,
+          5
+        ],
+        "evidence": "If a battery is labelled 9 V, what does that number tell you?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The teacher repeatedly ignored the student's insightful follow-up questions about meter resistance instead of validating or answering them.",
+        "turn_ids": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "evidence": "Does that mean the ammeter has really low resistance so it doesn't slow the current down?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The teacher introduced an advanced extension question about temperature and resistance without acknowledging the student's unfamiliarity or confirming their guess.",
+        "turn_ids": [
+          7,
+          8,
+          9
+        ],
+        "evidence": "Now, without me telling you, can you explain why the resistance of a metal wire changes when it gets hotter?"
+      },
+      {
+        "type": "strength",
+        "claim": "The teacher used a helpful conceptual question about a flat battery to reinforce the difference between charge and energy.",
+        "turn_ids": [
+          9
+        ],
+        "evidence": "If a battery is flat, people sometimes say it has 'run out of current'. Do you agree with that?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Pause after the student's questions to validate and answer them directly—such as confirming that ammeters have low resistance and voltmeters have high resistance—before moving to the next topic.",
+      "turn_ids": [
+        4,
+        6,
+        8
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turns 3 and 5 show the teacher explaining how to connect ammeters and voltmeters and asking targeted follow-up questions."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "In turns 4 and 6 the student asks insightful questions about meter resistance, and in turns 5 and 7 the teacher moves on to new topics without acknowledging or answering them."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "Turn 7 introduces the temperature and resistance question, turn 8 shows the student stating they haven't learned it and offering a guess, and turn 9 shows the teacher moving on without acknowledging or confirming."
+      },
+      {
+        "index": 3,
+        "verdict": "partially_supported",
+        "reason": "Turn 9 shows the teacher asking a conceptual question about a flat battery, but it does not explicitly show reinforcing the difference between charge and energy."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 3,
+    "partially_supported": 1,
+    "unsupported": 0,
+    "support_rate": 0.75
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks a thoughtful 'why' question using prior knowledge of series and parallel circuits."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Reasons out loud using prior knowledge of charge, current splitting, and resistance."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Applies the teacher's definition of voltage and checks reasoning about voltmeter resistance."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Clearly states she has not learned the topic yet and offers a cautious intuitive guess."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly applies prior knowledge of charge, voltage as energy, and current."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanation about ammeters and series connection."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays within her Grade 10 profile, asks thoughtful 'why' questions, admits when she hasn't learned something, and accurately recalls earlier explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4199.627916999987,
+      "prompt_tokens": 721,
+      "output_tokens": 172,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2974.331124999992,
+      "prompt_tokens": 805,
+      "output_tokens": 309,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2252.768249999974,
+      "prompt_tokens": 947,
+      "output_tokens": 295,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2971.3859169999637,
+      "prompt_tokens": 1035,
+      "output_tokens": 415,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2966.7892500000335,
+      "prompt_tokens": 1128,
+      "output_tokens": 342,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2457.5995420000254,
+      "prompt_tokens": 1226,
+      "output_tokens": 319,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6450.141207999991,
+      "prompt_tokens": 1297,
+      "output_tokens": 1415,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4993.188707999991,
+      "prompt_tokens": 1189,
+      "output_tokens": 933,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 8625.096790999976,
+      "prompt_tokens": 1516,
+      "output_tokens": 1274,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 37.9,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.75,
+    "feedback_weighted_support": 0.875,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 2969.1000000000004,
+    "turn_latency_ms_median": 2969.1000000000004,
+    "turn_latencies_ms": [
+      4199.6,
+      2974.3,
+      2252.8,
+      2971.4,
+      2966.8,
+      2457.6
+    ],
+    "session_prompt_tokens": 5862,
+    "session_output_tokens": 1852,
+    "session_cost_usd": 0.022683000000000002,
+    "feedback_cost_usd": 0.012558,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 7,
+        "learner_turn": 8,
+        "target_concept": "resistance_temperature",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "misconception",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "misconception_ids": [
+          "battery_stores_current",
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

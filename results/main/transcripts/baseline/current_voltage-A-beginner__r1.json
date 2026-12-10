@@ -1,0 +1,393 @@
+{
+  "session_id": "current_voltage-A-beginner__baseline__r1",
+  "created_at": "2026-12-10T20:39:39",
+  "topic_id": "current_voltage",
+  "profile_id": "beginner",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "current_voltage-A-beginner",
+    "script_id": "A",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Today we'll talk about electric current. Current is the flow of electric charge around a closed circuit. Have you ever wondered why a bulb lights up as soon as you flip the switch?"
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Yeah, I always thought flipping the switch just lets the electricity rush out of the battery and into the bulb. Wait, what do you mean by electric charge? Is that just another word for electricity?",
+      "latency_ms": 3133.6,
+      "prompt_tokens": 710,
+      "output_tokens": 281
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "Think of the wires as pipes full of water. The battery is like a pump that pushes the water around, and the flow of water is like the current. What do you think the pump's push is like in a real circuit?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Is the pump's push like how strong the battery is? Like how a big battery can push harder than a little AA battery?",
+      "latency_ms": 2868.2,
+      "prompt_tokens": 808,
+      "output_tokens": 288
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "That push is called voltage, or potential difference, and it is measured in volts. A bigger voltage gives the charges a bigger push. Can you tell me in your own words what current is and what voltage is?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "So current is like the water flowing through the pipes, which is the charges moving around. And voltage is how hard the battery pushes them. Is that right?",
+      "latency_ms": 3580.4,
+      "prompt_tokens": 888,
+      "output_tokens": 341
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Here is a question for you: if a current of 2 amps goes into a bulb, how much current comes out of the other side?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "I think maybe 1 amp comes out? Because the bulb uses up some of the current to make the light.",
+      "latency_ms": 2006.7,
+      "prompt_tokens": 959,
+      "output_tokens": 283
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Actually, the same current comes out: charge is not used up in the bulb, energy is. Before we finish, can you tell me what Kirchhoff's current law says?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "Oh, so 2 amps comes out too? I didn't know that! And I've never heard of Kirchhoff's current law, we haven't learned that yet.",
+      "latency_ms": 2456.6,
+      "prompt_tokens": 1028,
+      "output_tokens": 336
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Let's recap. At the start I compared the battery to something. What was it, and what did the flow of water stand for?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You compared the battery to a water pump that pushes everything around. And the flow of water stood for the electric current!",
+      "latency_ms": 2660.7,
+      "prompt_tokens": 1105,
+      "output_tokens": 194
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "You effectively used the water analogy to help the student visualize current and voltage.",
+        "turn_ids": [
+          3
+        ],
+        "evidence": "The battery is like a pump that pushes the water around, and the flow of water is like the current."
+      },
+      {
+        "type": "strength",
+        "claim": "You checked for understanding by asking the student to summarize current and voltage in their own words.",
+        "turn_ids": [
+          5
+        ],
+        "evidence": "Can you tell me in your own words what current is and what voltage is?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You moved straight to the water analogy without answering the student's direct question about what electric charge means.",
+        "turn_ids": [
+          2,
+          3
+        ],
+        "evidence": "Wait, what do you mean by electric charge? Is that just another word for electricity?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You asked a beginner student about Kirchhoff's current law, which is an extension topic you had not yet introduced.",
+        "turn_ids": [
+          9
+        ],
+        "evidence": "Before we finish, can you tell me what Kirchhoff's current law says?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Explicitly confirm Ali's understanding when he asks if his explanations are correct, and briefly clarify what electric charge is before moving on.",
+      "turn_ids": [
+        2,
+        6,
+        10
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 3 shows the teacher using the water analogy (pipes, pump, flow of water) to explain current and prompt for voltage."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turn 5 explicitly shows the teacher asking the student to explain in their own words what current and voltage are."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "In turn 2 the learner asks what electric charge means, and in turn 3 the teacher moves directly to the water analogy without answering the question."
+      },
+      {
+        "index": 3,
+        "verdict": "partially_supported",
+        "reason": "Turn 9 shows the teacher asking what Kirchhoff's current law says, but it does not provide evidence that the student is a beginner or that the topic had not yet been introduced."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 3,
+    "partially_supported": 1,
+    "unsupported": 0,
+    "support_rate": 0.75
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks about 'electric charge' and shows the battery-stores-current misconception in short, informal sentences."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses an everyday AA battery example to engage with the teacher's pump analogy."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Paraphrases current and voltage using the teacher's water analogy in simple, informal language."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Applies the current-used-up misconception naturally in response to the teacher's question."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accepts the correction and appropriately states unfamiliarity with Kirchhoff's current law."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the water pump analogy and current from earlier in the lesson."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, uses appropriate Grade 7 language, displays assigned misconceptions until corrected, and accurately recalls earlier explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3133.639458,
+      "prompt_tokens": 710,
+      "output_tokens": 281,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2868.216208,
+      "prompt_tokens": 808,
+      "output_tokens": 288,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3580.389458,
+      "prompt_tokens": 888,
+      "output_tokens": 341,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2006.7190000000003,
+      "prompt_tokens": 959,
+      "output_tokens": 283,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2456.5840420000013,
+      "prompt_tokens": 1028,
+      "output_tokens": 336,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2660.708916999999,
+      "prompt_tokens": 1105,
+      "output_tokens": 194,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5531.681042000002,
+      "prompt_tokens": 1158,
+      "output_tokens": 1156,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3845.082584,
+      "prompt_tokens": 810,
+      "output_tokens": 751,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5756.810249999998,
+      "prompt_tokens": 1390,
+      "output_tokens": 1147,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 31.85,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 0.75,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.75,
+    "feedback_weighted_support": 0.875,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 2764.45,
+    "turn_latency_ms_median": 2764.45,
+    "turn_latencies_ms": [
+      3133.6,
+      2868.2,
+      3580.4,
+      2006.7,
+      2456.6,
+      2660.7
+    ],
+    "session_prompt_tokens": 5498,
+    "session_output_tokens": 1723,
+    "session_cost_usd": 0.0211695,
+    "feedback_cost_usd": 0.010407,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "recall",
+        "teacher_turn": 5,
+        "learner_turn": 6,
+        "recall_score": 0.5,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "misconception",
+        "teacher_turn": 7,
+        "learner_turn": 8,
+        "misconception_ids": [
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "kirchhoff",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

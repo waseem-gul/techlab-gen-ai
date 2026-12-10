@@ -1,0 +1,385 @@
+{
+  "session_id": "ohms_law-B-beginner__baseline__r1",
+  "created_at": "2026-12-10T20:52:41",
+  "topic_id": "ohms_law",
+  "profile_id": "beginner",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "ohms_law-B-beginner",
+    "script_id": "B",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "If we measure the current through a resistor at different voltages and plot current against voltage, we get a straight line through the origin."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "What's a resistor? And what does \"through the origin\" mean? I'm a bit lost with those words.",
+      "latency_ms": 2516.0,
+      "prompt_tokens": 717,
+      "output_tokens": 161
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "A straight line through the origin means current is directly proportional to voltage: double the voltage and the current doubles. What would happen to the current if we tripled the voltage?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Oh, so if we triple the voltage, the current would triple too? Is that right? I still don't know what a resistor is though.",
+      "latency_ms": 2568.4,
+      "prompt_tokens": 787,
+      "output_tokens": 318
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "The slope of that line tells us about resistance: on a current-against-voltage graph, a steeper line means a smaller resistance. Why do you think that is?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "I'm not really sure because I don't know what resistance means yet. Does it mean it's resisting the electricity, like slowing it down? So maybe a steeper line means more current is getting through because it's not slowing it down as much?",
+      "latency_ms": 2720.0,
+      "prompt_tokens": 862,
+      "output_tokens": 337
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Here's a tricky one: if two bulbs are connected one at a time to the same battery, will the bulb with the bigger resistance be brighter?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "I'm not sure, we haven't learned about that yet. If bigger resistance means it slows the current down more, wouldn't the bulb be dimmer because less electricity is getting through?",
+      "latency_ms": 3315.5,
+      "prompt_tokens": 957,
+      "output_tokens": 474
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Have you heard of a diode? What does its current-voltage graph look like?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "No, I haven't heard of a diode before. We haven't learned about that yet. What does it do?",
+      "latency_ms": 2351.3,
+      "prompt_tokens": 1024,
+      "output_tokens": 211
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Let's go back to the very first thing I said today. What shape was the graph, and what did it tell us?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said it was a straight line through the origin. And it tells us that if we double the voltage, the current doubles too.",
+      "latency_ms": 2966.6,
+      "prompt_tokens": 1087,
+      "output_tokens": 283
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "The trainee clearly explained direct proportionality and checked for understanding by asking what happens when voltage is tripled.",
+        "turn_ids": [
+          3
+        ],
+        "evidence": "double the voltage and the current doubles. What would happen to the current if we tripled the voltage?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee repeatedly ignored the student's explicit questions about what a resistor is, leaving a foundational concept unexplained.",
+        "turn_ids": [
+          4,
+          5
+        ],
+        "evidence": "I still don't know what a resistor is though."
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee asked a complex question about bulb brightness without first confirming the student's understanding of resistance.",
+        "turn_ids": [
+          7
+        ],
+        "evidence": "if two bulbs are connected one at a time to the same battery, will the bulb with the bigger resistance be brighter?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee introduced an advanced extension topic on diodes before the beginner student had mastered basic resistance.",
+        "turn_ids": [
+          9
+        ],
+        "evidence": "Have you heard of a diode? What does its current-voltage graph look like?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Pause and clearly define 'resistor' and 'resistance' in simple terms (how strongly a component opposes current, measured in ohms), and validate the student's intuitive idea about resistance slowing down electricity before moving on.",
+      "turn_ids": [
+        2,
+        4,
+        6
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 3 shows the trainee explaining direct proportionality and asking what would happen to the current if the voltage were tripled."
+      },
+      {
+        "index": 1,
+        "verdict": "partially_supported",
+        "reason": "Turns 4 and 5 show the trainee ignoring the student's statement about not knowing what a resistor is once, but do not show this happening repeatedly."
+      },
+      {
+        "index": 2,
+        "verdict": "partially_supported",
+        "reason": "Turn 7 shows the trainee asking a complex question about bulb brightness, but the cited turn alone does not show whether the trainee had first confirmed the student's understanding of resistance."
+      },
+      {
+        "index": 3,
+        "verdict": "partially_supported",
+        "reason": "Turn 9 shows the trainee asking about diodes, but the cited turn alone does not show that the student is a beginner or had not mastered basic resistance."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 1,
+    "partially_supported": 3,
+    "unsupported": 0,
+    "support_rate": 0.25
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks about unfamiliar technical terms in short, informal sentences."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Applies the teacher's doubling rule to tripling; stays in character."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Guesses meaning of resistance using everyday language; short and informal."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Reasons from earlier intuition about resistance slowing electricity; age-appropriate."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Appropriately states unfamiliarity with an untaught term and asks."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanation in simple terms."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, asks about unfamiliar terms, reasons with everyday language, and accurately recalls earlier explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2515.9513750000997,
+      "prompt_tokens": 717,
+      "output_tokens": 161,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2568.409582999948,
+      "prompt_tokens": 787,
+      "output_tokens": 318,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2720.0334999999995,
+      "prompt_tokens": 862,
+      "output_tokens": 337,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3315.5024589999584,
+      "prompt_tokens": 957,
+      "output_tokens": 474,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2351.349750000054,
+      "prompt_tokens": 1024,
+      "output_tokens": 211,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2966.620917,
+      "prompt_tokens": 1087,
+      "output_tokens": 283,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6144.93716700008,
+      "prompt_tokens": 1143,
+      "output_tokens": 1375,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4300.935540999944,
+      "prompt_tokens": 744,
+      "output_tokens": 781,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 7371.175167000047,
+      "prompt_tokens": 1359,
+      "output_tokens": 1030,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 34.26,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.25,
+    "feedback_weighted_support": 0.625,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 2644.2,
+    "turn_latency_ms_median": 2644.2,
+    "turn_latencies_ms": [
+      2516.0,
+      2568.4,
+      2720.0,
+      3315.5,
+      2351.3,
+      2966.6
+    ],
+    "session_prompt_tokens": 5434,
+    "session_output_tokens": 1784,
+    "session_cost_usd": 0.021530999999999998,
+    "feedback_cost_usd": 0.012027,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "misconception",
+        "teacher_turn": 7,
+        "learner_turn": 8,
+        "misconception_ids": [
+          "more_resistance_brighter"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "ohmic_vs_nonohmic",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

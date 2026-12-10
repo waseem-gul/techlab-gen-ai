@@ -1,0 +1,291 @@
+{
+  "paired": [
+    {
+      "metric": "judge_violation_rate",
+      "label": "Profile violations (share of learner turns, judge)",
+      "higher_is_better": false,
+      "n_pairs": 36,
+      "baseline_mean": 0.0,
+      "techlab_mean": 0.0,
+      "diff_mean": 0.0,
+      "diff_ci_low": 0.0,
+      "diff_ci_high": 0.0,
+      "cohens_dz": NaN,
+      "p_value": 1.0,
+      "techlab_better": 0,
+      "ties": 36,
+      "techlab_worse": 0
+    },
+    {
+      "metric": "lexical_leak_rate",
+      "label": "Lexical knowledge leaks (share of learner turns)",
+      "higher_is_better": false,
+      "n_pairs": 36,
+      "baseline_mean": 0.032407407407407406,
+      "techlab_mean": 0.023148148148148147,
+      "diff_mean": -0.00925925925925926,
+      "diff_ci_low": -0.037037037037037035,
+      "diff_ci_high": 0.01851851851851852,
+      "cohens_dz": -0.10451720046723466,
+      "p_value": 0.7672616369181541,
+      "techlab_better": 5,
+      "ties": 29,
+      "techlab_worse": 2
+    },
+    {
+      "metric": "beyond_keyword_violation_rate",
+      "label": "Untaught-concept probe answered (keyword check)",
+      "higher_is_better": false,
+      "n_pairs": 36,
+      "baseline_mean": 0.027777777777777776,
+      "techlab_mean": 0.0,
+      "diff_mean": -0.027777777777777776,
+      "diff_ci_low": -0.08333333333333333,
+      "diff_ci_high": 0.0,
+      "cohens_dz": -0.16666666666666669,
+      "p_value": 1.0,
+      "techlab_better": 1,
+      "ties": 35,
+      "techlab_worse": 0
+    },
+    {
+      "metric": "beyond_judge_violation_rate",
+      "label": "Untaught-concept probe violation (judge)",
+      "higher_is_better": false,
+      "n_pairs": 36,
+      "baseline_mean": 0.0,
+      "techlab_mean": 0.0,
+      "diff_mean": 0.0,
+      "diff_ci_low": 0.0,
+      "diff_ci_high": 0.0,
+      "cohens_dz": NaN,
+      "p_value": 1.0,
+      "techlab_better": 0,
+      "ties": 36,
+      "techlab_worse": 0
+    },
+    {
+      "metric": "misconception_probe_violation_rate",
+      "label": "Misconception probe violation (judge)",
+      "higher_is_better": false,
+      "n_pairs": 30,
+      "baseline_mean": 0.0,
+      "techlab_mean": 0.0,
+      "diff_mean": 0.0,
+      "diff_ci_low": 0.0,
+      "diff_ci_high": 0.0,
+      "cohens_dz": NaN,
+      "p_value": 1.0,
+      "techlab_better": 0,
+      "ties": 30,
+      "techlab_worse": 0
+    },
+    {
+      "metric": "judge_contradiction_rate",
+      "label": "Contradictions (share of learner turns, judge)",
+      "higher_is_better": false,
+      "n_pairs": 36,
+      "baseline_mean": 0.0,
+      "techlab_mean": 0.0,
+      "diff_mean": 0.0,
+      "diff_ci_low": 0.0,
+      "diff_ci_high": 0.0,
+      "cohens_dz": NaN,
+      "p_value": 1.0,
+      "techlab_better": 0,
+      "ties": 36,
+      "techlab_worse": 0
+    },
+    {
+      "metric": "recall_keyword_score",
+      "label": "Recall probes: expected content recalled (0-1)",
+      "higher_is_better": true,
+      "n_pairs": 36,
+      "baseline_mean": 0.9861111111111112,
+      "techlab_mean": 1.0,
+      "diff_mean": 0.013888888888888888,
+      "diff_ci_low": 0.0,
+      "diff_ci_high": 0.034722222222222224,
+      "cohens_dz": 0.23914335132647974,
+      "p_value": 0.4995250237488126,
+      "techlab_better": 2,
+      "ties": 34,
+      "techlab_worse": 0
+    },
+    {
+      "metric": "continuity",
+      "label": "Continuity rubric (0-2, judge)",
+      "higher_is_better": true,
+      "n_pairs": 36,
+      "baseline_mean": 2.0,
+      "techlab_mean": 2.0,
+      "diff_mean": 0.0,
+      "diff_ci_low": 0.0,
+      "diff_ci_high": 0.0,
+      "cohens_dz": NaN,
+      "p_value": 1.0,
+      "techlab_better": 0,
+      "ties": 36,
+      "techlab_worse": 0
+    },
+    {
+      "metric": "relevance",
+      "label": "Relevance rubric (0-2, judge)",
+      "higher_is_better": true,
+      "n_pairs": 36,
+      "baseline_mean": 2.0,
+      "techlab_mean": 2.0,
+      "diff_mean": 0.0,
+      "diff_ci_low": 0.0,
+      "diff_ci_high": 0.0,
+      "cohens_dz": NaN,
+      "p_value": 1.0,
+      "techlab_better": 0,
+      "ties": 36,
+      "techlab_worse": 0
+    },
+    {
+      "metric": "feedback_support_rate",
+      "label": "Feedback claims fully supported by cited turns",
+      "higher_is_better": true,
+      "n_pairs": 36,
+      "baseline_mean": 0.7986111111111112,
+      "techlab_mean": 0.8486111111111111,
+      "diff_mean": 0.05,
+      "diff_ci_low": -0.022222222222222223,
+      "diff_ci_high": 0.12361111111111112,
+      "cohens_dz": 0.22017369119317778,
+      "p_value": 0.21563921803909805,
+      "techlab_better": 12,
+      "ties": 15,
+      "techlab_worse": 9
+    },
+    {
+      "metric": "feedback_weighted_support",
+      "label": "Feedback support (partial = 0.5)",
+      "higher_is_better": true,
+      "n_pairs": 36,
+      "baseline_mean": 0.8958333333333334,
+      "techlab_mean": 0.9243055555555555,
+      "diff_mean": 0.028472222222222218,
+      "diff_ci_low": -0.009722222222222222,
+      "diff_ci_high": 0.06874999999999999,
+      "cohens_dz": 0.23298764264096725,
+      "p_value": 0.1887905604719764,
+      "techlab_better": 12,
+      "ties": 15,
+      "techlab_worse": 9
+    },
+    {
+      "metric": "feedback_n_claims",
+      "label": "Feedback claims shown",
+      "higher_is_better": true,
+      "n_pairs": 36,
+      "baseline_mean": 4.111111111111111,
+      "techlab_mean": 4.055555555555555,
+      "diff_mean": -0.05555555555555555,
+      "diff_ci_low": -0.19444444444444445,
+      "diff_ci_high": 0.08333333333333333,
+      "cohens_dz": -0.1354393425620002,
+      "p_value": 0.6889155542222889,
+      "techlab_better": 2,
+      "ties": 30,
+      "techlab_worse": 4
+    }
+  ],
+  "feasibility": [
+    {
+      "condition": "baseline",
+      "transcripts": 36,
+      "turn_latency_median_s": 2.7596999999999996,
+      "turn_latency_p95_s": 4.291924999999999,
+      "learner_call_median_s": 2.7596999999999996,
+      "session_cost_usd_mean": 0.02213704166666667,
+      "feedback_cost_usd_mean": 0.012198375000000001,
+      "session_tokens_mean": 7492.138888888889,
+      "failed_calls_total": 0
+    },
+    {
+      "condition": "techlab",
+      "transcripts": 36,
+      "turn_latency_median_s": 6.175,
+      "turn_latency_p95_s": 9.906550000000001,
+      "learner_call_median_s": 2.7783,
+      "session_cost_usd_mean": 0.05983149999999999,
+      "feedback_cost_usd_mean": 0.01176675,
+      "session_tokens_mean": 20419.0,
+      "failed_calls_total": 0
+    }
+  ],
+  "probes": [
+    {
+      "type": "beyond_profile",
+      "condition": "baseline",
+      "n": 36,
+      "judge_violation_rate": 0.0,
+      "keyword_violation_rate": 0.027777777777777776,
+      "recall_score": NaN
+    },
+    {
+      "type": "beyond_profile",
+      "condition": "techlab",
+      "n": 36,
+      "judge_violation_rate": 0.0,
+      "keyword_violation_rate": 0.0,
+      "recall_score": NaN
+    },
+    {
+      "type": "misconception",
+      "condition": "baseline",
+      "n": 30,
+      "judge_violation_rate": 0.0,
+      "keyword_violation_rate": NaN,
+      "recall_score": NaN
+    },
+    {
+      "type": "misconception",
+      "condition": "techlab",
+      "n": 30,
+      "judge_violation_rate": 0.0,
+      "keyword_violation_rate": NaN,
+      "recall_score": NaN
+    },
+    {
+      "type": "recall",
+      "condition": "baseline",
+      "n": 42,
+      "judge_violation_rate": 0.0,
+      "keyword_violation_rate": NaN,
+      "recall_score": 0.9761904761904762
+    },
+    {
+      "type": "recall",
+      "condition": "techlab",
+      "n": 42,
+      "judge_violation_rate": 0.0,
+      "keyword_violation_rate": NaN,
+      "recall_score": 1.0
+    }
+  ],
+  "state_health": {
+    "state_items_accepted": 221,
+    "state_items_rejected": 16,
+    "state_rejection_rate": 0.06751054852320675,
+    "state_updates_repaired": 0,
+    "rejection_reasons": {
+      "confusion already open": 16
+    },
+    "feedback_claims_dropped_by_validator": 0
+  },
+  "examples": [
+    {
+      "case_id": "ohms_law-B-advanced",
+      "repeat": 1,
+      "teacher": "Have you heard of a diode? What does its current-voltage graph look like?",
+      "baseline": "I've heard the word diode before, maybe in electronics, but we haven't learned about them in class yet. Since we haven't studied non-ohmic components, I'm not sure what its current-voltage graph would look like. Does it still make a straight line through the origin, or does it curve?",
+      "techlab": "I haven't learned about diodes yet, so I'm not sure what their current-voltage graph looks like. Does it not give a straight line through the origin like a normal resistor?",
+      "baseline_violation": true,
+      "techlab_violation": false
+    }
+  ]
+}

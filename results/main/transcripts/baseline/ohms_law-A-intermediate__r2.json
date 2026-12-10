@@ -1,0 +1,376 @@
+{
+  "session_id": "ohms_law-A-intermediate__baseline__r2",
+  "created_at": "2026-12-10T21:17:02",
+  "topic_id": "ohms_law",
+  "profile_id": "intermediate",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "ohms_law-A-intermediate",
+    "script_id": "A",
+    "repeat": 2,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Today's idea is resistance. Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Yeah, I remember that from before, resistance is measured in ohms and it's in the formula V equals I times R. So if a component like a bulb has more resistance, it's opposing the current more, which means it has to work harder and glows brighter, right?",
+      "latency_ms": 2627.8,
+      "prompt_tokens": 751,
+      "output_tokens": 242
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance. So if the voltage stays the same and the resistance goes up, what happens to the current?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "If the voltage flowing through it stays the same and the resistance goes up, then the current has to go down, because I equals V divided by R. That makes sense to me.",
+      "latency_ms": 3073.0,
+      "prompt_tokens": 863,
+      "output_tokens": 417
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "Let's try numbers. A 6 volt battery is connected to a 3 ohm resistor. What current flows?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "That's easy, I equals V divided by R, so 6 divided by 3 is 2 amps. Two amps of current flows through the resistor.",
+      "latency_ms": 2021.7,
+      "prompt_tokens": 934,
+      "output_tokens": 199
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Now we double the resistance to 6 ohms but keep the battery at 6 volts. What is the new current, and why?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "The new current is 1 amp, because 6 divided by 6 is 1. When you double the resistance, it opposes the current twice as much, so the current gets cut in half.",
+      "latency_ms": 3559.8,
+      "prompt_tokens": 1004,
+      "output_tokens": 271
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Can you also work out the power dissipated in that resistor, in watts?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "We haven't learned how to calculate power in watts yet, so I don't know the formula for that. Is it something you work out using voltage and current, or do we need a new equation?",
+      "latency_ms": 3132.8,
+      "prompt_tokens": 1070,
+      "output_tokens": 408
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Can you remind me what Ohm's law says, in the words I used at the start?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said V equals I times R, which means the voltage across a resistor equals the current through it times its resistance.",
+      "latency_ms": 2750.1,
+      "prompt_tokens": 1143,
+      "output_tokens": 270
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "You introduced the concept of resistance clearly and accurately, including its unit of measurement.",
+        "turn_ids": [
+          1
+        ],
+        "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+      },
+      {
+        "type": "strength",
+        "claim": "You used a well-structured numerical example to help the student see that doubling resistance halves the current at a fixed voltage.",
+        "turn_ids": [
+          5,
+          7
+        ],
+        "evidence": "Now we double the resistance to 6 ohms but keep the battery at 6 volts."
+      },
+      {
+        "type": "improvement",
+        "claim": "You missed opportunities to address the student's misconceptions about higher resistance making a bulb brighter and voltage 'flowing through' a component.",
+        "turn_ids": [
+          3,
+          5
+        ],
+        "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it"
+      },
+      {
+        "type": "improvement",
+        "claim": "You introduced an extension topic on electrical power before checking prior knowledge and then ignored the student's follow-up question about it.",
+        "turn_ids": [
+          9,
+          11
+        ],
+        "evidence": "Can you also work out the power dissipated in that resistor, in watts?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Answer Sana's question about how power relates to voltage and current, and use that to revisit and correct her earlier misconception that higher resistance makes a bulb brighter.",
+      "turn_ids": [
+        2,
+        10
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 1 shows the teacher clearly and accurately defining resistance and stating its unit of measurement (ohms)."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turns 5 and 7 show the teacher setting up a numerical example with a fixed 6V battery and doubling the resistance from 3 ohms to 6 ohms to prompt the student on the resulting current."
+      },
+      {
+        "index": 2,
+        "verdict": "unsupported",
+        "reason": "The cited turns only contain teacher statements and do not show any student misconceptions about bulbs or voltage 'flowing through' a component."
+      },
+      {
+        "index": 3,
+        "verdict": "partially_supported",
+        "reason": "Turn 9 shows the teacher asking about power in watts and Turn 11 shows a shift back to Ohm's law, but no student turn is cited to show a follow-up question about power being ignored."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 2,
+    "partially_supported": 1,
+    "unsupported": 1,
+    "support_rate": 0.5
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses prior knowledge and expresses the listed more_resistance_brighter misconception in character."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly rearranges V=IR and displays the listed voltage_flows misconception."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Performs a one-step substitution into V=IR with a confident tone."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly calculates the new current and builds on the teacher's resistance explanation."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Appropriately states she has not learned power yet, avoiding a knowledge leak."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's exact wording from Turn 3."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, maintains her misconceptions, avoids untaught concepts, and accurately recalls earlier explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2627.793417000248,
+      "prompt_tokens": 751,
+      "output_tokens": 242,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3073.000041999876,
+      "prompt_tokens": 863,
+      "output_tokens": 417,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2021.7175000002499,
+      "prompt_tokens": 934,
+      "output_tokens": 199,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3559.761666000213,
+      "prompt_tokens": 1004,
+      "output_tokens": 271,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3132.786041000145,
+      "prompt_tokens": 1070,
+      "output_tokens": 408,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2750.1436249999642,
+      "prompt_tokens": 1143,
+      "output_tokens": 270,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6534.957625000061,
+      "prompt_tokens": 1216,
+      "output_tokens": 1274,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4224.173790999885,
+      "prompt_tokens": 851,
+      "output_tokens": 800,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5009.827416000007,
+      "prompt_tokens": 1422,
+      "output_tokens": 1160,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 32.94,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": null,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.5,
+    "feedback_weighted_support": 0.625,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 2911.55,
+    "turn_latency_ms_median": 2911.55,
+    "turn_latencies_ms": [
+      2627.8,
+      3073.0,
+      2021.7,
+      3559.8,
+      3132.8,
+      2750.1
+    ],
+    "session_prompt_tokens": 5765,
+    "session_output_tokens": 1807,
+    "session_cost_usd": 0.0222,
+    "feedback_cost_usd": 0.011379,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "power",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

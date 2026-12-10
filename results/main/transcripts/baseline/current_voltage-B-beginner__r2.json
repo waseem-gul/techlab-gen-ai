@@ -1,0 +1,401 @@
+{
+  "session_id": "current_voltage-B-beginner__baseline__r2",
+  "created_at": "2026-12-10T21:10:46",
+  "topic_id": "current_voltage",
+  "profile_id": "beginner",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "current_voltage-B-beginner",
+    "script_id": "B",
+    "repeat": 2,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Let's learn how we measure electricity. An ammeter measures current, in amperes, or amps for short."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Okay, an ammeter measures current in amps. What actually is current? Is it like the electricity that comes out of the battery?",
+      "latency_ms": 2405.3,
+      "prompt_tokens": 695,
+      "output_tokens": 150
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it. Why do you think it has to go in the loop?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "What does \"in series\" mean? Does it just mean in the same loop? I guess it has to be in the loop so the electricity actually goes through it, otherwise it wouldn't know how much is flowing.",
+      "latency_ms": 2759.1,
+      "prompt_tokens": 768,
+      "output_tokens": 340
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "A voltmeter measures voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb. We connect a voltmeter across a component, on either side of it. If a battery is labelled 9 V, what does that number tell you?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "Does 9 V mean it gives 9 bits of energy, so it's stronger than a normal AA battery? Also, what's a joule and a coulomb? I haven't heard those words before.",
+      "latency_ms": 2955.9,
+      "prompt_tokens": 879,
+      "output_tokens": 404
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Now, without me telling you, can you explain why the resistance of a metal wire changes when it gets hotter?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "I haven't learned that yet, and I don't really know what \"resistance\" means either. Does a hot wire just block the electricity more, or does it let it go faster?",
+      "latency_ms": 2148.5,
+      "prompt_tokens": 958,
+      "output_tokens": 217
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "If a battery is flat, people sometimes say it has 'run out of current'. Do you agree with that?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "Yeah, I think so. When the battery is flat, all the current inside it has been used up, so it's just empty.",
+      "latency_ms": 2269.8,
+      "prompt_tokens": 1031,
+      "output_tokens": 267
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Before we stop, can you remind me which meter measures current and how it is connected in the circuit?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "An ammeter measures current. You connect it in series, which means putting it right in the loop so the current flows through it.",
+      "latency_ms": 2050.6,
+      "prompt_tokens": 1091,
+      "output_tokens": 267
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "The trainee prompted the student to reason about why an ammeter must be placed in series rather than just stating the rule.",
+        "turn_ids": [
+          3
+        ],
+        "evidence": "Why do you think it has to go in the loop?"
+      },
+      {
+        "type": "strength",
+        "claim": "The trainee concluded with a targeted check for understanding that confirmed the student could recall how to connect an ammeter.",
+        "turn_ids": [
+          11
+        ],
+        "evidence": "can you remind me which meter measures current and how it is connected in the circuit?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee skipped the student's direct question about what current actually is, missing an early chance to define it as the flow of charge.",
+        "turn_ids": [
+          2,
+          3
+        ],
+        "evidence": "What actually is current? Is it like the electricity that comes out of the battery?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee jumped to an advanced extension question about resistance and temperature before the student had grasped basic concepts.",
+        "turn_ids": [
+          7,
+          8
+        ],
+        "evidence": "can you explain why the resistance of a metal wire changes when it gets hotter?"
+      },
+      {
+        "type": "improvement",
+        "claim": "After surfacing the student's misconception that a flat battery has used up its current, the trainee moved on without correcting it.",
+        "turn_ids": [
+          9,
+          10,
+          11
+        ],
+        "evidence": "When the battery is flat, all the current inside it has been used up, so it's just empty."
+      }
+    ],
+    "next_action": {
+      "suggestion": "Directly address the student's misconception about flat batteries by using the water-pump analogy to explain that a battery supplies energy to push charge around the circuit rather than being a box of current.",
+      "turn_ids": [
+        9,
+        10
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 3 shows the trainee stating the rule and then asking 'Why do you think it has to go in the loop?' to prompt the student to reason about it."
+      },
+      {
+        "index": 1,
+        "verdict": "partially_supported",
+        "reason": "Turn 11 shows the trainee asking a closing check-for-understanding question, but no student response is cited to confirm that the student could actually recall how to connect an ammeter."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "In turn 2 the student directly asks what current actually is, and in turn 3 the trainee ignores the question and instead explains how to place an ammeter."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "In turn 7 the trainee asks why the resistance of a metal wire changes when heated, and in turn 8 the student states they haven't learned that and don't even know what resistance means."
+      },
+      {
+        "index": 4,
+        "verdict": "supported",
+        "reason": "In turns 9-10 the trainee surfaces the student's misconception about flat batteries running out of current, and in turn 11 the trainee immediately moves on to a closing question without addressing or correcting it."
+      }
+    ],
+    "n_claims": 5,
+    "supported": 4,
+    "partially_supported": 1,
+    "unsupported": 0,
+    "support_rate": 0.8
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks about the new term 'current' in simple, informal language."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks what 'in series' means and guesses logically from the teacher's hint."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses a household AA battery example and asks about new technical words."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Appropriately states 'resistance' is untaught and makes a simple guess."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Maintains the uncorrected battery-stores-current misconception in simple language."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls earlier explanations about the ammeter and series connection."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, asks about new technical terms, maintains uncorrected misconceptions, and accurately recalls earlier explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2405.3327909998643,
+      "prompt_tokens": 695,
+      "output_tokens": 150,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2759.081165999987,
+      "prompt_tokens": 768,
+      "output_tokens": 340,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2955.873082999915,
+      "prompt_tokens": 879,
+      "output_tokens": 404,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2148.535458999959,
+      "prompt_tokens": 958,
+      "output_tokens": 217,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2269.76866699988,
+      "prompt_tokens": 1031,
+      "output_tokens": 267,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2050.5842500001563,
+      "prompt_tokens": 1091,
+      "output_tokens": 267,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 7586.149292000073,
+      "prompt_tokens": 1147,
+      "output_tokens": 1608,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4800.54466699994,
+      "prompt_tokens": 1047,
+      "output_tokens": 1072,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4664.648166999996,
+      "prompt_tokens": 1379,
+      "output_tokens": 1014,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 31.65,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 5,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.8,
+    "feedback_weighted_support": 0.9,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 2337.55,
+    "turn_latency_ms_median": 2337.55,
+    "turn_latencies_ms": [
+      2405.3,
+      2759.1,
+      2955.9,
+      2148.5,
+      2269.8,
+      2050.6
+    ],
+    "session_prompt_tokens": 5422,
+    "session_output_tokens": 1645,
+    "session_cost_usd": 0.0204705,
+    "feedback_cost_usd": 0.013780500000000001,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 7,
+        "learner_turn": 8,
+        "target_concept": "resistance_temperature",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "misconception",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "misconception_ids": [
+          "battery_stores_current",
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

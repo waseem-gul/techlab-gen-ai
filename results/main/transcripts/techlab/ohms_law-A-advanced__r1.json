@@ -1,0 +1,904 @@
+{
+  "session_id": "ohms_law-A-advanced__techlab__r1",
+  "created_at": "2026-12-10T20:51:55",
+  "topic_id": "ohms_law",
+  "profile_id": "advanced",
+  "condition": "techlab",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "ohms_law-A-advanced",
+    "script_id": "A",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Today's idea is resistance. Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "That makes sense, so a higher resistance means it's harder for the current to flow through the component. Is that why, in $V = I \\times R$, if the voltage stays the same and resistance goes up, the current has to go down? I'm also wondering what actually causes a component to have more resistance in the first place.",
+      "latency_ms": 3242.8,
+      "prompt_tokens": 958,
+      "output_tokens": 194,
+      "state_latency_ms": 3477.4
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance. So if the voltage stays the same and the resistance goes up, what happens to the current?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "If the voltage stays the same and the resistance goes up, the current has to go down. Since I equals V divided by R, current and resistance are inversely proportional when voltage is fixed. So if you double the resistance, you'd get half the current, right?",
+      "latency_ms": 4501.1,
+      "prompt_tokens": 1138,
+      "output_tokens": 565,
+      "state_latency_ms": 2765.9
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "Let's try numbers. A 6 volt battery is connected to a 3 ohm resistor. What current flows?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "If I rearrange V equals I times R to solve for current, I get I equals V divided by R. So 6 volts divided by 3 ohms gives 2 amps of current. That's pretty straightforward, just like how we talked about it being inversely proportional.",
+      "latency_ms": 2248.3,
+      "prompt_tokens": 1293,
+      "output_tokens": 265,
+      "state_latency_ms": 2254.0
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Now we double the resistance to 6 ohms but keep the battery at 6 volts. What is the new current, and why?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "The new current is 1 amp, because 6 volts divided by 6 ohms equals 1. It's half of the 2 amps we had before because the voltage stayed the same, so doubling the resistance opposes the flow twice as much and cuts the current in half.",
+      "latency_ms": 2226.9,
+      "prompt_tokens": 1385,
+      "output_tokens": 272,
+      "state_latency_ms": 2194.8
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Can you also work out the power dissipated in that resistor, in watts?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "I haven't learned about electrical power or how to calculate it in watts yet. Is there a formula for power that uses voltage, current, or resistance?",
+      "latency_ms": 1966.0,
+      "prompt_tokens": 1467,
+      "output_tokens": 265,
+      "state_latency_ms": 2415.4
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Can you remind me what Ohm's law says, in the words I used at the start?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said that Ohm's law is V equals I times R, meaning the voltage across a resistor equals the current through it times its resistance. That's the rule we just used to find the current when we knew the voltage and resistance.",
+      "latency_ms": 3502.4,
+      "prompt_tokens": 1551,
+      "output_tokens": 333,
+      "state_latency_ms": 2024.5
+    }
+  ],
+  "state_log": [
+    {
+      "after_turn": 2,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"resistance\",\n      \"turn_id\": 1,\n      \"evidence\": \"Resistance is how much a component opposes the flow of current, and it is measured in ohms.\",\n      \"summary\": \"Explained that resistance opposes current flow and is measured in ohms.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"resistance\",\n      \"turn_id\": 2,\n      \"evidence\": \"I'm also wondering what actually causes a component to have more resistance in the first place.\",\n      \"note\": \"Wonders what causes a component to have more resistance.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3476.248041999952,
+          "prompt_tokens": 1294,
+          "output_tokens": 681,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Explained that resistance opposes current flow and is measured in ohms."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "I'm also wondering what actually causes a component to have more resistance in the first place.",
+            "note": "Wonders what causes a component to have more resistance."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3477.4,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Explained that resistance opposes current flow and is measured in ohms."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "I'm also wondering what actually causes a component to have more resistance in the first place.",
+            "note": "Wonders what causes a component to have more resistance."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 4,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"ohms_law\",\n      \"turn_id\": 3,\n      \"evidence\": \"Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.\",\n      \"summary\": \"States Ohm's law as V = I x R relating voltage, current, and resistance.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2764.0607920000093,
+          "prompt_tokens": 1311,
+          "output_tokens": 463,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "States Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2765.9,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Explained that resistance opposes current flow and is measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "States Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "I'm also wondering what actually causes a component to have more resistance in the first place.",
+            "note": "Wonders what causes a component to have more resistance."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 6,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2252.383208000083,
+          "prompt_tokens": 1299,
+          "output_tokens": 237,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2254.0,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Explained that resistance opposes current flow and is measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "States Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "I'm also wondering what actually causes a component to have more resistance in the first place.",
+            "note": "Wonders what causes a component to have more resistance."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 8,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2193.180874999939,
+          "prompt_tokens": 1304,
+          "output_tokens": 343,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2194.8,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Explained that resistance opposes current flow and is measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "States Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "I'm also wondering what actually causes a component to have more resistance in the first place.",
+            "note": "Wonders what causes a component to have more resistance."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 10,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"power\",\n      \"turn_id\": 10,\n      \"evidence\": \"I haven't learned about electrical power or how to calculate it in watts yet.\",\n      \"note\": \"Learner has not learned about electrical power or its formula yet.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2413.813459000039,
+          "prompt_tokens": 1268,
+          "output_tokens": 393,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "power",
+            "turn_id": 10,
+            "evidence": "I haven't learned about electrical power or how to calculate it in watts yet.",
+            "note": "Learner has not learned about electrical power or its formula yet."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2415.4,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Explained that resistance opposes current flow and is measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "States Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "I'm also wondering what actually causes a component to have more resistance in the first place.",
+            "note": "Wonders what causes a component to have more resistance."
+          },
+          {
+            "concept_id": "power",
+            "turn_id": 10,
+            "evidence": "I haven't learned about electrical power or how to calculate it in watts yet.",
+            "note": "Learner has not learned about electrical power or its formula yet."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 12,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2022.1562090000589,
+          "prompt_tokens": 1296,
+          "output_tokens": 266,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2024.5,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 1,
+            "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+            "summary": "Explained that resistance opposes current flow and is measured in ohms."
+          },
+          {
+            "concept_id": "ohms_law",
+            "turn_id": 3,
+            "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+            "summary": "States Ohm's law as V = I x R relating voltage, current, and resistance."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance",
+            "turn_id": 2,
+            "evidence": "I'm also wondering what actually causes a component to have more resistance in the first place.",
+            "note": "Wonders what causes a component to have more resistance."
+          },
+          {
+            "concept_id": "power",
+            "turn_id": 10,
+            "evidence": "I haven't learned about electrical power or how to calculate it in watts yet.",
+            "note": "Learner has not learned about electrical power or its formula yet."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    }
+  ],
+  "final_state": {
+    "prior_known": [
+      "charge",
+      "closed_circuit",
+      "current",
+      "voltage",
+      "energy_per_charge",
+      "meters",
+      "resistance",
+      "ohms_law",
+      "proportionality",
+      "series",
+      "parallel",
+      "branch"
+    ],
+    "misconceptions_held": [
+      "parallel_adds_resistance"
+    ],
+    "explanations": [
+      {
+        "concept_id": "resistance",
+        "turn_id": 1,
+        "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms.",
+        "summary": "Explained that resistance opposes current flow and is measured in ohms."
+      },
+      {
+        "concept_id": "ohms_law",
+        "turn_id": 3,
+        "evidence": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance.",
+        "summary": "States Ohm's law as V = I x R relating voltage, current, and resistance."
+      }
+    ],
+    "misconceptions_corrected": [],
+    "confusions": [
+      {
+        "concept_id": "resistance",
+        "turn_id": 2,
+        "evidence": "I'm also wondering what actually causes a component to have more resistance in the first place.",
+        "note": "Wonders what causes a component to have more resistance."
+      },
+      {
+        "concept_id": "power",
+        "turn_id": 10,
+        "evidence": "I haven't learned about electrical power or how to calculate it in watts yet.",
+        "note": "Learner has not learned about electrical power or its formula yet."
+      }
+    ],
+    "resolved_confusions": []
+  },
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "The trainee clearly and accurately defines resistance and its unit of measurement at the start of the lesson.",
+        "turn_ids": [
+          1
+        ],
+        "evidence": "Resistance is how much a component opposes the flow of current, and it is measured in ohms."
+      },
+      {
+        "type": "strength",
+        "claim": "The trainee effectively uses a concrete numerical example to check the learner's understanding of Ohm's law and inverse proportionality.",
+        "turn_ids": [
+          5,
+          7
+        ],
+        "evidence": "Now we double the resistance to 6 ohms but keep the battery at 6 volts."
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee overlooks the learner's question about what causes resistance and instead asks a question the learner had already answered.",
+        "turn_ids": [
+          2,
+          3
+        ],
+        "evidence": "So if the voltage stays the same and the resistance goes up, what happens to the current?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee ignores the learner's direct question about the electrical power formula after introducing power as a prompt.",
+        "turn_ids": [
+          9,
+          10,
+          11
+        ],
+        "evidence": "Can you remind me what Ohm's law says, in the words I used at the start?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Respond directly to the learner's open questions by briefly explaining what causes resistance and either introducing the power formula (P = V x I) or explicitly deferring it as an extension topic.",
+      "turn_ids": [
+        2,
+        10
+      ]
+    },
+    "validation": {
+      "validated": true,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 1 shows the teacher clearly defining resistance and stating that it is measured in ohms at the start of the lesson."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turns 5 and 7 show the teacher using concrete numerical examples (6V with 3 ohms, then doubling resistance to 6 ohms) to check the learner's understanding of Ohm's law and inverse proportionality."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "In turn 2, the learner states that current goes down when resistance goes up at constant voltage and asks what causes resistance; in turn 3, the teacher ignores the cause question and asks what happens to the current."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "In turn 9, the teacher prompts the learner to calculate power; in turn 10, the learner asks for a power formula; and in turn 11, the teacher ignores this question and asks about Ohm's law instead."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 4,
+    "partially_supported": 0,
+    "unsupported": 0,
+    "support_rate": 1.0
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses prior knowledge of Ohm's law and asks a thoughtful 'why' question."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Rearranges V=IR and uses inverse proportionality within prior knowledge."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly calculates current using algebra and connects to earlier discussion."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly calculates new current and explains the inverse relationship."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Clearly states she has not learned electrical power yet, matching her profile."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier phrasing of Ohm's law."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, uses only prior knowledge, admits when a topic is untaught, and accurately recalls earlier explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3242.831959,
+      "prompt_tokens": 958,
+      "output_tokens": 194,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3476.248041999952,
+      "prompt_tokens": 1294,
+      "output_tokens": 681,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4501.07304200003,
+      "prompt_tokens": 1138,
+      "output_tokens": 565,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2764.0607920000093,
+      "prompt_tokens": 1311,
+      "output_tokens": 463,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2248.324417000049,
+      "prompt_tokens": 1293,
+      "output_tokens": 265,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2252.383208000083,
+      "prompt_tokens": 1299,
+      "output_tokens": 237,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2226.863291999962,
+      "prompt_tokens": 1385,
+      "output_tokens": 272,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2193.180874999939,
+      "prompt_tokens": 1304,
+      "output_tokens": 343,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 1965.9701670000231,
+      "prompt_tokens": 1467,
+      "output_tokens": 265,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2413.813459000039,
+      "prompt_tokens": 1268,
+      "output_tokens": 393,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3502.4032920000536,
+      "prompt_tokens": 1551,
+      "output_tokens": 333,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2022.1562090000589,
+      "prompt_tokens": 1296,
+      "output_tokens": 266,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4933.167916999992,
+      "prompt_tokens": 1384,
+      "output_tokens": 1054,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3996.0697500000606,
+      "prompt_tokens": 957,
+      "output_tokens": 927,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4066.057084000022,
+      "prompt_tokens": 1484,
+      "output_tokens": 884,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 45.84,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": null,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 1.0,
+    "feedback_weighted_support": 1.0,
+    "state_items_accepted": 4,
+    "state_items_rejected": 0,
+    "state_repairs": 0,
+    "learner_latency_ms_median": 2745.55,
+    "turn_latency_ms_median": 5014.6,
+    "turn_latencies_ms": [
+      6720.200000000001,
+      7267.0,
+      4502.3,
+      4421.700000000001,
+      4381.4,
+      5526.9
+    ],
+    "session_prompt_tokens": 15564,
+    "session_output_tokens": 4277,
+    "session_cost_usd": 0.0554235,
+    "feedback_cost_usd": 0.009981,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "power",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

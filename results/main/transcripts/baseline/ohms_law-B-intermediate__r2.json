@@ -1,0 +1,388 @@
+{
+  "session_id": "ohms_law-B-intermediate__baseline__r2",
+  "created_at": "2026-12-10T21:21:15",
+  "topic_id": "ohms_law",
+  "profile_id": "intermediate",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "ohms_law-B-intermediate",
+    "script_id": "B",
+    "repeat": 2,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "If we measure the current through a resistor at different voltages and plot current against voltage, we get a straight line through the origin."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Yeah, that makes sense because V equals I times R, so if more voltage flows through, you get more current. Does a steeper line mean the resistor has a bigger resistance?",
+      "latency_ms": 2158.1,
+      "prompt_tokens": 751,
+      "output_tokens": 140
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "A straight line through the origin means current is directly proportional to voltage: double the voltage and the current doubles. What would happen to the current if we tripled the voltage?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Easy, the current would triple too! Since V equals I times R, if the voltage flowing through goes up by three times, the current has to go up by three times as well.",
+      "latency_ms": 2856.5,
+      "prompt_tokens": 831,
+      "output_tokens": 309
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "The slope of that line tells us about resistance: on a current-against-voltage graph, a steeper line means a smaller resistance. Why do you think that is?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "Oh, right, I guess if the line is steeper, you get way more current for the same amount of voltage flowing through. If it's easier for the current to get through, then the resistance must be smaller! That makes sense with V equals I times R too, because if V stays the same and I is bigger, R has to be smaller.",
+      "latency_ms": 3200.8,
+      "prompt_tokens": 913,
+      "output_tokens": 404
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Here's a tricky one: if two bulbs are connected one at a time to the same battery, will the bulb with the bigger resistance be brighter?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "Yes, definitely! The bulb with the bigger resistance will be brighter because it's harder for the current to get through, so it has to work harder and gives off more light.",
+      "latency_ms": 2573.6,
+      "prompt_tokens": 1027,
+      "output_tokens": 259
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "Have you heard of a diode? What does its current-voltage graph look like?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "I haven't actually learned about diodes yet! Is it just another kind of resistor, so its graph is a straight line too?",
+      "latency_ms": 2792.7,
+      "prompt_tokens": 1091,
+      "output_tokens": 358
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Let's go back to the very first thing I said today. What shape was the graph, and what did it tell us?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "It was a straight line through the origin! That told us current is directly proportional to voltage, so if you double the voltage, the current doubles. Also, a steeper line means the resistor has a smaller resistance.",
+      "latency_ms": 3170.2,
+      "prompt_tokens": 1155,
+      "output_tokens": 363
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "The trainee clearly explains the meaning of the slope on an I-V graph and prompts the student to justify it.",
+        "turn_ids": [
+          5
+        ],
+        "evidence": "on a current-against-voltage graph, a steeper line means a smaller resistance. Why do you think that is?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee misses repeated opportunities to address the student's misconception that voltage flows through wires like current.",
+        "turn_ids": [
+          2,
+          3,
+          4
+        ],
+        "evidence": "if more voltage flows through, you get more current."
+      },
+      {
+        "type": "improvement",
+        "claim": "After asking a good diagnostic question about bulb brightness, the trainee fails to address the student's incorrect answer and abruptly changes the topic to diodes.",
+        "turn_ids": [
+          8,
+          9
+        ],
+        "evidence": "Have you heard of a diode? What does its current-voltage graph look like?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee does not answer the student's question about whether a diode is just another kind of resistor, leaving them without an explanation.",
+        "turn_ids": [
+          10,
+          11
+        ],
+        "evidence": "Is it just another kind of resistor, so its graph is a straight line too?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Address the student's misconception about bulb brightness by using Ohm's law (V = I x R) at a fixed battery voltage to show that a larger resistance gives less current, and therefore less power and a dimmer bulb.",
+      "turn_ids": [
+        7,
+        8,
+        9
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 5 shows the trainee explaining that the slope indicates resistance (steeper means smaller resistance) and asking the student 'Why do you think that is?' to prompt justification."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "In turns 2 and 4, the learner states that voltage 'flows through' / is 'flowing through', and in turn 3 the trainee does not address this misconception."
+      },
+      {
+        "index": 2,
+        "verdict": "partially_supported",
+        "reason": "Turns 8 and 9 show the student's answer about bulb brightness and the trainee abruptly changing the topic to diodes without addressing it, but the cited turns do not include the trainee's diagnostic question."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "In turn 10, the learner asks whether a diode is just another kind of resistor, and in turn 11 the trainee does not answer the question, instead redirecting the learner to an earlier point."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 3,
+    "partially_supported": 1,
+    "unsupported": 0,
+    "support_rate": 0.75
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Fits profile, uses prior knowledge, and shows the voltage_flows misconception."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Answers confidently, applies V=IR, and maintains the voltage_flows misconception."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Builds on teacher's explanation while maintaining the uncorrected voltage_flows misconception."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly exhibits the more_resistance_brighter misconception in a confident tone."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Appropriately states lack of prior knowledge about diodes without leaking."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanations in a confident, concise style."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently maintains her confident Grade 9 persona, exhibits her assigned misconceptions, and accurately recalls earlier explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2158.0701249999947,
+      "prompt_tokens": 751,
+      "output_tokens": 140,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2856.5067910003563,
+      "prompt_tokens": 831,
+      "output_tokens": 309,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3200.807334000274,
+      "prompt_tokens": 913,
+      "output_tokens": 404,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2573.6042920002546,
+      "prompt_tokens": 1027,
+      "output_tokens": 259,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2792.7456249999523,
+      "prompt_tokens": 1091,
+      "output_tokens": 358,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3170.2388339999743,
+      "prompt_tokens": 1155,
+      "output_tokens": 363,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6246.523332999914,
+      "prompt_tokens": 1247,
+      "output_tokens": 1480,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4758.895833000224,
+      "prompt_tokens": 959,
+      "output_tokens": 1061,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5480.331750000005,
+      "prompt_tokens": 1453,
+      "output_tokens": 1211,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 33.24,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.75,
+    "feedback_weighted_support": 0.875,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 2824.6,
+    "turn_latency_ms_median": 2824.6,
+    "turn_latencies_ms": [
+      2158.1,
+      2856.5,
+      3200.8,
+      2573.6,
+      2792.7,
+      3170.2
+    ],
+    "session_prompt_tokens": 5768,
+    "session_output_tokens": 1833,
+    "session_cost_usd": 0.0223995,
+    "feedback_cost_usd": 0.012970500000000001,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "misconception",
+        "teacher_turn": 7,
+        "learner_turn": 8,
+        "misconception_ids": [
+          "more_resistance_brighter"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "ohmic_vs_nonohmic",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

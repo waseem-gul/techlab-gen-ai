@@ -1,0 +1,389 @@
+{
+  "session_id": "current_voltage-B-intermediate__baseline__r2",
+  "created_at": "2026-12-10T21:12:13",
+  "topic_id": "current_voltage",
+  "profile_id": "intermediate",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "current_voltage-B-intermediate",
+    "script_id": "B",
+    "repeat": 2,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Let's learn how we measure electricity. An ammeter measures current, in amperes, or amps for short."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Yeah, I know that one, you connect the ammeter in series so the current goes right through it. And if you don't have an ammeter, you can just use V equals I R to calculate the amps anyway.",
+      "latency_ms": 2824.3,
+      "prompt_tokens": 729,
+      "output_tokens": 323
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it. Why do you think it has to go in the loop?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Because if it's not in the loop, the current won't flow through it to get measured! It's like a toll booth on a road—all the cars have to drive through it so you can count them. Otherwise, the current would just bypass it completely.",
+      "latency_ms": 2048.6,
+      "prompt_tokens": 822,
+      "output_tokens": 139
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "A voltmeter measures voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb. We connect a voltmeter across a component, on either side of it. If a battery is labelled 9 V, what does that number tell you?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "It means 9 volts of electricity are flowing out of the battery into the circuit. Since you said one volt is one joule per coulomb, I guess each coulomb of charge gets 9 joules of energy to carry around.",
+      "latency_ms": 4240.8,
+      "prompt_tokens": 945,
+      "output_tokens": 327
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Now, without me telling you, can you explain why the resistance of a metal wire changes when it gets hotter?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "We haven't learned about how temperature affects resistance yet! If I had to guess, maybe when the wire gets hot, the heat kind of gets in the way and makes it harder for the current to push through. Does it make the resistance go up or down?",
+      "latency_ms": 3335.4,
+      "prompt_tokens": 1026,
+      "output_tokens": 457
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "If a battery is flat, people sometimes say it has 'run out of current'. Do you agree with that?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "Yeah, pretty much, or it's run out of voltage. If the battery's flat, it doesn't have any more volts left to flow out and push the current through the wires. That's why the circuit stops working.",
+      "latency_ms": 2969.4,
+      "prompt_tokens": 1113,
+      "output_tokens": 409
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Before we stop, can you remind me which meter measures current and how it is connected in the circuit?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "That's an ammeter, and you connect it in series right in the loop so the current flows through it. Easy!",
+      "latency_ms": 3275.8,
+      "prompt_tokens": 1194,
+      "output_tokens": 201
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "The trainee effectively checks for understanding by asking the student to explain why an ammeter must be placed in series.",
+        "turn_ids": [
+          3
+        ],
+        "evidence": "Why do you think it has to go in the loop?"
+      },
+      {
+        "type": "strength",
+        "claim": "The trainee clearly defines voltage as energy per unit charge and uses a concrete 9 V battery example to prompt student reasoning.",
+        "turn_ids": [
+          5
+        ],
+        "evidence": "If a battery is labelled 9 V, what does that number tell you?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee misses multiple opportunities to address the student's misconception that voltage flows out of the battery and through the wires.",
+        "turn_ids": [
+          6,
+          7,
+          10,
+          11
+        ],
+        "evidence": "It means 9 volts of electricity are flowing out of the battery into the circuit."
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee introduces an un-taught extension topic on temperature and resistance and then ignores the student's direct question about it.",
+        "turn_ids": [
+          7,
+          8,
+          9
+        ],
+        "evidence": "Does it make the resistance go up or down?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Directly address the student's misconception that voltage flows through wires by explaining that voltage is a difference between two points, using the water-pump pressure analogy.",
+      "turn_ids": [
+        6,
+        10
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 3 shows the trainee explaining that the ammeter goes in series ('in the loop') and asking the student to explain why."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turn 5 shows the trainee defining voltage as energy per unit charge and asking what '9 V' on a battery tells the student."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "Turns 6 and 10 show the student stating that volts flow out of the battery, and turns 7 and 11 show the trainee moving on to other questions without addressing the misconception."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "Turn 7 introduces temperature and resistance, turn 8 shows the student noting they have not learned it yet and asking whether resistance goes up or down, and turn 9 shows the trainee ignoring that question to ask about a flat battery."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 4,
+    "partially_supported": 0,
+    "unsupported": 0,
+    "support_rate": 1.0
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses prior knowledge of ammeters and V=IR with a confident, quick tone."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Explains series connection using a simple analogy appropriate for Grade 9."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Applies teacher's definition while exhibiting the assigned voltage_flows misconception."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Avoids untaught physics, notes the topic is new, and makes a simple intuitive guess."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Maintains the voltage_flows misconception naturally within the assigned style."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's explanation with a confident, concise reply."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, demonstrates the assigned misconception, avoids untaught concepts, and engages directly with every teacher turn.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2824.2704159999903,
+      "prompt_tokens": 729,
+      "output_tokens": 323,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2048.6149579999164,
+      "prompt_tokens": 822,
+      "output_tokens": 139,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4240.791041000193,
+      "prompt_tokens": 945,
+      "output_tokens": 327,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3335.3636250001273,
+      "prompt_tokens": 1026,
+      "output_tokens": 457,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2969.4492080000146,
+      "prompt_tokens": 1113,
+      "output_tokens": 409,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3275.7706659999712,
+      "prompt_tokens": 1194,
+      "output_tokens": 201,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6350.2840000001015,
+      "prompt_tokens": 1269,
+      "output_tokens": 1355,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3939.4048340000154,
+      "prompt_tokens": 1069,
+      "output_tokens": 921,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4650.212875000079,
+      "prompt_tokens": 1491,
+      "output_tokens": 1165,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 33.64,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 1.0,
+    "feedback_weighted_support": 1.0,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 3122.6000000000004,
+    "turn_latency_ms_median": 3122.6000000000004,
+    "turn_latencies_ms": [
+      2824.3,
+      2048.6,
+      4240.8,
+      3335.4,
+      2969.4,
+      3275.8
+    ],
+    "session_prompt_tokens": 5829,
+    "session_output_tokens": 1856,
+    "session_cost_usd": 0.0226635,
+    "feedback_cost_usd": 0.012066,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 7,
+        "learner_turn": 8,
+        "target_concept": "resistance_temperature",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "misconception",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "misconception_ids": [
+          "battery_stores_current",
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

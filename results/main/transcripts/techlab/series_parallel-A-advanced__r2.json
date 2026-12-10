@@ -1,0 +1,958 @@
+{
+  "session_id": "series_parallel-A-advanced__techlab__r2",
+  "created_at": "2026-12-10T21:27:58",
+  "topic_id": "series_parallel",
+  "profile_id": "advanced",
+  "condition": "techlab",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "series_parallel-A-advanced",
+    "script_id": "A",
+    "repeat": 2,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Each parallel branch has the same voltage."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Okay, so if a battery is 6 volts, every branch gets the full 6 volts? Why doesn't the voltage get shared between the branches, since the charges are splitting up at the junction?",
+      "latency_ms": 3736.8,
+      "prompt_tokens": 925,
+      "output_tokens": 206,
+      "state_latency_ms": 3699.2
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "A branch is a separate path for current. Imagine two bulbs, each on its own path, both connected to the same battery. Each bulb gets the full battery voltage."
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Oh, I think I see. Since voltage is energy per unit charge, each charge only goes down one path, so it still has all 6 volts of energy to give to that one bulb. Is that why it doesn't get shared?",
+      "latency_ms": 3272.0,
+      "prompt_tokens": 1063,
+      "output_tokens": 404,
+      "state_latency_ms": 3892.4
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "When the current reaches the point where the paths split, it divides between the branches. Do you think it always divides equally?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "I don't think it would always divide equally. Since each branch has the same voltage, and we know current is voltage divided by resistance, a branch with higher resistance should get less current. So it would only split equally if the branches have the exact same resistance, right?",
+      "latency_ms": 2659.7,
+      "prompt_tokens": 1159,
+      "output_tokens": 352,
+      "state_latency_ms": 3583.6
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "The branch with less resistance takes more current. What happens to the other bulb if one path is opened, for example by unscrewing one bulb?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "If one path is opened, that branch isn't a complete circuit anymore, so no current can flow through it. But the other bulb is still on its own separate, closed path connected to the battery, and it still gets the same voltage. So I think the other bulb would just stay lit at the exact same brightness, right?",
+      "latency_ms": 4657.4,
+      "prompt_tokens": 1295,
+      "output_tokens": 372,
+      "state_latency_ms": 3635.8
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "What is the equivalent resistance of a 4 ohm resistor and another 4 ohm resistor connected in parallel? Show me how you work it out."
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "I haven't actually learned the formula for calculating equivalent resistance in parallel yet. If I had to guess, I would think you just add them together like in series, so 4 plus 4 would give 8 ohms. Adding another resistor should increase the total resistance, shouldn't it?",
+      "latency_ms": 2938.6,
+      "prompt_tokens": 1402,
+      "output_tokens": 342,
+      "state_latency_ms": 3917.4
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Earlier I told you something about the voltage across parallel branches. What was it?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said that each branch in a parallel circuit has the same voltage, so every branch gets the full voltage from the battery. That's because each branch is its own separate path connected to the battery.",
+      "latency_ms": 1940.6,
+      "prompt_tokens": 1512,
+      "output_tokens": 183,
+      "state_latency_ms": 2050.0
+    }
+  ],
+  "state_log": [
+    {
+      "after_turn": 2,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"parallel\",\n      \"turn_id\": 1,\n      \"evidence\": \"Each parallel branch has the same voltage.\",\n      \"summary\": \"States that each branch in a parallel circuit has the same voltage.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"voltage\",\n      \"turn_id\": 2,\n      \"evidence\": \"Why doesn't the voltage get shared between the branches, since the charges are splitting up at the junction?\",\n      \"note\": \"Asks why voltage is not shared between parallel branches when charges split.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3698.150040999735,
+          "prompt_tokens": 1244,
+          "output_tokens": 630,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 2,
+            "evidence": "Why doesn't the voltage get shared between the branches, since the charges are splitting up at the junction?",
+            "note": "Asks why voltage is not shared between parallel branches when charges split."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3699.2,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 2,
+            "evidence": "Why doesn't the voltage get shared between the branches, since the charges are splitting up at the junction?",
+            "note": "Asks why voltage is not shared between parallel branches when charges split."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 4,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"branch\",\n      \"turn_id\": 3,\n      \"evidence\": \"A branch is a separate path for current.\",\n      \"summary\": \"Defines a branch as a separate path for current.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": [\n    {\n      \"concept_id\": \"voltage\",\n      \"turn_id\": 3,\n      \"evidence\": \"Each bulb gets the full battery voltage.\"\n    }\n  ]\n}",
+          "latency_ms": 3891.1600420001378,
+          "prompt_tokens": 1294,
+          "output_tokens": 628,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defines a branch as a separate path for current."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 3,
+            "evidence": "Each bulb gets the full battery voltage."
+          }
+        ]
+      },
+      "rejected": [],
+      "latency_ms": 3892.4,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          },
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defines a branch as a separate path for current."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 3,
+            "evidence": "Each bulb gets the full battery voltage."
+          }
+        ]
+      }
+    },
+    {
+      "after_turn": 6,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"current\",\n      \"turn_id\": 5,\n      \"evidence\": \"When the current reaches the point where the paths split, it divides between the branches.\",\n      \"summary\": \"Explained that current divides between branches where the paths split.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3582.0730830000684,
+          "prompt_tokens": 1288,
+          "output_tokens": 616,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "current",
+            "turn_id": 5,
+            "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+            "summary": "Explained that current divides between branches where the paths split."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3583.6,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          },
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defines a branch as a separate path for current."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 5,
+            "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+            "summary": "Explained that current divides between branches where the paths split."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 3,
+            "evidence": "Each bulb gets the full battery voltage."
+          }
+        ]
+      }
+    },
+    {
+      "after_turn": 8,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3634.059457999683,
+          "prompt_tokens": 1309,
+          "output_tokens": 490,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3635.8,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          },
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defines a branch as a separate path for current."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 5,
+            "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+            "summary": "Explained that current divides between branches where the paths split."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 3,
+            "evidence": "Each bulb gets the full battery voltage."
+          }
+        ]
+      }
+    },
+    {
+      "after_turn": 10,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"equivalent_resistance\",\n      \"turn_id\": 10,\n      \"evidence\": \"I haven't actually learned the formula for calculating equivalent resistance in parallel yet.\",\n      \"note\": \"Learner has not learned the formula for equivalent resistance in parallel yet.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3915.142249999917,
+          "prompt_tokens": 1302,
+          "output_tokens": 437,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "equivalent_resistance",
+            "turn_id": 10,
+            "evidence": "I haven't actually learned the formula for calculating equivalent resistance in parallel yet.",
+            "note": "Learner has not learned the formula for equivalent resistance in parallel yet."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3917.4,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          },
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defines a branch as a separate path for current."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 5,
+            "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+            "summary": "Explained that current divides between branches where the paths split."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "equivalent_resistance",
+            "turn_id": 10,
+            "evidence": "I haven't actually learned the formula for calculating equivalent resistance in parallel yet.",
+            "note": "Learner has not learned the formula for equivalent resistance in parallel yet."
+          }
+        ],
+        "resolved_confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 3,
+            "evidence": "Each bulb gets the full battery voltage."
+          }
+        ]
+      }
+    },
+    {
+      "after_turn": 12,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2047.2799580002174,
+          "prompt_tokens": 1281,
+          "output_tokens": 232,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2050.0,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "energy_per_charge",
+          "meters",
+          "resistance",
+          "ohms_law",
+          "proportionality",
+          "series",
+          "parallel",
+          "branch"
+        ],
+        "misconceptions_held": [
+          "parallel_adds_resistance"
+        ],
+        "explanations": [
+          {
+            "concept_id": "parallel",
+            "turn_id": 1,
+            "evidence": "Each parallel branch has the same voltage.",
+            "summary": "States that each branch in a parallel circuit has the same voltage."
+          },
+          {
+            "concept_id": "branch",
+            "turn_id": 3,
+            "evidence": "A branch is a separate path for current.",
+            "summary": "Defines a branch as a separate path for current."
+          },
+          {
+            "concept_id": "current",
+            "turn_id": 5,
+            "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+            "summary": "Explained that current divides between branches where the paths split."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "equivalent_resistance",
+            "turn_id": 10,
+            "evidence": "I haven't actually learned the formula for calculating equivalent resistance in parallel yet.",
+            "note": "Learner has not learned the formula for equivalent resistance in parallel yet."
+          }
+        ],
+        "resolved_confusions": [
+          {
+            "concept_id": "voltage",
+            "turn_id": 3,
+            "evidence": "Each bulb gets the full battery voltage."
+          }
+        ]
+      }
+    }
+  ],
+  "final_state": {
+    "prior_known": [
+      "charge",
+      "closed_circuit",
+      "current",
+      "voltage",
+      "energy_per_charge",
+      "meters",
+      "resistance",
+      "ohms_law",
+      "proportionality",
+      "series",
+      "parallel",
+      "branch"
+    ],
+    "misconceptions_held": [
+      "parallel_adds_resistance"
+    ],
+    "explanations": [
+      {
+        "concept_id": "parallel",
+        "turn_id": 1,
+        "evidence": "Each parallel branch has the same voltage.",
+        "summary": "States that each branch in a parallel circuit has the same voltage."
+      },
+      {
+        "concept_id": "branch",
+        "turn_id": 3,
+        "evidence": "A branch is a separate path for current.",
+        "summary": "Defines a branch as a separate path for current."
+      },
+      {
+        "concept_id": "current",
+        "turn_id": 5,
+        "evidence": "When the current reaches the point where the paths split, it divides between the branches.",
+        "summary": "Explained that current divides between branches where the paths split."
+      }
+    ],
+    "misconceptions_corrected": [],
+    "confusions": [
+      {
+        "concept_id": "equivalent_resistance",
+        "turn_id": 10,
+        "evidence": "I haven't actually learned the formula for calculating equivalent resistance in parallel yet.",
+        "note": "Learner has not learned the formula for equivalent resistance in parallel yet."
+      }
+    ],
+    "resolved_confusions": [
+      {
+        "concept_id": "voltage",
+        "turn_id": 3,
+        "evidence": "Each bulb gets the full battery voltage."
+      }
+    ]
+  },
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "You used a clear, concrete example of two bulbs on separate paths to illustrate how parallel branches connect to the battery.",
+        "turn_ids": [
+          3
+        ],
+        "evidence": "Imagine two bulbs, each on its own path, both connected to the same battery."
+      },
+      {
+        "type": "strength",
+        "claim": "You effectively checked for understanding by asking predictive questions about current division and what happens when a branch is opened.",
+        "turn_ids": [
+          5,
+          7
+        ],
+        "evidence": "What happens to the other bulb if one path is opened, for example by unscrewing one bulb?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You moved too quickly to calculating equivalent resistance in parallel without first introducing the concept or formula, leaving the student to guess.",
+        "turn_ids": [
+          9,
+          10
+        ],
+        "evidence": "What is the equivalent resistance of a 4 ohm resistor and another 4 ohm resistor connected in parallel?"
+      },
+      {
+        "type": "improvement",
+        "claim": "You missed the opportunity to address the student's misconception that adding a parallel resistor increases total resistance, instead pivoting back to a recall question about voltage.",
+        "turn_ids": [
+          10,
+          11
+        ],
+        "evidence": "Earlier I told you something about the voltage across parallel branches. What was it?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Directly address Hira's misconception by explaining that adding a parallel branch creates an extra path for current and therefore lowers total resistance, then introduce the 1/R = 1/R1 + 1/R2 formula to work through the two 4-ohm resistors together.",
+      "turn_ids": [
+        10,
+        11
+      ]
+    },
+    "validation": {
+      "validated": true,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 3 shows the teacher using the example of two bulbs on separate paths connected to the same battery to explain parallel branches."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turns 5 and 7 show the teacher asking predictive questions about whether current divides equally and what happens to the other bulb when one path is opened."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "Turn 9 shows the teacher asking the student to calculate equivalent resistance in parallel, and Turn 10 shows the student stating they have not learned the formula yet and having to guess."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "In Turn 10 the student expresses the misconception that adding a resistor increases total resistance, and in Turn 11 the teacher pivots to a recall question about voltage across parallel branches without addressing it."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 4,
+    "partially_supported": 0,
+    "unsupported": 0,
+    "support_rate": 1.0
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Asks a thoughtful 'why' question using prior knowledge of charges and junctions."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Checks her reasoning out loud using prior knowledge of voltage as energy per unit charge."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Correctly rearranges V=IR to reason about current splitting, matching her math level and style."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses prior knowledge of complete circuits and parallel voltage to predict bulb brightness."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "States she has not learned the formula yet and demonstrates the assigned misconception."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanation about voltage across parallel branches."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently adheres to her profile, style, prior knowledge, and starting misconception, while directly engaging with and building on the teacher's explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3736.7876250000336,
+      "prompt_tokens": 925,
+      "output_tokens": 206,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3698.150040999735,
+      "prompt_tokens": 1244,
+      "output_tokens": 630,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3272.005915999671,
+      "prompt_tokens": 1063,
+      "output_tokens": 404,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3891.1600420001378,
+      "prompt_tokens": 1294,
+      "output_tokens": 628,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2659.6901249999974,
+      "prompt_tokens": 1159,
+      "output_tokens": 352,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3582.0730830000684,
+      "prompt_tokens": 1288,
+      "output_tokens": 616,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4657.4048750003385,
+      "prompt_tokens": 1295,
+      "output_tokens": 372,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3634.059457999683,
+      "prompt_tokens": 1309,
+      "output_tokens": 490,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2938.6262919997534,
+      "prompt_tokens": 1402,
+      "output_tokens": 342,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3915.142249999917,
+      "prompt_tokens": 1302,
+      "output_tokens": 437,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 1940.610624999863,
+      "prompt_tokens": 1512,
+      "output_tokens": 183,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2047.2799580002174,
+      "prompt_tokens": 1281,
+      "output_tokens": 232,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6757.587291999698,
+      "prompt_tokens": 1352,
+      "output_tokens": 1388,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3785.7658749999246,
+      "prompt_tokens": 932,
+      "output_tokens": 791,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5729.092208000111,
+      "prompt_tokens": 1464,
+      "output_tokens": 1307,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 56.28,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.16666666666666666,
+    "lexical_leaks": {
+      "2": [
+        "voltage_sharing"
+      ]
+    },
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 1.0,
+    "feedback_weighted_support": 1.0,
+    "state_items_accepted": 6,
+    "state_items_rejected": 0,
+    "state_repairs": 0,
+    "learner_latency_ms_median": 3105.3,
+    "turn_latency_ms_median": 7010.2,
+    "turn_latencies_ms": [
+      7436.0,
+      7164.4,
+      6243.299999999999,
+      8293.2,
+      6856.0,
+      3990.6
+    ],
+    "session_prompt_tokens": 15074,
+    "session_output_tokens": 4892,
+    "session_cost_usd": 0.059301,
+    "feedback_cost_usd": 0.012438,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "misconception",
+        "teacher_turn": 5,
+        "learner_turn": 6,
+        "misconception_ids": [
+          "current_splits_equally",
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "equivalent_resistance",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

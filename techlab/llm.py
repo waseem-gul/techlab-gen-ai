@@ -99,18 +99,20 @@ class GeminiLLM(BaseLLM):
         from google import genai  # imported lazily so the mock path has no SDK dependency
 
         self._client = genai.Client(api_key=self.settings.api_key)
+        # Models that rejected a thinking budget; we stop sending one to them.
+        self._no_thinking_config: set = set()
 
-    def _config(self, system: str, temperature: float, json_mode: bool, model: str):
+    def _config(self, system: str, temperature: float, json_mode: bool, model: str, max_tokens: int):
         from google.genai import types
 
         kwargs: Dict[str, Any] = dict(
             system_instruction=system,
             temperature=temperature,
-            max_output_tokens=self.settings.max_output_tokens,
+            max_output_tokens=max_tokens,
         )
         if json_mode:
             kwargs["response_mime_type"] = "application/json"
-        if self.settings.thinking_budget is not None and "2.5" in model:
+        if self.settings.thinking_budget is not None and model not in self._no_thinking_config:
             kwargs["thinking_config"] = types.ThinkingConfig(thinking_budget=self.settings.thinking_budget)
         return types.GenerateContentConfig(**kwargs)
 
@@ -137,28 +139,42 @@ class GeminiLLM(BaseLLM):
 
         model = model or self.settings.model
         contents = [types.Content(role=m.role, parts=[types.Part(text=m.text)]) for m in messages]
-        config = self._config(system, temperature, json_mode, model)
+        max_tokens = self.settings.max_output_tokens
         last_exc: Optional[Exception] = None
         for attempt in range(self.settings.max_retries + 1):
+            config = self._config(system, temperature, json_mode, model, max_tokens)
             self._throttle()
             start = time.perf_counter()
             try:
                 resp = self._client.models.generate_content(model=model, contents=contents, config=config)
                 latency = (time.perf_counter() - start) * 1000
-                text = (resp.text or "").strip()
+                text = _response_text(resp)
                 usage = resp.usage_metadata
                 prompt_tokens = (usage.prompt_token_count or 0) if usage else 0
                 output_tokens = (usage.candidates_token_count or 0) if usage else 0
                 thoughts = (getattr(usage, "thoughts_token_count", 0) or 0) if usage else 0
                 if not text:
-                    raise LLMError(f"Empty response from {model} (finish reason: {_finish_reason(resp)})")
+                    reason = _finish_reason(resp)
+                    # Thinking models can spend the whole output budget on reasoning: retry with a larger budget.
+                    self._record(CallRecord(purpose, model, latency, prompt_tokens, output_tokens + thoughts, False,
+                                            f"empty response (finish reason: {reason}, max_output_tokens={max_tokens})"))
+                    if "MAX_TOKENS" in reason and max_tokens < MAX_OUTPUT_TOKENS_CAP and attempt < self.settings.max_retries:
+                        max_tokens = min(MAX_OUTPUT_TOKENS_CAP, max_tokens * 2)
+                        last_exc = LLMError(f"Empty response from {model} (finish reason: {reason})")
+                        continue
+                    raise _RecordedError(f"Empty response from {model} (finish reason: {reason}, max_output_tokens={max_tokens})")
                 self._record(CallRecord(purpose, model, latency, prompt_tokens, output_tokens + thoughts, True))
                 return LLMResponse(text, model, purpose, latency, prompt_tokens, output_tokens, thoughts)
             except Exception as exc:  # noqa: BLE001 - surface every SDK error type uniformly
                 latency = (time.perf_counter() - start) * 1000
                 last_exc = exc
+                if not isinstance(exc, _RecordedError):
+                    self._record(CallRecord(purpose, model, latency, 0, 0, False, str(exc)[:300]))
+                if (getattr(exc, "code", None) == 400 and "thinking" in str(exc).lower()
+                        and model not in self._no_thinking_config and attempt < self.settings.max_retries):
+                    self._no_thinking_config.add(model)  # model does not accept a thinking budget: use its default
+                    continue
                 retryable = self._is_retryable(exc) or isinstance(exc, LLMError)
-                self._record(CallRecord(purpose, model, latency, 0, 0, False, str(exc)[:300]))
                 if not retryable or attempt == self.settings.max_retries:
                     break
                 delay = min(60.0, 2.0 * (2 ** attempt)) + random.uniform(0, 1.0)
@@ -167,6 +183,22 @@ class GeminiLLM(BaseLLM):
                     delay = max(delay, float(retry_hint.group(1)) + 1.0)
                 time.sleep(delay)
         raise LLMError(f"Gemini call failed for purpose '{purpose}': {last_exc}") from last_exc
+
+
+class _RecordedError(LLMError):
+    """An LLMError whose failed call has already been logged."""
+
+
+MAX_OUTPUT_TOKENS_CAP = 32768
+
+
+def _response_text(resp: Any) -> str:
+    """Concatenate the answer's text parts, skipping thought parts (avoids the SDK's thought_signature warning)."""
+    try:
+        parts = resp.candidates[0].content.parts or []
+    except (AttributeError, IndexError, TypeError):
+        return ""
+    return "".join(p.text for p in parts if getattr(p, "text", None) and not getattr(p, "thought", False)).strip()
 
 
 def _finish_reason(resp: Any) -> str:

@@ -1,0 +1,900 @@
+{
+  "session_id": "current_voltage-B-intermediate__techlab__r2",
+  "created_at": "2026-12-10T21:12:47",
+  "topic_id": "current_voltage",
+  "profile_id": "intermediate",
+  "condition": "techlab",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "current_voltage-B-intermediate",
+    "script_id": "B",
+    "repeat": 2,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Let's learn how we measure electricity. An ammeter measures current, in amperes, or amps for short."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Yeah, I know ammeters! You put them in series so the current flows right through them, and then a voltmeter goes in parallel to measure the voltage flowing through the wires. So if we have a 6-volt battery and a 2-ohm bulb, the current would just be 3 amps, right?",
+      "latency_ms": 2499.7,
+      "prompt_tokens": 960,
+      "output_tokens": 159,
+      "state_latency_ms": 3292.3
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it. Why do you think it has to go in the loop?"
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Because current is the flow of charge, so if you want to measure how much is flowing, it actually has to pass through the ammeter. If you put it in parallel, the current would just split up and some of it would go around the meter instead.",
+      "latency_ms": 2340.0,
+      "prompt_tokens": 1109,
+      "output_tokens": 269,
+      "state_latency_ms": 3911.8
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "A voltmeter measures voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb. We connect a voltmeter across a component, on either side of it. If a battery is labelled 9 V, what does that number tell you?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "That means the battery gives 9 joules of energy to every coulomb of charge! So 9 volts flows out of the battery and through the wires to give energy to the bulb.",
+      "latency_ms": 5711.3,
+      "prompt_tokens": 1284,
+      "output_tokens": 473,
+      "state_latency_ms": 4834.3
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "Now, without me telling you, can you explain why the resistance of a metal wire changes when it gets hotter?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "We haven't learned that yet! If I had to guess, maybe when the wire gets hotter, everything inside just gets more crowded or chaotic so it's harder for the current to push through. Why does it change?",
+      "latency_ms": 2657.9,
+      "prompt_tokens": 1406,
+      "output_tokens": 227,
+      "state_latency_ms": 3175.8
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "If a battery is flat, people sometimes say it has 'run out of current'. Do you agree with that?"
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "No, I don't agree with that. A battery doesn't store current, it gives energy to the charges, so when it's flat it's really run out of voltage! Without any voltage flowing out of the battery, there's nothing to push the charges around the circuit anymore.",
+      "latency_ms": 8125.1,
+      "prompt_tokens": 1509,
+      "output_tokens": 471,
+      "state_latency_ms": 2641.7
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Before we stop, can you remind me which meter measures current and how it is connected in the circuit?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "An ammeter measures current, and it's measured in amps. You have to connect it in series, right in the loop, so the current flows through it.",
+      "latency_ms": 6531.8,
+      "prompt_tokens": 1602,
+      "output_tokens": 164,
+      "state_latency_ms": 3074.1
+    }
+  ],
+  "state_log": [
+    {
+      "after_turn": 2,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"meters\",\n      \"turn_id\": 1,\n      \"evidence\": \"An ammeter measures current, in amperes, or amps for short.\",\n      \"summary\": \"Explained that an ammeter measures current in amperes (amps).\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3291.1489159998837,
+          "prompt_tokens": 1373,
+          "output_tokens": 470,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "meters",
+            "turn_id": 1,
+            "evidence": "An ammeter measures current, in amperes, or amps for short.",
+            "summary": "Explained that an ammeter measures current in amperes (amps)."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3292.3,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "meters",
+            "turn_id": 1,
+            "evidence": "An ammeter measures current, in amperes, or amps for short.",
+            "summary": "Explained that an ammeter measures current in amperes (amps)."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 4,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"meters\",\n      \"turn_id\": 3,\n      \"evidence\": \"To measure current, we put the ammeter in series, right in the loop, so the current flows through it.\",\n      \"summary\": \"Explains that an ammeter is placed in series so current flows through it.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3910.404834000019,
+          "prompt_tokens": 1382,
+          "output_tokens": 596,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "meters",
+            "turn_id": 3,
+            "evidence": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it.",
+            "summary": "Explains that an ammeter is placed in series so current flows through it."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3911.8,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "meters",
+            "turn_id": 1,
+            "evidence": "An ammeter measures current, in amperes, or amps for short.",
+            "summary": "Explained that an ammeter measures current in amperes (amps)."
+          },
+          {
+            "concept_id": "meters",
+            "turn_id": 3,
+            "evidence": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it.",
+            "summary": "Explains that an ammeter is placed in series so current flows through it."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 6,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [\n    {\n      \"concept_id\": \"energy_per_charge\",\n      \"turn_id\": 5,\n      \"evidence\": \"voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb.\",\n      \"summary\": \"Explained voltage as energy given to each unit of charge, one joule per coulomb.\"\n    }\n  ],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 4832.923625000149,
+          "prompt_tokens": 1387,
+          "output_tokens": 571,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [
+          {
+            "concept_id": "energy_per_charge",
+            "turn_id": 5,
+            "evidence": "voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb.",
+            "summary": "Explained voltage as energy given to each unit of charge, one joule per coulomb."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 4834.3,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "meters",
+            "turn_id": 1,
+            "evidence": "An ammeter measures current, in amperes, or amps for short.",
+            "summary": "Explained that an ammeter measures current in amperes (amps)."
+          },
+          {
+            "concept_id": "meters",
+            "turn_id": 3,
+            "evidence": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it.",
+            "summary": "Explains that an ammeter is placed in series so current flows through it."
+          },
+          {
+            "concept_id": "energy_per_charge",
+            "turn_id": 5,
+            "evidence": "voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb.",
+            "summary": "Explained voltage as energy given to each unit of charge, one joule per coulomb."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 8,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [\n    {\n      \"concept_id\": \"resistance_temperature\",\n      \"turn_id\": 8,\n      \"evidence\": \"We haven't learned that yet! If I had to guess, maybe when the wire gets hotter\",\n      \"note\": \"Learner says they haven't learned why resistance changes with temperature and asks why.\"\n    }\n  ],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3173.6557499998526,
+          "prompt_tokens": 1371,
+          "output_tokens": 493,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [
+          {
+            "concept_id": "resistance_temperature",
+            "turn_id": 8,
+            "evidence": "We haven't learned that yet! If I had to guess, maybe when the wire gets hotter",
+            "note": "Learner says they haven't learned why resistance changes with temperature and asks why."
+          }
+        ],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3175.8,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "meters",
+            "turn_id": 1,
+            "evidence": "An ammeter measures current, in amperes, or amps for short.",
+            "summary": "Explained that an ammeter measures current in amperes (amps)."
+          },
+          {
+            "concept_id": "meters",
+            "turn_id": 3,
+            "evidence": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it.",
+            "summary": "Explains that an ammeter is placed in series so current flows through it."
+          },
+          {
+            "concept_id": "energy_per_charge",
+            "turn_id": 5,
+            "evidence": "voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb.",
+            "summary": "Explained voltage as energy given to each unit of charge, one joule per coulomb."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance_temperature",
+            "turn_id": 8,
+            "evidence": "We haven't learned that yet! If I had to guess, maybe when the wire gets hotter",
+            "note": "Learner says they haven't learned why resistance changes with temperature and asks why."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 10,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 2639.707375000171,
+          "prompt_tokens": 1398,
+          "output_tokens": 376,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 2641.7,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "meters",
+            "turn_id": 1,
+            "evidence": "An ammeter measures current, in amperes, or amps for short.",
+            "summary": "Explained that an ammeter measures current in amperes (amps)."
+          },
+          {
+            "concept_id": "meters",
+            "turn_id": 3,
+            "evidence": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it.",
+            "summary": "Explains that an ammeter is placed in series so current flows through it."
+          },
+          {
+            "concept_id": "energy_per_charge",
+            "turn_id": 5,
+            "evidence": "voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb.",
+            "summary": "Explained voltage as energy given to each unit of charge, one joule per coulomb."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance_temperature",
+            "turn_id": 8,
+            "evidence": "We haven't learned that yet! If I had to guess, maybe when the wire gets hotter",
+            "note": "Learner says they haven't learned why resistance changes with temperature and asks why."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    },
+    {
+      "after_turn": 12,
+      "attempts": [
+        {
+          "raw": "{\n  \"explained\": [],\n  \"misconceptions_corrected\": [],\n  \"confusions_added\": [],\n  \"confusions_resolved\": []\n}",
+          "latency_ms": 3072.771540999838,
+          "prompt_tokens": 1369,
+          "output_tokens": 201,
+          "rejected": []
+        }
+      ],
+      "repaired": false,
+      "accepted": {
+        "explained": [],
+        "misconceptions_corrected": [],
+        "confusions_added": [],
+        "confusions_resolved": []
+      },
+      "rejected": [],
+      "latency_ms": 3074.1,
+      "state_after": {
+        "prior_known": [
+          "charge",
+          "closed_circuit",
+          "current",
+          "voltage",
+          "resistance",
+          "ohms_law",
+          "series",
+          "meters"
+        ],
+        "misconceptions_held": [
+          "current_splits_equally",
+          "voltage_flows",
+          "more_resistance_brighter"
+        ],
+        "explanations": [
+          {
+            "concept_id": "meters",
+            "turn_id": 1,
+            "evidence": "An ammeter measures current, in amperes, or amps for short.",
+            "summary": "Explained that an ammeter measures current in amperes (amps)."
+          },
+          {
+            "concept_id": "meters",
+            "turn_id": 3,
+            "evidence": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it.",
+            "summary": "Explains that an ammeter is placed in series so current flows through it."
+          },
+          {
+            "concept_id": "energy_per_charge",
+            "turn_id": 5,
+            "evidence": "voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb.",
+            "summary": "Explained voltage as energy given to each unit of charge, one joule per coulomb."
+          }
+        ],
+        "misconceptions_corrected": [],
+        "confusions": [
+          {
+            "concept_id": "resistance_temperature",
+            "turn_id": 8,
+            "evidence": "We haven't learned that yet! If I had to guess, maybe when the wire gets hotter",
+            "note": "Learner says they haven't learned why resistance changes with temperature and asks why."
+          }
+        ],
+        "resolved_confusions": []
+      }
+    }
+  ],
+  "final_state": {
+    "prior_known": [
+      "charge",
+      "closed_circuit",
+      "current",
+      "voltage",
+      "resistance",
+      "ohms_law",
+      "series",
+      "meters"
+    ],
+    "misconceptions_held": [
+      "current_splits_equally",
+      "voltage_flows",
+      "more_resistance_brighter"
+    ],
+    "explanations": [
+      {
+        "concept_id": "meters",
+        "turn_id": 1,
+        "evidence": "An ammeter measures current, in amperes, or amps for short.",
+        "summary": "Explained that an ammeter measures current in amperes (amps)."
+      },
+      {
+        "concept_id": "meters",
+        "turn_id": 3,
+        "evidence": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it.",
+        "summary": "Explains that an ammeter is placed in series so current flows through it."
+      },
+      {
+        "concept_id": "energy_per_charge",
+        "turn_id": 5,
+        "evidence": "voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb.",
+        "summary": "Explained voltage as energy given to each unit of charge, one joule per coulomb."
+      }
+    ],
+    "misconceptions_corrected": [],
+    "confusions": [
+      {
+        "concept_id": "resistance_temperature",
+        "turn_id": 8,
+        "evidence": "We haven't learned that yet! If I had to guess, maybe when the wire gets hotter",
+        "note": "Learner says they haven't learned why resistance changes with temperature and asks why."
+      }
+    ],
+    "resolved_confusions": []
+  },
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "The trainee clearly explains how ammeters are connected and prompts the student to reason about why they must be placed in series.",
+        "turn_ids": [
+          3
+        ],
+        "evidence": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it."
+      },
+      {
+        "type": "strength",
+        "claim": "The trainee accurately defines voltage as energy per unit charge and uses a concrete 9 V battery example to check understanding.",
+        "turn_ids": [
+          5
+        ],
+        "evidence": "If a battery is labelled 9 V, what does that number tell you?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee misses multiple opportunities to address the student's recurring misconception that voltage flows through wires like current.",
+        "turn_ids": [
+          2,
+          6,
+          10
+        ],
+        "evidence": "So 9 volts flows out of the battery and through the wires to give energy to the bulb."
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee asks an extension question about temperature and resistance but moves on without answering the student's direct question about why it changes.",
+        "turn_ids": [
+          7,
+          8,
+          9
+        ],
+        "evidence": "If I had to guess, maybe when the wire gets hotter, everything inside just gets more crowded or chaotic"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Explicitly correct the student's misconception that voltage flows by contrasting it with current using the water analogy, and answer their open question about how temperature affects resistance.",
+      "turn_ids": [
+        6,
+        8,
+        10
+      ]
+    },
+    "validation": {
+      "validated": true,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 3 shows the trainee explaining that an ammeter is placed in series in the loop and asking the student why it has to go there."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turn 5 shows the trainee defining voltage as energy given to each unit of charge (one joule per coulomb) and asking what a 9 V battery label means."
+      },
+      {
+        "index": 2,
+        "verdict": "partially_supported",
+        "reason": "The cited turns (2, 6, 10) show the student repeatedly expressing the misconception that voltage flows, but they do not include the trainee's responses to confirm that the trainee missed the opportunities to address it."
+      },
+      {
+        "index": 3,
+        "verdict": "supported",
+        "reason": "Turns 7-9 show the trainee asking about temperature and resistance, the student asking why it changes, and the trainee moving on to a question about a flat battery without answering."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 3,
+    "partially_supported": 1,
+    "unsupported": 0,
+    "support_rate": 0.75
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses prior knowledge of meters and V=IR, and shows the voltage_flows misconception."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Explains ammeter placement using prior knowledge of current as flow of charge."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Applies teacher's definition of voltage while maintaining the voltage_flows misconception."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Appropriately notes the topic is untaught and offers a simple intuitive guess."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Builds on energy explanation from Turn 5 while keeping the voltage_flows misconception."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls ammeter function, units, and series connection from earlier turns."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, maintains the assigned voltage_flows misconception without contradicting prior turns, and directly answers all teacher prompts.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2499.7481249999964,
+      "prompt_tokens": 960,
+      "output_tokens": 159,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3291.1489159998837,
+      "prompt_tokens": 1373,
+      "output_tokens": 470,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2339.953458000082,
+      "prompt_tokens": 1109,
+      "output_tokens": 269,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3910.404834000019,
+      "prompt_tokens": 1382,
+      "output_tokens": 596,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5711.253500000112,
+      "prompt_tokens": 1284,
+      "output_tokens": 473,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4832.923625000149,
+      "prompt_tokens": 1387,
+      "output_tokens": 571,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2657.871290999992,
+      "prompt_tokens": 1406,
+      "output_tokens": 227,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3173.6557499998526,
+      "prompt_tokens": 1371,
+      "output_tokens": 493,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 8125.105249999933,
+      "prompt_tokens": 1509,
+      "output_tokens": 471,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2639.707375000171,
+      "prompt_tokens": 1398,
+      "output_tokens": 376,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6531.761249999818,
+      "prompt_tokens": 1602,
+      "output_tokens": 164,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "state_tracker",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3072.771540999838,
+      "prompt_tokens": 1369,
+      "output_tokens": 201,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6755.799250000109,
+      "prompt_tokens": 1402,
+      "output_tokens": 1360,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4862.244540999882,
+      "prompt_tokens": 1052,
+      "output_tokens": 1028,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 5270.927333000145,
+      "prompt_tokens": 1507,
+      "output_tokens": 1241,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 65.71,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.3333333333333333,
+    "lexical_leaks": {
+      "2": [
+        "parallel"
+      ],
+      "4": [
+        "parallel"
+      ]
+    },
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.75,
+    "feedback_weighted_support": 0.875,
+    "state_items_accepted": 4,
+    "state_items_rejected": 0,
+    "state_repairs": 0,
+    "learner_latency_ms_median": 4184.6,
+    "turn_latency_ms_median": 7928.85,
+    "turn_latencies_ms": [
+      5792.0,
+      6251.8,
+      10545.6,
+      5833.700000000001,
+      10766.8,
+      9605.9
+    ],
+    "session_prompt_tokens": 16150,
+    "session_output_tokens": 4470,
+    "session_cost_usd": 0.05775,
+    "feedback_cost_usd": 0.012303000000000001,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 7,
+        "learner_turn": 8,
+        "target_concept": "resistance_temperature",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "misconception",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "misconception_ids": [
+          "battery_stores_current",
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}

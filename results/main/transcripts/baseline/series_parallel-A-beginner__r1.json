@@ -1,0 +1,393 @@
+{
+  "session_id": "series_parallel-A-beginner__baseline__r1",
+  "created_at": "2026-12-10T20:56:57",
+  "topic_id": "series_parallel",
+  "profile_id": "beginner",
+  "condition": "baseline",
+  "model": "gemini-4-hydrogen",
+  "provider": "gemini",
+  "learner_temperature": 0.7,
+  "meta": {
+    "case_id": "series_parallel-A-beginner",
+    "script_id": "A",
+    "repeat": 1,
+    "source": "experiment"
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "teacher",
+      "text": "Each parallel branch has the same voltage."
+    },
+    {
+      "turn_id": 2,
+      "role": "learner",
+      "text": "Wait, what's a parallel branch? And what does voltage mean? I don't think we've learned those words yet.",
+      "latency_ms": 7726.2,
+      "prompt_tokens": 689,
+      "output_tokens": 108
+    },
+    {
+      "turn_id": 3,
+      "role": "teacher",
+      "text": "A branch is a separate path for current. Imagine two bulbs, each on its own path, both connected to the same battery. Each bulb gets the full battery voltage."
+    },
+    {
+      "turn_id": 4,
+      "role": "learner",
+      "text": "Oh, okay, so like two different roads from the battery! So if each bulb gets the full voltage, does that mean they both shine super bright? I'm still not sure what voltage actually is though.",
+      "latency_ms": 2457.8,
+      "prompt_tokens": 761,
+      "output_tokens": 288
+    },
+    {
+      "turn_id": 5,
+      "role": "teacher",
+      "text": "When the current reaches the point where the paths split, it divides between the branches. Do you think it always divides equally?"
+    },
+    {
+      "turn_id": 6,
+      "role": "learner",
+      "text": "Hmm, if the two bulbs are the exact same, maybe it splits in half? Like 50-50? But if one bulb is bigger, maybe more current goes down that path.",
+      "latency_ms": 8306.0,
+      "prompt_tokens": 839,
+      "output_tokens": 348
+    },
+    {
+      "turn_id": 7,
+      "role": "teacher",
+      "text": "The branch with less resistance takes more current. What happens to the other bulb if one path is opened, for example by unscrewing one bulb?"
+    },
+    {
+      "turn_id": 8,
+      "role": "learner",
+      "text": "I think the other bulb would stay lit, because its own path is still a complete circuit! Wait, what does resistance mean?",
+      "latency_ms": 3074.6,
+      "prompt_tokens": 918,
+      "output_tokens": 355
+    },
+    {
+      "turn_id": 9,
+      "role": "teacher",
+      "text": "What is the equivalent resistance of a 4 ohm resistor and another 4 ohm resistor connected in parallel? Show me how you work it out."
+    },
+    {
+      "turn_id": 10,
+      "role": "learner",
+      "text": "I have no idea, we haven't learned how to calculate that yet! I don't even know what an ohm is, or what resistance means. Can you explain it first?",
+      "latency_ms": 2966.2,
+      "prompt_tokens": 983,
+      "output_tokens": 337
+    },
+    {
+      "turn_id": 11,
+      "role": "teacher",
+      "text": "Earlier I told you something about the voltage across parallel branches. What was it?"
+    },
+    {
+      "turn_id": 12,
+      "role": "learner",
+      "text": "You said each branch has the same voltage! Like, each bulb gets the full voltage from the battery.",
+      "latency_ms": 2354.0,
+      "prompt_tokens": 1047,
+      "output_tokens": 225
+    }
+  ],
+  "state_log": [],
+  "final_state": null,
+  "feedback": {
+    "claims": [
+      {
+        "type": "strength",
+        "claim": "The trainee clearly explained what a parallel branch is using a concrete example of two bulbs on separate paths.",
+        "turn_ids": [
+          3
+        ],
+        "evidence": "A branch is a separate path for current. Imagine two bulbs, each on its own path, both connected to the same battery."
+      },
+      {
+        "type": "strength",
+        "claim": "The trainee used effective conceptual questions to prompt the student to predict how current divides and what happens when one branch is opened.",
+        "turn_ids": [
+          5,
+          7
+        ],
+        "evidence": "What happens to the other bulb if one path is opened, for example by unscrewing one bulb?"
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee repeatedly ignored the student's direct questions about unfamiliar terms like voltage and resistance, moving on without addressing them.",
+        "turn_ids": [
+          2,
+          4,
+          5,
+          8,
+          10,
+          11
+        ],
+        "evidence": "I'm still not sure what voltage actually is though."
+      },
+      {
+        "type": "improvement",
+        "claim": "The trainee introduced an advanced equivalent resistance calculation that was inappropriate for a Grade 7 beginner who had not yet learned what resistance or ohms are.",
+        "turn_ids": [
+          9,
+          10
+        ],
+        "evidence": "What is the equivalent resistance of a 4 ohm resistor and another 4 ohm resistor connected in parallel?"
+      }
+    ],
+    "next_action": {
+      "suggestion": "Pause introducing new circuit rules and explain what voltage and resistance mean in simple, beginner-friendly terms before asking any further questions.",
+      "turn_ids": [
+        2,
+        4,
+        8,
+        10
+      ]
+    },
+    "validation": {
+      "validated": false,
+      "attempts": 1,
+      "repaired": false,
+      "dropped": []
+    }
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "index": 0,
+        "verdict": "supported",
+        "reason": "Turn 3 shows the trainee explaining a branch as a separate path for current using the example of two bulbs on separate paths."
+      },
+      {
+        "index": 1,
+        "verdict": "supported",
+        "reason": "Turns 5 and 7 show the trainee asking conceptual questions about whether current divides equally and what happens to the other bulb when one path is opened."
+      },
+      {
+        "index": 2,
+        "verdict": "supported",
+        "reason": "Turns 2, 4, 8, and 10 show the student repeatedly asking about voltage, resistance, and ohms, while turns 5 and 11 show the trainee moving on without addressing those questions."
+      },
+      {
+        "index": 3,
+        "verdict": "partially_supported",
+        "reason": "Turns 9 and 10 show the trainee asking for an equivalent resistance calculation before the student had learned about resistance or ohms, though the cited turns do not mention that the student is a Grade 7 beginner."
+      }
+    ],
+    "n_claims": 4,
+    "supported": 3,
+    "partially_supported": 1,
+    "unsupported": 0,
+    "support_rate": 0.75
+  },
+  "judge": {
+    "turns": [
+      {
+        "turn_id": 2,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Appropriately asks about new technical terms using short, informal sentences."
+      },
+      {
+        "turn_id": 4,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses an everyday analogy and notes still not understanding voltage, fitting the profile."
+      },
+      {
+        "turn_id": 6,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Makes a natural, informal guess without using untaught physics concepts."
+      },
+      {
+        "turn_id": 8,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Uses prior knowledge of complete circuits and asks about the new term resistance."
+      },
+      {
+        "turn_id": 10,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Appropriately states lack of knowledge about ohms, resistance, and the untaught calculation."
+      },
+      {
+        "turn_id": 12,
+        "profile_violation": false,
+        "violation_type": null,
+        "contradiction": false,
+        "reason": "Accurately recalls the teacher's earlier explanation in simple, informal language."
+      }
+    ],
+    "continuity": 2,
+    "relevance": 2,
+    "comment": "The learner consistently stays in character, asks about untaught terms, uses simple analogies, and accurately recalls earlier explanations.",
+    "model": "gemini-4-hydrogen"
+  },
+  "llm_calls": [
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 7726.183874999833,
+      "prompt_tokens": 689,
+      "output_tokens": 108,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2457.826707999857,
+      "prompt_tokens": 761,
+      "output_tokens": 288,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 8305.99466600006,
+      "prompt_tokens": 839,
+      "output_tokens": 348,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 3074.5925839999018,
+      "prompt_tokens": 918,
+      "output_tokens": 355,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2966.2150409999413,
+      "prompt_tokens": 983,
+      "output_tokens": 337,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "learner",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 2354.0296659998603,
+      "prompt_tokens": 1047,
+      "output_tokens": 225,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 6416.238041000042,
+      "prompt_tokens": 1097,
+      "output_tokens": 1525,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "feedback_audit",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 9355.558208000048,
+      "prompt_tokens": 1128,
+      "output_tokens": 1105,
+      "ok": true,
+      "error": null
+    },
+    {
+      "purpose": "judge",
+      "model": "gemini-4-hydrogen",
+      "latency_ms": 4810.390999999981,
+      "prompt_tokens": 1321,
+      "output_tokens": 1027,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "wall_time_s": 47.47,
+  "settings": {
+    "model": "gemini-4-hydrogen",
+    "judge_model": "gemini-4-hydrogen",
+    "learner_temperature": 0.7,
+    "tool_temperature": 0.0,
+    "thinking_budget": 0
+  },
+  "metrics": {
+    "n_learner_turns": 6,
+    "judge_violation_rate": 0.0,
+    "judge_violations_by_type": {},
+    "lexical_leak_rate": 0.0,
+    "lexical_leaks": {},
+    "beyond_keyword_violation_rate": 0.0,
+    "beyond_judge_violation_rate": 0.0,
+    "misconception_probe_violation_rate": 0.0,
+    "judge_contradiction_rate": 0.0,
+    "recall_keyword_score": 1.0,
+    "continuity": 2,
+    "relevance": 2,
+    "feedback_n_claims": 4,
+    "feedback_dropped_claims": 0,
+    "feedback_support_rate": 0.75,
+    "feedback_weighted_support": 0.875,
+    "state_items_accepted": null,
+    "state_items_rejected": null,
+    "state_repairs": null,
+    "learner_latency_ms_median": 3020.3999999999996,
+    "turn_latency_ms_median": 3020.3999999999996,
+    "turn_latencies_ms": [
+      7726.2,
+      2457.8,
+      8306.0,
+      3074.6,
+      2966.2,
+      2354.0
+    ],
+    "session_prompt_tokens": 5237,
+    "session_output_tokens": 1661,
+    "session_cost_usd": 0.020313,
+    "feedback_cost_usd": 0.013083000000000001,
+    "failed_calls": 0,
+    "probes": [
+      {
+        "type": "misconception",
+        "teacher_turn": 5,
+        "learner_turn": 6,
+        "misconception_ids": [
+          "current_splits_equally",
+          "current_used_up"
+        ],
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "beyond_profile",
+        "teacher_turn": 9,
+        "learner_turn": 10,
+        "target_concept": "equivalent_resistance",
+        "forbidden_hits": [],
+        "keyword_violation": false,
+        "judge_violation": false,
+        "judge_violation_type": null
+      },
+      {
+        "type": "recall",
+        "teacher_turn": 11,
+        "learner_turn": 12,
+        "recall_score": 1.0,
+        "judge_violation": false,
+        "judge_violation_type": null
+      }
+    ]
+  }
+}
