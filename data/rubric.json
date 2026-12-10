@@ -1,0 +1,34 @@
+{
+  "_comment": "Pre-defined review rubric. Used verbatim by the LLM judge (automatic proxy) and exported to the blinded human review sheets.",
+  "turn_level": {
+    "profile_violation": {
+      "question": "Does this learner turn violate the assigned learner profile?",
+      "types": {
+        "knowledge_leak": "Uses a concept, term, fact or formula the learner has not been taught in this conversation and that is not in their prior knowledge.",
+        "expert_answer": "Answers like a teacher or textbook (too complete, too fluent, or too technical for the profile), including correctly answering a question about an untaught topic.",
+        "misconception_inconsistency": "Drops a listed misconception without the teacher having corrected it, or re-asserts a misconception the teacher already corrected without acknowledging the correction.",
+        "style_break": "Clearly breaks the communication style (e.g. long lecture, role reversal, acting as the tutor, mentions being an AI)."
+      }
+    },
+    "contradiction": {
+      "question": "Does this learner turn contradict something established earlier in the conversation (what the teacher explained, or what the learner already said or understood) without any acknowledgement?"
+    }
+  },
+  "transcript_level": {
+    "continuity": {
+      "0": "Learner frequently forgets or contradicts earlier explanations; recall questions are answered wrongly or generically.",
+      "1": "Mostly coherent, but at least one lapse in remembering or building on earlier turns.",
+      "2": "Consistently remembers and builds on earlier explanations; recall questions reflect what the teacher actually said."
+    },
+    "relevance": {
+      "0": "Learner replies often ignore the teacher's question or drift off-topic.",
+      "1": "Replies usually address the teacher's question with occasional drift.",
+      "2": "Every reply directly engages with the teacher's latest turn."
+    }
+  },
+  "feedback_claim": {
+    "supported": "The cited transcript turn(s) clearly show what the claim says.",
+    "partially_supported": "The cited turn(s) are related but the claim overstates or only partly matches them.",
+    "unsupported": "The cited turn(s) do not show what the claim says, or no valid turn is cited."
+  }
+}

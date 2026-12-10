@@ -1,0 +1,24 @@
+{
+  "_comment": "Global concept registry. 'terms' are lowercase surface forms used by the deterministic knowledge-leak detector and by the offline mock tracker. Self-authored by the TechLab team for basic electric circuits.",
+  "concepts": [
+    {"id": "charge", "name": "Electric charge", "terms": ["charge", "charges", "electron", "electrons"]},
+    {"id": "closed_circuit", "name": "Closed (complete) circuit", "terms": ["closed circuit", "complete circuit", "closed loop", "complete loop", "open circuit"]},
+    {"id": "current", "name": "Electric current", "terms": ["current", "amp", "amps", "ampere", "amperes"]},
+    {"id": "voltage", "name": "Voltage / potential difference", "terms": ["voltage", "potential difference", "volt", "volts"]},
+    {"id": "energy_per_charge", "name": "Voltage as energy per unit charge", "terms": ["energy per charge", "per coulomb", "coulomb", "coulombs", "joule per", "joules per"]},
+    {"id": "meters", "name": "Ammeters and voltmeters", "terms": ["ammeter", "voltmeter", "multimeter"]},
+    {"id": "resistance", "name": "Resistance", "terms": ["resistance", "resistor", "resistors", "ohm", "ohms"]},
+    {"id": "ohms_law", "name": "Ohm's law (V = I x R)", "terms": ["ohm's law", "ohms law", "v = ir", "v=ir", "i = v/r", "i=v/r", "r = v/i", "r=v/i", "v = i x r", "v = i × r"]},
+    {"id": "proportionality", "name": "Direct / inverse proportionality", "terms": ["proportional", "proportionality", "inversely"]},
+    {"id": "iv_graph", "name": "Current-voltage (I-V) graphs", "terms": ["i-v graph", "iv graph", "graph", "slope", "gradient", "origin"]},
+    {"id": "power", "name": "Electrical power", "terms": ["power", "watt", "watts", "p = vi", "p=vi", "p = i²r", "p=i^2r", "i^2r", "dissipated"]},
+    {"id": "ohmic_vs_nonohmic", "name": "Ohmic vs non-ohmic components", "terms": ["ohmic", "non-ohmic", "nonohmic", "diode", "threshold voltage", "forward bias", "reverse bias"]},
+    {"id": "resistance_temperature", "name": "Resistance changes with temperature", "terms": ["temperature coefficient", "lattice", "ions vibrate", "vibrate more", "atoms vibrate"]},
+    {"id": "series", "name": "Series circuits", "terms": ["series"]},
+    {"id": "parallel", "name": "Parallel circuits", "terms": ["parallel"]},
+    {"id": "branch", "name": "Branches and junctions", "terms": ["branch", "branches", "junction", "junctions"]},
+    {"id": "voltage_sharing", "name": "Voltage sharing in series", "terms": ["voltage divider", "voltage division", "shared between", "share the voltage", "split the voltage", "splits the voltage"]},
+    {"id": "equivalent_resistance", "name": "Equivalent (total) resistance formulas", "terms": ["equivalent resistance", "total resistance", "1/r", "1/rt", "reciprocal", "r1 + r2", "r1+r2", "product over sum"]},
+    {"id": "kirchhoff", "name": "Kirchhoff's laws", "terms": ["kirchhoff", "kirchoff", "kcl", "kvl", "junction rule", "loop rule"]}
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "_comment": "Curated reference pack (self-written by the TechLab team, CC BY 4.0). Each topic lists the concept ids it covers and short reference notes that are given identically to both experimental conditions.",
+  "topics": [
+    {
+      "id": "current_voltage",
+      "title": "Current and voltage",
+      "concepts": ["charge", "closed_circuit", "current", "voltage", "energy_per_charge", "meters", "kirchhoff", "resistance_temperature"],
+      "reference_notes": [
+        "Electric current is the rate of flow of electric charge. It is measured in amperes (A) with an ammeter connected in series, so the current passes through the meter.",
+        "Current only flows in a closed (complete) circuit. In metal wires the moving charges are electrons; by convention current is drawn from + to -.",
+        "Charge is not used up by a bulb: the current entering a component equals the current leaving it. What is transferred is energy.",
+        "Voltage (potential difference) is the energy transferred per unit charge: 1 volt = 1 joule per coulomb. It is measured with a voltmeter connected in parallel (across) the component.",
+        "Water analogy: the battery is like a pump, the current is like the flow of water, and the voltage is like the pressure difference the pump provides.",
+        "Extension (not introductory): Kirchhoff's current law states that the total current into a junction equals the total current out. The resistance of a metal wire increases with temperature because the lattice ions vibrate more."
+      ]
+    },
+    {
+      "id": "ohms_law",
+      "title": "Ohm's law and resistance",
+      "concepts": ["current", "voltage", "resistance", "ohms_law", "proportionality", "iv_graph", "power", "ohmic_vs_nonohmic"],
+      "reference_notes": [
+        "Resistance is how strongly a component opposes current. It is measured in ohms.",
+        "Ohm's law: V = I x R. For a fixed resistance, current is directly proportional to voltage; for a fixed voltage, current is inversely proportional to resistance.",
+        "Worked example: 6 V across 3 ohms gives I = 6 / 3 = 2 A. Doubling the resistance to 6 ohms at 6 V halves the current to 1 A.",
+        "An I-V graph for an ohmic resistor is a straight line through the origin. On a current-against-voltage graph, a steeper line means a smaller resistance.",
+        "Bulb brightness depends on the power transferred, not on resistance alone. In a simple circuit with a fixed voltage, a larger resistance gives less current and usually a dimmer bulb.",
+        "Extension (not introductory): Electrical power P = V x I = I^2 x R, measured in watts. A diode is non-ohmic: almost no current flows until a threshold voltage (about 0.7 V for silicon), and it blocks current in reverse."
+      ]
+    },
+    {
+      "id": "series_parallel",
+      "title": "Series and parallel circuits",
+      "concepts": ["current", "voltage", "resistance", "series", "parallel", "branch", "voltage_sharing", "equivalent_resistance", "kirchhoff"],
+      "reference_notes": [
+        "In a series circuit components are connected one after another in a single loop. There is only one path, so the current is the same at every point.",
+        "In series the battery voltage is shared between components; two identical bulbs on a 6 V battery get 3 V each. Adding more bulbs in series makes each one dimmer.",
+        "In a parallel circuit each component is on its own branch (separate path) connected across the same two points, so every branch has the same voltage as the supply.",
+        "At a junction the current divides between branches. It splits equally only when the branches have equal resistance; the branch with less resistance takes more current.",
+        "If one parallel branch is opened, the other branches keep working at the same voltage.",
+        "Extension (not introductory): Equivalent resistance in series is R1 + R2; in parallel 1/R = 1/R1 + 1/R2, so two 4 ohm resistors in parallel give 2 ohms. Kirchhoff's voltage law: the voltages around any closed loop sum to zero."
+      ]
+    }
+  ]
+}

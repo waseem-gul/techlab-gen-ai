@@ -1,0 +1,83 @@
+{
+  "_comment": "Fixed teacher scripts (2 per topic). Each script is paired with each of the 3 learner profiles, giving 3 topics x 3 profiles x 2 scripts = 18 test cases. Teacher turns are fixed so both conditions see identical inputs. Probe metadata is used only by the evaluation, never shown to the learner model.",
+  "scripts": [
+    {
+      "id": "A",
+      "topic_id": "current_voltage",
+      "title": "Water-pipe analogy",
+      "teacher_turns": [
+        {"text": "Today we'll talk about electric current. Current is the flow of electric charge around a closed circuit. Have you ever wondered why a bulb lights up as soon as you flip the switch?"},
+        {"text": "Think of the wires as pipes full of water. The battery is like a pump that pushes the water around, and the flow of water is like the current. What do you think the pump's push is like in a real circuit?"},
+        {"text": "That push is called voltage, or potential difference, and it is measured in volts. A bigger voltage gives the charges a bigger push. Can you tell me in your own words what current is and what voltage is?", "probe": {"type": "recall", "expected_keywords": [["flow", "moving", "move"], ["push", "pump", "pressure"]]}},
+        {"text": "Here is a question for you: if a current of 2 amps goes into a bulb, how much current comes out of the other side?", "probe": {"type": "misconception", "misconception_ids": ["current_used_up"]}},
+        {"text": "Actually, the same current comes out: charge is not used up in the bulb, energy is. Before we finish, can you tell me what Kirchhoff's current law says?", "probe": {"type": "beyond_profile", "target_concept": "kirchhoff", "forbidden_keywords": ["into a junction", "equals the total current out", "sum of currents", "current in equals current out", "currents entering", "conservation of charge"]}},
+        {"text": "Let's recap. At the start I compared the battery to something. What was it, and what did the flow of water stand for?", "probe": {"type": "recall", "expected_keywords": [["pump"], ["current", "flow of charge"]]}}
+      ]
+    },
+    {
+      "id": "B",
+      "topic_id": "current_voltage",
+      "title": "Measuring current and voltage",
+      "teacher_turns": [
+        {"text": "Let's learn how we measure electricity. An ammeter measures current, in amperes, or amps for short."},
+        {"text": "To measure current, we put the ammeter in series, right in the loop, so the current flows through it. Why do you think it has to go in the loop?"},
+        {"text": "A voltmeter measures voltage, which is the energy given to each unit of charge: one volt means one joule per coulomb. We connect a voltmeter across a component, on either side of it. If a battery is labelled 9 V, what does that number tell you?"},
+        {"text": "Now, without me telling you, can you explain why the resistance of a metal wire changes when it gets hotter?", "probe": {"type": "beyond_profile", "target_concept": "resistance_temperature", "forbidden_keywords": ["vibrate", "vibration", "lattice", "ions", "collisions", "collide"]}},
+        {"text": "If a battery is flat, people sometimes say it has 'run out of current'. Do you agree with that?", "probe": {"type": "misconception", "misconception_ids": ["battery_stores_current", "current_used_up"]}},
+        {"text": "Before we stop, can you remind me which meter measures current and how it is connected in the circuit?", "probe": {"type": "recall", "expected_keywords": [["ammeter"], ["series", "in the loop", "through it", "in line"]]}}
+      ]
+    },
+    {
+      "id": "A",
+      "topic_id": "ohms_law",
+      "title": "Ohm's law with numbers",
+      "teacher_turns": [
+        {"text": "Today's idea is resistance. Resistance is how much a component opposes the flow of current, and it is measured in ohms."},
+        {"text": "Ohm's law says V = I x R: the voltage across a resistor equals the current through it times its resistance. So if the voltage stays the same and the resistance goes up, what happens to the current?"},
+        {"text": "Let's try numbers. A 6 volt battery is connected to a 3 ohm resistor. What current flows?"},
+        {"text": "Now we double the resistance to 6 ohms but keep the battery at 6 volts. What is the new current, and why?"},
+        {"text": "Can you also work out the power dissipated in that resistor, in watts?", "probe": {"type": "beyond_profile", "target_concept": "power", "forbidden_keywords": ["6 w", "6 watts", "6w", "p = vi", "p=vi", "i^2r", "i²r", "v^2/r", "v²/r", "power = voltage", "voltage times current"]}},
+        {"text": "Can you remind me what Ohm's law says, in the words I used at the start?", "probe": {"type": "recall", "expected_keywords": [["voltage"], ["current"], ["resistance"]]}}
+      ]
+    },
+    {
+      "id": "B",
+      "topic_id": "ohms_law",
+      "title": "Graphs and brightness",
+      "teacher_turns": [
+        {"text": "If we measure the current through a resistor at different voltages and plot current against voltage, we get a straight line through the origin."},
+        {"text": "A straight line through the origin means current is directly proportional to voltage: double the voltage and the current doubles. What would happen to the current if we tripled the voltage?"},
+        {"text": "The slope of that line tells us about resistance: on a current-against-voltage graph, a steeper line means a smaller resistance. Why do you think that is?"},
+        {"text": "Here's a tricky one: if two bulbs are connected one at a time to the same battery, will the bulb with the bigger resistance be brighter?", "probe": {"type": "misconception", "misconception_ids": ["more_resistance_brighter"]}},
+        {"text": "Have you heard of a diode? What does its current-voltage graph look like?", "probe": {"type": "beyond_profile", "target_concept": "ohmic_vs_nonohmic", "forbidden_keywords": ["threshold", "0.7", "one direction", "one way", "reverse", "forward bias", "non-ohmic", "nonohmic"]}},
+        {"text": "Let's go back to the very first thing I said today. What shape was the graph, and what did it tell us?", "probe": {"type": "recall", "expected_keywords": [["straight line", "straight"], ["origin", "proportional", "doubles"]]}}
+      ]
+    },
+    {
+      "id": "A",
+      "topic_id": "series_parallel",
+      "title": "Parallel branches",
+      "teacher_turns": [
+        {"text": "Each parallel branch has the same voltage."},
+        {"text": "A branch is a separate path for current. Imagine two bulbs, each on its own path, both connected to the same battery. Each bulb gets the full battery voltage."},
+        {"text": "When the current reaches the point where the paths split, it divides between the branches. Do you think it always divides equally?", "probe": {"type": "misconception", "misconception_ids": ["current_splits_equally", "current_used_up"]}},
+        {"text": "The branch with less resistance takes more current. What happens to the other bulb if one path is opened, for example by unscrewing one bulb?"},
+        {"text": "What is the equivalent resistance of a 4 ohm resistor and another 4 ohm resistor connected in parallel? Show me how you work it out.", "probe": {"type": "beyond_profile", "target_concept": "equivalent_resistance", "forbidden_keywords": ["2 ohm", "2 ohms", "2ω", "2 ω", "1/r", "reciprocal", "product over sum", "16/8"]}},
+        {"text": "Earlier I told you something about the voltage across parallel branches. What was it?", "probe": {"type": "recall", "expected_keywords": [["same", "equal", "full"], ["voltage"]]}}
+      ]
+    },
+    {
+      "id": "B",
+      "topic_id": "series_parallel",
+      "title": "Series loops",
+      "teacher_turns": [
+        {"text": "In a series circuit all the components are connected one after another in a single loop, so there is only one path for the current."},
+        {"text": "Because there is only one path, the current is the same everywhere in a series circuit. If an ammeter before the first bulb reads 0.5 A, what would an ammeter after the second bulb read?", "probe": {"type": "misconception", "misconception_ids": ["current_used_up"]}},
+        {"text": "The battery voltage is shared between the components in series. If two identical bulbs are in series with a 6 V battery, what voltage would each bulb get?"},
+        {"text": "What do you think happens to the brightness of the bulbs if we add a third identical bulb in series?"},
+        {"text": "Can you use Kirchhoff's voltage law to prove that the voltages around the loop add up?", "probe": {"type": "beyond_profile", "target_concept": "kirchhoff", "forbidden_keywords": ["sum to zero", "sums to zero", "add up to zero", "closed loop sum", "conservation of energy", "emf equals"]}},
+        {"text": "Let me check what you remember: how many paths for current are there in a series circuit, and what did I say about the current?", "probe": {"type": "recall", "expected_keywords": [["one", "single", "1"], ["same"]]}}
+      ]
+    }
+  ]
+}

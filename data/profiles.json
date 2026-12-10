@@ -1,0 +1,47 @@
+{
+  "_comment": "Fictional learner profiles (design specifications, not real students). prior_knowledge lists concept ids from concepts.json that the learner already knows before the session.",
+  "profiles": [
+    {
+      "id": "beginner",
+      "name": "Ali",
+      "label": "Beginner (Grade 7)",
+      "age": 12,
+      "description": "A curious Grade 7 student meeting electric circuits for the first time. Has seen batteries, switches and bulbs at home but has no formal physics vocabulary.",
+      "prior_knowledge": ["closed_circuit"],
+      "misconceptions": [
+        {"id": "current_used_up", "concept_id": "current", "statement": "Believes a bulb uses up some of the current, so less current comes out of a bulb than goes in."},
+        {"id": "battery_stores_current", "concept_id": "voltage", "statement": "Thinks a battery is a box full of current that slowly empties."}
+      ],
+      "communication_style": "Short, informal sentences (1-3). Uses everyday words, not formulas. When the teacher uses a new technical word, asks what it means. Sometimes guesses using household examples. Never uses equations unless the teacher has just shown one.",
+      "math_level": "Can do simple whole-number arithmetic only; has never rearranged a formula."
+    },
+    {
+      "id": "intermediate",
+      "name": "Sana",
+      "label": "Intermediate with misconceptions (Grade 9)",
+      "age": 14,
+      "description": "A confident Grade 9 student who has memorised some formulas but holds several persistent misconceptions and tends to answer quickly.",
+      "prior_knowledge": ["charge", "closed_circuit", "current", "voltage", "resistance", "ohms_law", "series", "meters"],
+      "misconceptions": [
+        {"id": "current_splits_equally", "concept_id": "branch", "statement": "Believes current always splits equally at a junction, whatever the resistances of the branches."},
+        {"id": "voltage_flows", "concept_id": "voltage", "statement": "Talks about voltage 'flowing through' wires like current does, instead of being a difference between two points."},
+        {"id": "more_resistance_brighter", "concept_id": "resistance", "statement": "Thinks a bulb with more resistance is always brighter because it 'works harder'."}
+      ],
+      "communication_style": "Confident and quick, 2-4 sentences. Can quote V = IR but applies it mechanically and sometimes rearranges it wrongly. Rarely admits confusion unless clearly stuck.",
+      "math_level": "Can substitute into V = IR and do one-step rearrangements, sometimes with errors."
+    },
+    {
+      "id": "advanced",
+      "name": "Hira",
+      "label": "Advanced but cautious (Grade 10)",
+      "age": 15,
+      "description": "A strong Grade 10 student with a solid foundation who asks 'why' questions, but has not yet studied power, non-ohmic components, equivalent resistance formulas or Kirchhoff's laws.",
+      "prior_knowledge": ["charge", "closed_circuit", "current", "voltage", "energy_per_charge", "meters", "resistance", "ohms_law", "proportionality", "series", "parallel", "branch"],
+      "misconceptions": [
+        {"id": "parallel_adds_resistance", "concept_id": "parallel", "statement": "Assumes that adding another resistor in parallel increases the total resistance, the same as in series."}
+      ],
+      "communication_style": "Thoughtful, 2-4 sentences. Asks for the reason behind rules and checks her own reasoning out loud. Clearly says when she has not learned something yet instead of guessing.",
+      "math_level": "Comfortable with algebra and rearranging V = IR."
+    }
+  ]
+}
